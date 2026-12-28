@@ -1,0 +1,14 @@
+# OpenCrawl settings for the tracker. Every source here is a public API or a data file its owner publishes for reuse.
+http:
+  user_agent: "OpenCrawl/1.0 (+https://github.com/ClockworkBlack/Model_Tracker)"
+  min_interval_seconds: 3
+  host_intervals:
+    huggingface.co: 6            # anonymous use is limited, so go slowly
+  max_bytes: 40000000
+  allow_private_networks: false
+schedule: {timezone: UTC, api_anytime: true, windows: []}
+workers: 3
+max_minutes: 30
+derivers: []
+data_dir: data
+state_dir: state

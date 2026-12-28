@@ -1,0 +1,70 @@
+# The workbook's exact format. The run stops if a tab's headings differ from this in any way.
+# type: text | number | date | formula.  one_of: the only values allowed.  Formula columns are never written by the crawler,
+# except by copying the row above.
+All Models data:
+  header_row: 1
+  last_row: 1600
+  columns:
+    - {name: Scenario, type: text, required: true}
+    - {name: Model, type: text, required: true, max: 60}
+    - {name: Access, type: text, required: true, one_of: [Open, Closed]}
+    - {name: Score, type: number, required: true}
+    - {name: Rank, type: formula}
+    - {name: Rank among open, type: formula}
+    - {name: Time to complete (min), type: number}
+    - {name: Cost per task (USD), type: number}
+    - {name: Variant, type: text, max: 60}
+    - {name: Developer, type: text, required: true, max: 60}
+    - {name: Released, type: date, required: true}
+    - {name: Measured by, type: text, required: true}
+    - {name: Date read, type: text, required: true, max: 40}
+    - {name: Source, type: text, required: true, pattern: "S\\d{2,3}(, S\\d{2,3})*"}
+    - {name: Notes, type: text}
+    - {name: Benchmark, type: text, required: true}
+    - {name: Better, type: text, required: true, one_of: [Higher, Lower]}
+    - {name: Unit, type: text, required: true}
+    - {name: Sort value, type: formula}
+    - {name: Order, type: formula}
+    - {name: Pick key, type: formula}
+    - {name: Lookup key, type: formula}
+Models:
+  header_row: 1
+  last_row: 110
+  columns:
+    - {name: Model, type: text, required: true, max: 60}
+    - {name: On my computer, type: formula}
+    - {name: Developer, type: text, required: true, max: 60}
+    - {name: Released, type: date, required: true}
+    - {name: Weights, type: text, required: true, one_of: [Downloadable, Pending]}
+    - {name: "VRAM to run fully on GPU, 4-bit (GB)", type: formula}
+    - {name: System RAM with your GPU (GB), type: formula}
+    - {name: Total params (B), type: number, required: true}
+    - {name: Active params (B), type: number}
+    - {name: Licence, type: text, required: true, max: 90}
+    - {name: Commercial use, type: text, required: true}
+    - {name: Context window, type: text}
+    - {name: Modalities, type: text}
+    - {name: Runs on, type: text, required: true}
+    - {name: AA Index v5.1.1, type: formula}
+    - {name: LMArena Text, type: formula}
+    - {name: Hosted speed (tokens/s), type: formula}
+    - {name: Time per task (min), type: formula}
+    - {name: Region, type: text}
+    - {name: Date note, type: text}
+    - {name: Notes, type: text}
+    - {name: Sources, type: text, required: true, pattern: "S\\d{2,3}(, S\\d{2,3})*"}
+Hardware:
+  header_row: 7
+  last_row: 117
+  columns:
+    - {name: Model, type: text, required: true, max: 60}
+    - {name: "VRAM to run fully on GPU, 4-bit (GB)", type: number}
+    - {name: System RAM with your GPU (GB), type: formula}
+    - {name: System RAM with no GPU (GB), type: formula}
+    - {name: Setup needed, type: formula}
+    - {name: "Smallest build, VRAM + RAM (GB)", type: number}
+    - {name: "Full quality, VRAM + RAM (GB)", type: number}
+    - {name: Total params (B), type: number, required: true}
+    - {name: Basis of 4-bit figure, type: text, required: true, one_of: ["Published guide", "File size + 5%", "Estimated from size", "Same-size sibling"]}
+    - {name: Notes, type: text}
+    - {name: Source, type: text}

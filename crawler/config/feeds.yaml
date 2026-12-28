@@ -1,0 +1,113 @@
+# Which crawled score fills which task in the workbook. A feed is only listed when its test AND version are the ones the
+# tracker already uses: on 28 Dec 2026 each was compared with the tracker's own figures before being added.
+#   scenario, benchmark, measured_by, better, unit   must match the workbook word for word (checked on every run)
+#   decimals    how the score is rounded
+#   range       a score outside this is refused
+#   skip        names this source uses for more than one version of a model; they go to the review list
+#   max_change  a bigger move than this for a model already listed goes to the review list instead
+released_since: "2025-12-28"
+min_tests_for_new_model: 2       # a model not yet in the tracker needs scores on at least this many of these tests
+feeds:
+  aa_index:
+    scenario: "Overall intelligence (composite)"
+    benchmark: "Artificial Analysis Intelligence Index v5.1.1"
+    measured_by: "Independent: Artificial Analysis"
+    better: Higher
+    unit: "Index, 0 to 100"
+    source: S117
+    decimals: 0
+    range: [1, 100]
+    max_change: 6
+  aa_cyber:
+    scenario: "Cybersecurity"
+    benchmark: "Artificial Analysis Cyber Index"
+    measured_by: "Independent: Artificial Analysis"
+    better: Higher
+    unit: "Index"
+    source: S117
+    decimals: 0
+    range: [1, 100]
+    max_change: 8
+  arena_text:
+    scenario: "General chat, human preference"
+    benchmark: "LMArena Text"
+    measured_by: "Human votes: Arena"
+    better: Higher
+    unit: "Arena score"
+    source: S118
+    decimals: 1
+    range: [900, 2200]
+    max_change: 40
+    skip:
+      DeepSeek-V4-Flash: "Arena lists this apart from 'DeepSeek-V4-Flash Preview', so it may be a later version"
+  arena_webdev:
+    scenario: "Web development, human preference"
+    benchmark: "Code Arena: WebDev"
+    measured_by: "Human votes: Arena"
+    better: Higher
+    unit: "Arena score"
+    source: S118
+    decimals: 1
+    range: [700, 2600]
+    max_change: 60
+    skip:
+      DeepSeek-V4-Flash: "Arena lists this apart from 'DeepSeek-V4-Flash Preview', so it may be a later version"
+  arena_agent:
+    scenario: "Agentic tasks, human preference"
+    benchmark: "Agent Arena Index"
+    measured_by: "Human votes: Arena"
+    better: Higher
+    unit: "Arena score"
+    source: S118
+    decimals: 1
+    range: [500, 2600]
+    max_change: 60
+  epoch_eci:
+    scenario: "Broad capability (Epoch)"
+    benchmark: "Epoch Capabilities Index"
+    measured_by: "Independent: Epoch AI"
+    better: Higher
+    unit: "ECI points"
+    source: S119
+    decimals: 1
+    range: [50, 260]
+    max_change: 5
+  epoch_eci_laptop:
+    scenario: "Laptop-class capability (under 40B)"
+    benchmark: "Epoch Capabilities Index, open models under 40B. Open models only: closed models cannot be run on your own machine."
+    measured_by: "Independent: Epoch AI"
+    better: Higher
+    unit: "ECI points"
+    source: S119
+    decimals: 1
+    range: [50, 260]
+    max_change: 5
+    open_under_b: 40             # only open models with fewer than this many billion parameters
+  epoch_simpleqa_laptop:
+    scenario: "Factual recall offline (laptop models)"
+    benchmark: "SimpleQA Verified, Epoch AI run. Open models only: closed models cannot be run on your own machine."
+    measured_by: "Independent: Epoch AI"
+    better: Higher
+    unit: "% correct"
+    source: S120
+    decimals: 1
+    range: [0, 100]
+    max_change: 5
+    open_under_b: 40
+  vals_proofbench:
+    scenario: "Formal maths proofs"
+    benchmark: "ProofBench v1.1"
+    measured_by: "Independent: Vals AI"
+    better: Higher
+    unit: "% score"
+    source: S120
+    decimals: 1
+    range: [0, 100]
+    max_change: 10
+# Rows added to the Sources tab, so every crawled figure can be traced.
+sources:
+  S117: ["OpenRouter", "Models API: prices, context, release dates, and Artificial Analysis index scores (source: Artificial Analysis via OpenRouter)", "https://openrouter.ai/api/v1/models"]
+  S118: ["Arena", "Leaderboard dataset: text, web development and agent rankings (CC BY 4.0)", "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"]
+  S119: ["Epoch AI", "Epoch Capabilities Index scores (CC BY 4.0)", "https://epoch.ai/data/eci_scores.csv"]
+  S120: ["Epoch AI", "Benchmarking Hub data, including results it collects from Vals AI (CC BY 4.0)", "https://epoch.ai/data/benchmark_data.zip"]
+  S121: ["Hugging Face", "Model pages: weights, parameters, licence and file sizes", "https://huggingface.co/models"]

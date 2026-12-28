@@ -21,7 +21,7 @@ Open `AI_Model_Tracker.xlsx` in Excel, LibreOffice or Google Sheets and start on
 1. Open the **My Rig** tab and fill in the yellow cells: GPU, RAM type, RAM speed, number of sticks, GB per stick, system and app. For a Mac or other unified memory, enter the total in GB per stick.
 2. On **Find a Model**, set My computer to **My rig 1**.
 
-The form comes filled in with an example (a Radeon R9700 with 64 GB of DDR4). Replace it with your own parts. To count models that also use system RAM, set cell B4 on My Rig to "4-bit or better".
+The form comes filled in with an example (a Radeon R9700 with four 8 GB sticks of DDR4). Replace it with your own parts. To count models that also use system RAM, set cell B4 on My Rig to "4-bit or better".
 
 ### The tabs
 
@@ -54,9 +54,9 @@ The score is in brackets, followed by the model's rank among all models on that 
 | Long software-engineering tasks | Claude Opus 5.5 (72.3, no. 1) | DeepSeek V4.1 Flash (71.7, no. 4) |
 | Terminal and command-line agent | Claude Opus 5.6 (73.2, no. 1) | Kimi K3.1 Pro (68.2, no. 2) |
 | Fix real GitHub bugs (maker-published) | No score found | Ornith-1.5-397B (86, no. 1) |
-| Web development, human preference | GPT-6.3 Astra (1949, no. 1) | Kimi K3.2 Flash (1776, no. 4) |
-| Agentic tasks, human preference | Claude Fable 5.2 (1432, no. 1) | Kimi K3.2 Flash (1245, no. 9) |
-| General chat, human preference | Gemini 4 Carbon (1527, no. 1) | Kimi K3 (1487.8, no. 14) |
+| Web development, human preference | GPT-6.3 Astra (1938.4, no. 1) | Kimi K3.2 Flash (1779.8, no. 5) |
+| Agentic tasks, human preference | Claude Fable 5.2 (1449, no. 1) | Kimi K3.2 Flash (1220.7, no. 18) |
+| General chat, human preference | GPT-6.3 Astra (1551.6, no. 1) | Kimi K3 (1487.8, no. 23) |
 | Computer use (desktop control) | Claude Fable 5.2 (89.3, no. 1) | MiniMax M4 (80, no. 3) |
 | Finance agent | Claude Fable 5.2 (69.47, no. 1) | Inkling 2 Small (67.54, no. 7) |
 | Corporate tax research | Gemini 4 Neon (54.89, no. 1) | MiniMax M4 (44.51, no. 8) |
@@ -70,13 +70,13 @@ The score is in brackets, followed by the model's rank among all models on that 
 | Formal maths proofs | Claude Fable 5.2 (100, no. 1) | Kimi K3.1 Pro (91, no. 11) |
 | Research-level maths formalisation | GPT-6.3 Astra (91.07, no. 1) | Beam 1.0 (0, no. 10) |
 | Cybersecurity | GPT-6 Sol (69, no. 1) | Mistral 5 Flash (preview) (65, no. 2) |
-| Broad capability (Epoch) | GPT-Ada (177, no. 1) | Muse Glimmer 1.5 (156.3, no. 5) |
+| Broad capability (Epoch) | GPT-Ada (177.2, no. 1) | Kimi K3.1 Pro (161.1, no. 24) |
 | Time to finish a task (hosted) | Step 5 (6.3, no. 3) | Beam 1.0 (1.8, no. 1) |
 | Cost per task (hosted) | Muse Ember 1.1 (0.0932, no. 2) | Tencent Hy4 Flash (0.0675, no. 1) |
 | Output speed (hosted API) | Gemini Helium (256, no. 1) | DeepSeek V4.1 Flash 1214 (233, no. 2) |
 | Wait for first answer token (hosted) | Muse Wonder (9.48, no. 3) | Beam 1.0 (5.4, no. 1) |
 | Small local models (older index) | No score found | Qwen3.8 27B (52, no. 1) |
-| Laptop-class capability (under 40B) | No score found | Muse Glimmer 1.5 (156.3, no. 1) |
+| Laptop-class capability (under 40B) | No score found | Muse Glimmer 1.5 (156.8, no. 1) |
 | Local speed on a laptop | No score found | Qwen4-35B-A3B (157.4, no. 1) |
 | Factual recall offline (laptop models) | No score found | Qwen4-35B-A3B (12.9, no. 1) |
 | Image generation | GPT Image 2.6 Sunburst (max) (1265, no. 1) | Ming-Image-0.2-Design (1094, no. 20) |
@@ -113,6 +113,14 @@ These copies of the workbook's data can be read on GitHub:
 | [speeds.csv](data/speeds.csv) | Measured speeds |
 | [test_methods.csv](data/test_methods.csv) | How each test is scored |
 | [sources.csv](data/sources.csv) | Where the figures come from. Source codes such as S01 match this list |
+| [new_releases.csv](data/new_releases.csv) | Every model release the crawler saw in the last 12 months, and whether it is in the tracker |
+| [crawl_review.csv](data/crawl_review.csv) | What the crawler did not add, and why |
+
+## Automatic updates
+
+A [crawler](crawler/README.md) built on [OpenCrawl](https://github.com/ClockworkBlack/OpenCrawl) fills in nine of the tasks, new releases and weight details from public data. Everything it writes is checked against the workbook's format first, and anything unclear goes to the review list.
+
+Credits: [Epoch AI](https://epoch.ai/data) and the [Arena leaderboard dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset), both CC BY 4.0 (scores rounded and matched to the tracker's model names); [OpenRouter](https://openrouter.ai); and [Artificial Analysis](https://artificialanalysis.ai) index scores by way of OpenRouter.
 
 ## Limits
 

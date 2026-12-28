@@ -1,0 +1,29 @@
+# How each maker is spelled in the workbook, its region, and the names other sites use for it.
+Anthropic: {region: US, also: [anthropic]}
+OpenAI: {region: US, also: [openai]}
+Google: {region: US, also: [google, google deepmind]}
+Meta: {region: US, also: [meta, meta ai, meta-models]}
+SpaceXAI: {region: US, also: [spacexai, spacexsi, xai, x-ai]}
+Microsoft: {region: US, also: [microsoft, microsoft ai]}
+NVIDIA: {region: US, also: [nvidia]}
+Amazon: {region: US, also: [amazon, amazon-fmr]}
+IBM: {region: US, also: [ibm, ibm-granite]}
+Thinking Machines Lab: {region: US, also: [thinking machines, thinkingmachines, thinking machines lab]}
+Reflection AI: {region: US, also: [reflection, reflection ai]}
+Arcee AI: {region: US, also: [arcee, arcee ai, arcee-ai]}
+Poolside: {region: US, also: [poolside]}
+Inception: {region: US, also: [inception, inception ai, inception labs]}
+Mistral AI: {region: France, also: [mistral, mistralai, mistral ai]}
+Cohere: {region: Canada, also: [cohere, coherelabs]}
+Upstage: {region: South Korea, also: [upstage]}
+Alibaba (Qwen): {region: China, also: [alibaba, qwen]}
+DeepSeek: {region: China, also: [deepseek, deepseek-ai]}
+Z.ai (Zhipu): {region: China, also: [zai, z-ai, z.ai, zai-org, zhipu ai, z.ai (zhipu ai)]}
+Moonshot AI: {region: China, also: [moonshot, moonshotai, moonshot ai]}
+MiniMax: {region: China, also: [minimax, minimaxai]}
+Tencent: {region: China, also: [tencent]}
+Xiaomi: {region: China, also: [xiaomi, xiaomi corp, xiaomimimo]}
+ByteDance: {region: China, also: [bytedance, bytedance-seed, bytedance seed]}
+Baidu: {region: China, also: [baidu]}
+StepFun: {region: China, also: [stepfun, stepfun-ai]}
+InclusionAI (Ant Group): {region: China, also: [inclusionai, ant-group, ant group]}

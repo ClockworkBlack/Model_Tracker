@@ -1,0 +1,24 @@
+# Other names for models already in the tracker: "name in the workbook": [names other sites use].
+# Only add one when you are sure it is the same model. Spelling, case and dashes don't matter.
+Amazon Ergo 1.0: [Amazon Ergo, Ergo]
+Beam 1.0: [Beam 1.0 501B A23B]
+DeepSeek V4 Flash: [DeepSeek-V4-Flash Preview]   # April's release was the preview
+DeepSeek V4 Pro 0813: ["DeepSeek-V4-Pro (High, 20260813)"]
+DeepSeek V4.1 Flash 1017: [DeepSeek-V4.1-Flash-20261017]
+DeepSeek V4.1 Flash 1214: [DeepSeek-V4.1-Flash-20261214]
+Gemini 3.1 Pro Preview: [Gemini 3.1 Pro]
+Gemma 4 31B: [Gemma 4 31B IT]
+Hunyuan Hy3: [Hy3, Tencent Hy3]
+MiMo-V2.6-Flash-RL: [MiMo-V2.6-Flash]         # OpenRouter links this name to the RL weights
+MiMo-V2.6-Pro-RL: [MiMo-V2.6-Pro]             # same
+"Mistral 5 Flash (preview)": [Mistral 5 Flash]
+"Mistral 5 Nano (preview)": [Mistral 5 Nano]
+Muse Glimmer 1.0: [Muse Glimmer, Muse Glimmer 30B]
+Nemotron 3 Super: [NVIDIA-Nemotron-3-Super-120B-A12B]
+Nemotron 3 Ultra: ["NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)"]
+Nemotron 3.5 Lightning 30B-A3B: [Nemotron 3.5 Lightning, "NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4)"]
+Nemotron 3.5 Super VL: ["NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)"]
+Tencent Hy4: [Hy4]
+Tencent Hy4 Flash: [Hy4 Flash]
+Tencent Hy4 preview: [Hy4 preview]
+Tencent Hy4.1 Flash: [Hy4.1 Flash]
