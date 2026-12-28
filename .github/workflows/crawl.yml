@@ -10,7 +10,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
+      - name: Get the repository
+        # A plain clone, because this repository uses SHA-256 and actions/checkout can't fetch that.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git clone --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -21,6 +27,8 @@ jobs:
       - run: python -m tracker_crawl
         working-directory: crawler
       - name: Save the results
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
