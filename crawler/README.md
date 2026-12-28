@@ -4,7 +4,7 @@ Reads model releases, benchmark scores and weight details from the web and write
 
 ## Run it
 
-**On GitHub:** open the Actions tab, choose **Update the tracker**, then **Run workflow**. It takes about five minutes and needs write access to this repository. It saves nothing if any check fails.
+**On GitHub:** open the Actions tab, choose **Update the tracker**, then **Run workflow**. It takes 5 to 20 minutes and needs write access to this repository. It saves nothing if any check fails.
 
 **On a computer** with Python 3.11 or later and LibreOffice:
 
