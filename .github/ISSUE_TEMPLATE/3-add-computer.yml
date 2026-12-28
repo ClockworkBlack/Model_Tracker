@@ -16,14 +16,32 @@ body:
     attributes:
       label: How many?
       value: "1"
-  - type: input
-    id: ram
+  - type: dropdown
+    id: ram-type
     attributes:
-      label: System RAM (GB) and type
-      description: For a Mac, the unified memory
-      placeholder: 32 GB DDR5-6000, 2 sticks
+      label: RAM type
+      options:
+        - DDR5
+        - DDR4
+        - DDR3
+        - LPDDR5X
+        - Unified (Mac or mini PC)
+        - Not sure
     validations:
       required: true
+  - type: input
+    id: ram-size
+    attributes:
+      label: Sticks and size
+      description: For unified memory, just the total
+      placeholder: 2 x 32 GB
+    validations:
+      required: true
+  - type: input
+    id: ram-speed
+    attributes:
+      label: RAM speed in MT/s (optional)
+      placeholder: "6000"
   - type: dropdown
     id: system
     attributes:

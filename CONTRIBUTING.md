@@ -19,17 +19,18 @@ What makes a request easy to accept:
    - **All Models data** for language model scores
    - **Specialist data** for image, video, speech, coding and embedding models
    - **Models** and **Hardware** for a new open language model, so its memory needs are known
-   - **Parts** for a new GPU or chip, then **Rigs** for the computer
+   - **Parts** for a new GPU, chip or RAM type, then **Rigs** for the computer
    - **Sources** for where the figure came from
 4. Leave the calculated columns alone. The Rank, Order and key columns fill themselves in where formulas are ready.
-5. Save the workbook, then update the plain files:
+5. Put your own parts back to the example on My Rig if you changed them, so your settings aren't shared.
+6. Save the workbook, then update the plain files:
 
    ```
    pip install openpyxl
    python scripts/export_csv.py
    ```
 
-6. Open a pull request and link your source.
+7. Open a pull request and link your source.
 
 Don't edit the files in `data/` by hand. They are rebuilt from the workbook, so your change would be lost.
 

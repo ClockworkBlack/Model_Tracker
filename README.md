@@ -16,12 +16,21 @@ Open `AI_Model_Tracker.xlsx` in Excel, LibreOffice or Google Sheets and start on
 - **Open models:** any size, or only what your computer runs
 - **Maker:** all, or one company
 
+### Enter your own computer
+
+1. Open the **My Rig** tab and fill in the yellow cells: GPU, RAM type, RAM speed, number of sticks, GB per stick, system and app. For a Mac or other unified memory, enter the total in GB per stick.
+2. On **Find a Model**, set My computer to **My rig 1**.
+
+The form comes filled in with an example (a Radeon R9700 with 64 GB of DDR4). Replace it with your own parts. To count models that also use system RAM, set cell B4 on My Rig to "4-bit or better".
+
+### The tabs
+
 | Tab | What it shows |
 | --- | --- |
 | Find a Model | The ranking for one task, with your filters |
 | Compare Models | Ranks side by side for a group of tasks |
-| My Rig | The best model for each job on your computer, its limits, and what each upgrade would allow |
-| Rigs | All the computers. Fill in a "My rig" row to add yours |
+| My Rig | Enter your own parts and RAM. Shows the best model for each job on your computer, its limits, and what each upgrade would allow |
+| Rigs | All the computers. Rows My rig 2 to 10 hold extra rigs of your own |
 | Models | Every open language model, with size, licence and memory needs |
 | Playbook | Apps, settings and free fixes by type of computer |
 | About | How to read the numbers, known gaps, and what the hidden tabs hold |

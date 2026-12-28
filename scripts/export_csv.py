@@ -48,7 +48,8 @@ def read(book, tab, header_row, skip):
     for row in rows:
         if row[0] in (None, ""):
             continue
-        if skip is None and not row[header.index("GPU or chip")]:
+        # Skip the "My rig" rows: they are each person's own computer, not part of the list.
+        if skip is None and (str(row[0]).startswith("My rig") or not row[header.index("GPU or chip")]):
             continue
         out.append([clean(row[i]) for i in keep])
     return names, out
