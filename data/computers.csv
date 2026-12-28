@@ -1,0 +1,61 @@
+Rig,GPU or chip,How many,"RAM, or unified memory (GB)",RAM type,System,App,Why it is listed
+RTX 5070 12GB PC,NVIDIA RTX 5070 12GB,1,32,"DDR5-6000, 2 sticks",Windows,LM Studio,"Steam survey no. 1, 3.91%"
+RTX 3060 12GB PC,NVIDIA RTX 3060 12GB,1,16,"DDR4-3200, 2 sticks",Windows,LM Studio,"Steam no. 2, 3.74%. Most listed card on Hugging Face"
+RTX 4060 laptop,NVIDIA RTX 4060 Laptop 8GB,1,16,"DDR5-5600, 2 sticks",Windows,LM Studio,"Steam no. 3, 3.61%"
+RTX 4060 8GB PC,NVIDIA RTX 4060 8GB,1,16,"DDR5-5600, 2 sticks",Windows,LM Studio,"Steam no. 4, 3.44%"
+RTX 3050 8GB PC,NVIDIA RTX 3050 8GB,1,16,"DDR4-3200, 2 sticks",Windows,LM Studio,"Steam no. 5, 3.26%"
+RTX 5060 8GB PC,NVIDIA RTX 5060 8GB,1,32,"DDR5-6000, 2 sticks",Windows,LM Studio,"Steam no. 6, 3.20%"
+RTX 5060 Ti 16GB PC,NVIDIA RTX 5060 Ti 16GB,1,32,"DDR5-6000, 2 sticks",Windows,LM Studio,"Steam no. 7, 2.74%"
+RTX 5060 laptop,NVIDIA RTX 5060 Laptop 8GB,1,32,"DDR5-5600, 2 sticks",Windows,LM Studio,"Steam no. 8, 2.70%"
+GTX 1650 4GB PC,NVIDIA GTX 1650 4GB,1,16,"DDR4-3200, 2 sticks",Windows,LM Studio,"Steam no. 9, 2.41%"
+RTX 4060 Ti 16GB PC,NVIDIA RTX 4060 Ti 16GB,1,32,"DDR5-5600, 2 sticks",Windows,LM Studio,"Steam no. 10, 2.22%"
+RTX 5070 Ti 16GB PC,NVIDIA RTX 5070 Ti 16GB,1,32,"DDR5-6000, 2 sticks",Windows,LM Studio,Steam 1.95%
+RTX 5080 16GB PC,NVIDIA RTX 5080 16GB,1,64,"DDR5-6000, 2 sticks",Windows,LM Studio,Steam 1.84%
+"RTX 3090 24GB, Windows",NVIDIA RTX 3090 24GB,1,64,"DDR4-3200, 2 sticks",Windows,LM Studio,24 GB is the most common size for local AI
+"RTX 3090 24GB, Linux",NVIDIA RTX 3090 24GB,1,64,"DDR4-3200, 2 sticks",Linux,llama.cpp,"The usual value pick, used"
+"RTX 4090 24GB, Windows",NVIDIA RTX 4090 24GB,1,64,"DDR5-6000, 2 sticks",Windows,LM Studio,Common pairing on Hugging Face
+"RTX 4090 24GB, Linux",NVIDIA RTX 4090 24GB,1,96,"DDR5-6000, 2 sticks",Linux,llama.cpp,Common local AI build
+"RTX 5090 32GB, Windows",NVIDIA RTX 5090 32GB,1,64,"DDR5-6000, 2 sticks",Windows,LM Studio,Common pairing on Hugging Face
+"RTX 5090 32GB, Linux",NVIDIA RTX 5090 32GB,1,128,"DDR5-6000, 2 sticks",Linux,llama.cpp,High-end single card
+"2x RTX 3090, Linux",NVIDIA RTX 3090 24GB,2,128,"DDR4-3200, 2 sticks",Linux,llama.cpp,Cheapest route to 48 GB
+"2x RTX 4090, Linux",NVIDIA RTX 4090 24GB,2,128,"DDR5-6000, 2 sticks",Linux,vLLM,Power-user standard on r/LocalLLaMA
+"RTX PRO 6000 96GB, Linux",NVIDIA RTX PRO 6000 96GB,1,128,"DDR5-6000, 2 sticks",Linux,vLLM,Workstation tier
+RX 9070 XT 16GB PC,AMD RX 9070 XT 16GB,1,32,"DDR5-6000, 2 sticks",Windows,LM Studio,"Top AMD card on Steam, 1.68%"
+RX 9060 XT 16GB PC,AMD RX 9060 XT 16GB,1,32,"DDR5-6000, 2 sticks",Windows,LM Studio,Steam 0.92%
+RX 9070 16GB PC,AMD RX 9070 16GB,1,32,"DDR5-6000, 2 sticks",Windows,LM Studio,Current AMD mid range
+RX 7800 XT 16GB PC,AMD RX 7800 XT 16GB,1,32,"DDR5-5600, 2 sticks",Windows,LM Studio,Common AMD 16 GB card
+RX 6700 XT 12GB PC,AMD RX 6700 XT 12GB,1,32,"DDR4-3200, 2 sticks",Windows,LM Studio,Older AMD 12 GB card
+RX 6600 8GB PC,AMD RX 6600 8GB,1,16,"DDR4-3200, 2 sticks",Windows,LM Studio,Older AMD budget card
+RX 7900 XT 20GB PC,AMD RX 7900 XT 20GB,1,32,"DDR5-5600, 2 sticks",Windows,LM Studio,Seen in Hugging Face setups
+"RX 7900 XTX 24GB, Windows",AMD RX 7900 XTX 24GB,1,64,"DDR5-6000, 2 sticks",Windows,LM Studio,Fastest consumer Radeon for local AI
+"RX 7900 XTX 24GB, Linux",AMD RX 7900 XTX 24GB,1,64,"DDR5-6000, 2 sticks",Linux,llama.cpp,Fastest consumer Radeon for local AI
+"Radeon R9700 32GB, Linux",AMD Radeon AI PRO R9700 32GB,1,64,"DDR4-3200, 2 sticks",Windows,LM Studio,32 GB without NVIDIA
+"Ryzen AI Max+ 395 128GB, Windows",AMD Ryzen AI Max+ 395,1,128,Built in (unified),Windows,LM Studio,Cheapest 128 GB box. In the Hugging Face top 50
+"Ryzen AI Max+ 395 128GB, Linux",AMD Ryzen AI Max+ 395,1,128,Built in (unified),Linux,llama.cpp,Same box with more memory for the GPU
+"Ryzen AI Max+ 395 64GB, Windows",AMD Ryzen AI Max+ 395,1,64,Built in (unified),Windows,LM Studio,Smaller version
+"Ryzen laptop, 32GB",Integrated graphics (AMD Ryzen),1,32,LPDDR5X-7500 (laptop),Windows,LM Studio,"Integrated Radeon, 1.70% on Steam"
+Arc B580 12GB PC,Intel Arc B580 12GB,1,32,"DDR5-6000, 2 sticks",Windows,LM Studio,Best-known Arc card
+Arc B570 10GB PC,Intel Arc B570 10GB,1,16,"DDR5-5600, 2 sticks",Windows,LM Studio,Budget Arc card
+Arc A770 16GB PC,Intel Arc A770 16GB,1,32,"DDR5-5600, 2 sticks",Windows,LM Studio,Older 16 GB Arc card
+Arc A750 8GB PC,Intel Arc A750 8GB,1,16,"DDR4-3200, 2 sticks",Windows,LM Studio,Older 8 GB Arc card
+Arc Pro B50 16GB PC,Intel Arc Pro B50 16GB,1,32,"DDR5-5600, 2 sticks",Windows,LM Studio,Small workstation card
+"Arc Pro B60 24GB, Linux",Intel Arc Pro B60 24GB,1,64,"DDR5-6000, 2 sticks",Linux,llama.cpp,Low-cost 24 GB card
+"Arc Pro B70 32GB, Linux",Intel Arc Pro B70 32GB,1,64,"DDR5-6000, 2 sticks",Linux,llama.cpp,Intel's 32 GB card
+"2x Arc Pro B70, Linux",Intel Arc Pro B70 32GB,2,128,"DDR5-6000, 2 sticks",Linux,vLLM,64 GB of Intel GPU memory
+"Intel Core Ultra laptop, 32GB",Integrated graphics (Intel Core Ultra),1,32,LPDDR5X-8533 (laptop),Windows,LM Studio,"Intel integrated graphics, 1.77% on Steam"
+"Office PC, no GPU, 16GB",No GPU (processor only),1,16,"DDR4-3200, 2 sticks",Windows,LM Studio,Processor-only setups are 13% of Hugging Face's top 100
+"Desktop, no GPU, 64GB, Linux",No GPU (processor only),1,64,"DDR5-6000, 2 sticks",Linux,llama.cpp,Home server
+MacBook Air M1 16GB,Apple M1,1,16,Built in (unified),macOS,LM Studio,"Base M1: 4,499 Hugging Face users"
+MacBook Pro M1 Pro 32GB,Apple M1 Pro,1,32,Built in (unified),macOS,LM Studio,Most listed Apple chip on Hugging Face
+MacBook Pro M3 Pro 36GB,Apple M3 Pro,1,36,Built in (unified),macOS,LM Studio,"3,141 Hugging Face users"
+Mac mini M4 16GB,Apple M4,1,16,Built in (unified),macOS,LM Studio,M4 is the largest Apple family there
+Mac mini M4 Pro 48GB,Apple M4 Pro,1,48,Built in (unified),macOS,LM Studio,Common local AI pick
+Mac Studio M4 Max 64GB,Apple M4 Max (40-core GPU),1,64,Built in (unified),macOS,LM Studio,Common local AI pick
+MacBook Pro M4 Max 128GB,Apple M4 Max (40-core GPU),1,128,Built in (unified),macOS,LM Studio,Common local AI laptop
+MacBook M5 32GB,Apple M5,1,32,Built in (unified),macOS,LM Studio,"M5: 2,907 Hugging Face users"
+Mac mini M5 Pro 64GB,Apple M5 Pro,1,64,Built in (unified),macOS,LM Studio,Current starter box
+Mac Studio M5 Max 128GB,Apple M5 Max (40-core GPU),1,128,Built in (unified),macOS,LM Studio,Fastest 128 GB unified box in one guide
+Mac Studio M3 Ultra 256GB,Apple M3 Ultra,1,256,Built in (unified),macOS,LM Studio,Used or refurbished
+Mac Studio M5 Ultra 256GB,Apple M5 Ultra,1,256,Built in (unified),macOS,LM Studio,Current top Mac
+Mac Studio M5 Ultra 512GB,Apple M5 Ultra,1,512,Built in (unified),macOS,LM Studio,Largest Mac
+NVIDIA DGX Spark 128GB,NVIDIA DGX Spark (GB10),1,128,Built in (unified),Linux,vLLM,In the Hugging Face top 40

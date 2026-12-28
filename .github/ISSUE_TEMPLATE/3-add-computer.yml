@@ -1,0 +1,46 @@
+name: Add a computer or GPU
+description: Ask for a computer setup, graphics card or chip to be added
+title: "Add computer: "
+labels: ["new computer"]
+body:
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU or chip
+      description: Include its memory size
+      placeholder: NVIDIA RTX 4070 12GB
+    validations:
+      required: true
+  - type: input
+    id: count
+    attributes:
+      label: How many?
+      value: "1"
+  - type: input
+    id: ram
+    attributes:
+      label: System RAM (GB) and type
+      description: For a Mac, the unified memory
+      placeholder: 32 GB DDR5-6000, 2 sticks
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options:
+        - Windows
+        - Linux
+        - macOS
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: App you use (optional)
+      placeholder: LM Studio, Ollama, llama.cpp
+  - type: textarea
+    id: speeds
+    attributes:
+      label: Speeds you've measured (optional)
+      description: Model, build size and tokens per second

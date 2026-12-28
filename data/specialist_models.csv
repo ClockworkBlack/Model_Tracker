@@ -1,0 +1,147 @@
+Type,Model,Access,Score,Price (USD),GPU memory to run it (GB),Size (parameters),Released,Licence,Licence covers the US?,Developer,Notes,Released in the 12 months?,Source,Better,Rank
+Image generation,GPT Image 2.6 Sunburst (max),Closed,1265,210.72,,,Nov 2026,Proprietary,,OpenAI,,Yes,"S102, S103",Higher,1
+Image generation,GPT Image 2.6 Flare (max),Closed,1229,210.72,,,Nov 2026,Proprietary,,OpenAI,,Yes,"S102, S103",Higher,2
+Image generation,GPT Image 2.5 Sunburst (max),Closed,1229,210.72,,,Sep 2026,Proprietary,,OpenAI,,Yes,"S102, S103",Higher,2
+Image generation,GPT Image 2.5 Flare (max),Closed,1214,210.72,,,Sep 2026,Proprietary,,OpenAI,,Yes,"S102, S103",Higher,4
+Image generation,Nano Banana 3,Closed,1214,33.6,,,Dec 2026,Proprietary,,Google,,Yes,"S102, S103",Higher,4
+Image generation,MAI-Image-2.7,Closed,1206,34.82,,,Nov 2026,Proprietary,,Microsoft,,Yes,"S102, S103",Higher,6
+Image generation,GPT Image 2 (high),Closed,1200,211,,,Apr 2026,Proprietary,,OpenAI,,Yes,"S102, S103",Higher,7
+Image generation,Muse Image 2,Closed,1186,10,,,Dec 2026,Proprietary,,Meta,,Yes,"S102, S103",Higher,8
+Image generation,FLUX 3.1 Image (Fast),Closed,1185,15,,,Dec 2026,Proprietary,,Black Forest Labs,,Yes,"S102, S103",Higher,9
+Image generation,FLUX 3.1 Image (Quality),Closed,1183,30,,,Dec 2026,Proprietary,,Black Forest Labs,,Yes,"S102, S103",Higher,10
+Image generation,Kling Image 4.0,Closed,1178,63,,,Nov 2026,Proprietary,,Kuaishou,,Yes,"S102, S103",Higher,11
+Image generation,Nano Banana 2.1,Closed,1169,33.6,,,Oct 2026,Proprietary,,Google,,Yes,"S102, S103",Higher,12
+Image generation,Grok Imagine Image 2.0,Closed,1166,60,,,Aug 2026,Proprietary,,SpaceXAI,,Yes,"S102, S103",Higher,13
+Image generation,MAI-Image-2.7-Flash,Closed,1163,10.24,,,Nov 2026,Proprietary,,Microsoft,,Yes,"S102, S103",Higher,14
+Image generation,Canva Craft,Closed,1157,30,,,Oct 2026,Proprietary,,Canva,,Yes,"S102, S103",Higher,15
+Image generation,Nano Banana 2,Closed,1146,67,,,Feb 2026,Proprietary,,Google,,Yes,"S102, S103",Higher,16
+Image generation,Seedream 5.5,Closed,1134,20,,,Nov 2026,Proprietary,,ByteDance,,Yes,"S102, S103",Higher,17
+Image generation,Muse Image,Closed,1127,10,,,Jul 2026,Proprietary,,Meta,,Yes,"S102, S103",Higher,18
+Image generation,FLUX 3 Image,Closed,1115,48,,,Oct 2026,Proprietary,,Black Forest Labs,,Yes,"S102, S103",Higher,19
+Image generation,Ming-Image-0.2-Design,Open,1094,14.97,24,,Nov 2026,MIT,,Ant Group (InclusionAI),24 GB uses the 8-bit files.,Yes,"S102, S103",Higher,20
+Image generation,Qwen-Image-3.0-Pro,Closed,1093,40,,,Jul 2026,Proprietary,,Alibaba (Qwen),,Yes,"S102, S103",Higher,21
+Image generation,Qwen-Image-3.0,Closed,1078,30,,,Jul 2026,Proprietary,,Alibaba (Qwen),,Yes,"S102, S103",Higher,22
+Image generation,MiniMax H3-Image,Open,1064,21.79,24,,Nov 2026,"MiniMax licence, free under $1M revenue",No,MiniMax,"The licence does not cover the US, EU, UK or South Korea. 24 GB is for a compressed build at 1024 x 1024.",Yes,"S102, S103",Higher,23
+Image generation,Qwen-Image-2.1,Open,1046,,16,,Sep 2026,Research and evaluation only,,Alibaba (Qwen),16 GB uses 8-bit and 4-bit files.,Yes,"S102, S103",Higher,24
+Image generation,FLUX 3 Image Klein,Open,1037,9,8,,Oct 2026,Free under $5M revenue,,Black Forest Labs,8 GB uses the 8-bit build.,Yes,"S102, S103",Higher,25
+Image generation,Fibo 2.0 Dev,Open,1036,32,32,,Oct 2026,Non-commercial,,Bria,Memory is a guide's estimate. About 24 GB with offloading.,Yes,"S102, S103",Higher,26
+Image generation,Ideogram 4.0,Open,1024,,24,,2026,Non-commercial,,Ideogram,Score from a 16 Dec guide.,Yes,"S102, S103",Higher,27
+Image generation,Ideogram 4.6 Dev,Open,,,24,,Dec 2026,Free under $1M revenue,,Ideogram,Too new for a score.,Yes,"S102, S103",Higher,No score
+Image generation,FLUX.2 klein 4B,Open,,,13,4B,Jan 2026,Apache 2.0,,Black Forest Labs,No score found. The most permissive licence here with MIT.,Yes,"S102, S103",Higher,No score
+Video generation,Kling 4.5 Preview,Closed,1269,14.76,,,Dec 2026,Proprietary,,Kuaishou,,Yes,"S104, S105, S106",Higher,1
+Video generation,Muse Video 2 (720p),Closed,1262,4.8,,,Dec 2026,Proprietary,,Meta,,Yes,"S104, S105, S106",Higher,2
+Video generation,Dreamina Seedance 2.6,Closed,1238,37.32,,,Dec 2026,Proprietary,,ByteDance,,Yes,"S104, S105, S106",Higher,3
+Video generation,PixVerse V7,Closed,1208,8.45,,,Dec 2026,Proprietary,,PixVerse,,Yes,"S104, S105, S106",Higher,4
+Video generation,HappyWan,Closed,1197,12,,,Dec 2026,Proprietary,,Not stated,,Yes,"S104, S105, S106",Higher,5
+Video generation,Agnes Video 3.0 Preview,Closed,1174,4.8,,,Dec 2026,Proprietary,,Not stated,,Yes,"S104, S105, S106",Higher,6
+Video generation,Utopai X,Closed,1172,,,,Sep 2026,Proprietary,,Utopai,No public API.,Yes,"S104, S105, S106",Higher,7
+Video generation,Wan 3.0,Closed,1168,12,,,Aug 2026,Proprietary,,Alibaba,,Yes,"S104, S105, S106",Higher,8
+Video generation,MiniMax H3 (768p),Open,1162,4.8,16,33B,Aug 2026,MiniMax H3 licence,No,MiniMax,"The licence does not cover the US, EU, UK or South Korea. 16 GB uses a compressed build; owners report 6 GB cards working slowly.",Yes,"S104, S105, S106",Higher,9
+Video generation,Hyperflow H3,Open,1157,9,,,Sep 2026,Not verified,,Not stated,Memory needs and licence not found.,Yes,"S104, S105, S106",Higher,10
+Video generation,Dreamina Seedance 2.5,Closed,1152,34.12,,,Jul 2026,Proprietary,,ByteDance,,Yes,"S104, S105, S106",Higher,11
+Video generation,FLUX 3 Max,Closed,1150,8.7,,,Oct 2026,Proprietary,,Black Forest Labs,,Yes,"S104, S105, S106",Higher,12
+Video generation,Gemini Omni Flash 1.2,Closed,1149,6.26,,,Nov 2026,Proprietary,,Google,,Yes,"S104, S105, S106",Higher,13
+Video generation,MAGI-2,Closed,1149,4.8,,,Nov 2026,Proprietary,,Not stated,An earlier preview was listed as open.,Yes,"S104, S105, S106",Higher,13
+Video generation,MiniMax H3 Max,Closed,1149,9.6,,,Aug 2026,Proprietary,,MiniMax,,Yes,"S104, S105, S106",Higher,13
+Video generation,HeyGen Video 1,Closed,1146,2.4,,,Oct 2026,Proprietary,,HeyGen,,Yes,"S104, S105, S106",Higher,16
+Video generation,Kling 4.0,Closed,1143,12.6,,,Oct 2026,Proprietary,,Kuaishou,,Yes,"S104, S105, S106",Higher,17
+Video generation,SkyReels V4,Closed,1134,21,,,Mar 2026,Proprietary,,Skywork,,Yes,"S104, S105, S106",Higher,18
+Video generation,Pika H3 Flex,Open,1119,2.1,,,Oct 2026,Not verified,,Pika,Memory needs and licence not found.,Yes,"S104, S105, S106",Higher,19
+Video generation,FLUX 3.1 (Quality),Closed,1097,13.2,,,Dec 2026,Proprietary,,Black Forest Labs,,Yes,"S104, S105, S106",Higher,20
+Video generation,Grok Imagine Video 1.5,Closed,1049,15,,,May 2026,Proprietary,,SpaceXAI,,Yes,"S104, S105, S106",Higher,21
+Video generation,Kling 3.0 Omni 1080p (Pro),Closed,1012,8.4,,,Feb 2026,Proprietary,,Kuaishou,,Yes,"S104, S105, S106",Higher,22
+Video generation,LTX-2.5 (Fast),Open,933,7.8,32,22B,Aug 2026,"LTX licence, free under $10M revenue",,Lightricks,Native 4K and sound. 32 GB is the maker's minimum.,Yes,"S104, S105, S106",Higher,23
+Video generation,HunyuanVideo 1.5,Open,,,14,8.3B,2025,Tencent Hunyuan licence,,Tencent,Older. Up to 720p. 14 GB with offloading.,No,"S104, S105, S106",Higher,Older
+Video generation,Wan 2.2 TI2V 5B,Open,,,24,5B,Jul 2025,Apache 2.0,,Alibaba,Older. Up to 720p.,No,"S104, S105, S106",Higher,Older
+Video generation,Wan 2.1 T2V 1.3B,Open,,,8.2,1.3B,2025,Apache 2.0,,Alibaba,Older. The lightest choice.,No,"S104, S105, S106",Higher,Older
+Text to speech,Qwen-Audio-3.1-TTS-Plus,Closed,1367,19.31,,,Oct 2026,Proprietary,,Alibaba (Qwen),,Yes,"S107, S108, S109",Higher,1
+Text to speech,Voxtral 3.1 TTS,Closed,1349,13,,,Dec 2026,Proprietary,,Mistral AI,,Yes,"S107, S108, S109",Higher,2
+Text to speech,Fish Audio S3 Pro,Closed,1346,15,,,Dec 2026,Proprietary,,Fish Audio,,Yes,"S107, S108, S109",Higher,3
+Text to speech,Eleven v4 Turbo,Closed,1345,40,,,Sep 2026,Proprietary,,ElevenLabs,,Yes,"S107, S108, S109",Higher,4
+Text to speech,Eleven v4,Closed,1344,80,,,Sep 2026,Proprietary,,ElevenLabs,,Yes,"S107, S108, S109",Higher,5
+Text to speech,Gradium TTS,Closed,1325,39,,,Nov 2026,Proprietary,,Gradium,,Yes,"S107, S108, S109",Higher,6
+Text to speech,StepAudio 3 TTS,Closed,1311,14,,,Nov 2026,Proprietary,,StepFun,,Yes,"S107, S108, S109",Higher,7
+Text to speech,MOSS-TTS-2.0-Pro-Preview,Closed,1310,2.99,,,Dec 2026,Proprietary,,OpenMOSS,,Yes,"S107, S108, S109",Higher,8
+Text to speech,Lightning V3.1 Pro,Closed,1303,19.5,,,Oct 2026,Proprietary,,Smallest.ai,,Yes,"S107, S108, S109",Higher,9
+Text to speech,Simba 3.5,Closed,1302,6.58,,,Nov 2026,Proprietary,,Speechify,,Yes,"S107, S108, S109",Higher,10
+Text to speech,Sonic 3.6,Closed,1300,49,,,Aug 2026,Proprietary,,Cartesia,,Yes,"S107, S108, S109",Higher,11
+Text to speech,Gemini 3.8 Flash TTS,Closed,1289,16.49,,,Sep 2026,Proprietary,,Google,,Yes,"S107, S108, S109",Higher,12
+Text to speech,Fish Audio Drama 3,Open,1285,15,48,"35B, 3B active",Oct 2026,Free under $500K revenue,,Fish Audio,"Memory is a third-party figure. 83 languages, voice cloning.",Yes,"S107, S108, S109",Higher,13
+Text to speech,Realtime TTS-2,Closed,1281,20.83,,,Aug 2026,Proprietary,,Inworld,,Yes,"S107, S108, S109",Higher,14
+Text to speech,Gemini 3.8 Flash-Lite TTS,Closed,1272,11.03,,,Sep 2026,Proprietary,,Google,,Yes,"S107, S108, S109",Higher,15
+Text to speech,Breeze TTS 2,Open,1237,34,12,3B,Aug 2026,"Research, non-commercial",,BreezeBlue,"Two languages, voice cloning.",Yes,"S107, S108, S109",Higher,16
+Text to speech,AssemblyAI-TTS-1,Closed,1208,15,,,Oct 2026,Proprietary,,AssemblyAI,,Yes,"S107, S108, S109",Higher,17
+Text to speech,Eleven v3,Closed,1201,100,,,Feb 2026,Proprietary,,ElevenLabs,,Yes,"S107, S108, S109",Higher,18
+Text to speech,Ming-3.0-tts,Open,1175,,4,0.5B,Oct 2026,MIT,,Ant Group (InclusionAI),Memory estimated. Voice cloning.,Yes,"S107, S108, S109",Higher,19
+Text to speech,Speech 2.8 HD,Closed,1174,100,,,Feb 2026,Proprietary,,MiniMax,,Yes,"S107, S108, S109",Higher,20
+Text to speech,SpaceXAI TTS,Closed,1169,15,,,Mar 2026,Proprietary,,SpaceXAI,,Yes,"S107, S108, S109",Higher,21
+Text to speech,Phonon 31M,Open,1107,,1,31M,Oct 2026,Apache 2.0,,Gradium,"English only. Runs on a processor, no GPU needed.",Yes,"S107, S108, S109",Higher,22
+Text to speech,Fish Audio S2 Pro,Open,1101,,12,5B,Mar 2026,Research,,Fish Audio,Memory estimated. 80-plus languages.,Yes,"S107, S108, S109",Higher,23
+Text to speech,Voxtral TTS,Open,1095,,16,4B,Mar 2026,CC BY-NC 4.0,,Mistral AI,,Yes,"S107, S108, S109",Higher,24
+Text to speech,Magpie-Multilingual v2607,Open,1060,,1,357M,Jul 2026,NVIDIA Open Model License,,NVIDIA,Memory estimated. 12 languages.,Yes,"S107, S108, S109",Higher,25
+Text to speech,Higgs Audio V3,Open,1031,,12,4B,Jun 2026,"Research, non-commercial",,Boson AI,Memory estimated. 100-plus languages.,Yes,"S107, S108, S109",Higher,26
+Text to speech,VoxCPM2,Open,,,8,2B,Apr 2026,Apache 2.0,,Not stated,"No score found. 30 languages, voice cloning.",Yes,"S107, S108, S109",Higher,No score
+Text to speech,Qwen3-TTS 1.7B,Open,,,6,1.7B,Jan 2026,Apache 2.0,,Alibaba (Qwen),No score found. Memory estimated. Voice cloning.,Yes,"S107, S108, S109",Higher,No score
+Text to speech,Kokoro 82M,Open,1060,,2,82M,Jan 2025,Apache 2.0,,hexgrad,"Older. Runs on a processor, no GPU needed.",No,"S107, S108, S109",Higher,Older
+Speech to text,Seed ASR 2.5,Closed,1.59,2,,,,Proprietary,,ByteDance,28x real time.,Yes,"S110, S111",Lower,1
+Speech to text,Fun-Realtime-ASR-preview,Closed,1.67,2.82,,,,Proprietary,,Alibaba,21x real time.,Yes,"S110, S111",Lower,2
+Speech to text,Scribe v3,Closed,1.87,3.33,,,,Proprietary,,ElevenLabs,108x real time.,Yes,"S110, S111",Lower,3
+Speech to text,MAI-Transcribe-2.5,Closed,1.88,1.67,,,,Proprietary,,Microsoft,300x real time.,Yes,"S110, S111",Lower,4
+Speech to text,Voxtral Small Transcribe 3.1,Closed,1.96,4,,,,Proprietary,,Mistral AI,45x real time.,Yes,"S110, S111",Lower,5
+Speech to text,MAI-Transcribe-2,Closed,1.97,1.67,,,,Proprietary,,Microsoft,351x real time.,Yes,"S110, S111",Lower,6
+Speech to text,Zoom Scribe V2.1 Pro,Closed,1.98,5.83,,,,Proprietary,,Zoom,208x real time.,Yes,"S110, S111",Lower,7
+Speech to text,Voxtral Mini Transcribe 3.1,Closed,1.98,3.5,,,,Proprietary,,Mistral AI,91x real time.,Yes,"S110, S111",Lower,7
+Speech to text,Scribe v2,Closed,2.11,3.67,,,,Proprietary,,ElevenLabs,98x real time.,Yes,"S110, S111",Lower,9
+Speech to text,Gemini Transcribe 1,Closed,2.14,3.2,,,,Proprietary,,Google,154x real time.,Yes,"S110, S111",Lower,10
+Speech to text,SOV-Transcribe-1,Open,2.17,,65,27B,,Not verified,,Salesforce,Memory estimated at 16-bit.,Yes,"S110, S111",Lower,11
+Speech to text,Grok Voice Transcribe 2.0,Closed,2.23,1.67,,,,Proprietary,,SpaceXAI,154x real time.,Yes,"S110, S111",Lower,12
+Speech to text,Cohere Transcribe 2,Open,2.29,1.5,5,2B,,Not verified,,Cohere,Memory estimated. 14 languages. 294x real time.,Yes,"S110, S111",Lower,13
+Speech to text,AssemblyAI-STT-3.7,Closed,2.44,3.5,,,,Proprietary,,AssemblyAI,115x real time.,Yes,"S110, S111",Lower,14
+Speech to text,StepAudio 3 ASR,Closed,2.46,6.67,,,,Proprietary,,StepFun,81x real time.,Yes,"S110, S111",Lower,15
+Speech to text,Gemini 3.5 Transcribe,Closed,2.54,5,,,,Proprietary,,Google,117x real time.,Yes,"S110, S111",Lower,16
+Speech to text,Azure Speech 11-2026,Closed,2.56,6,,,Nov 2026,Proprietary,,Microsoft,270x real time.,Yes,"S110, S111",Lower,17
+Speech to text,Soniox v6 Async,Closed,2.86,1.66,,,,Proprietary,,Soniox,61x real time.,Yes,"S110, S111",Lower,18
+Speech to text,GPT Transcribe,Closed,3.25,4.5,,,,Proprietary,,OpenAI,61x real time.,Yes,"S110, S111",Lower,19
+Speech to text,Nova-3,Closed,3.31,4.3,,,,Proprietary,,Deepgram,"613x real time, the fastest here.",Yes,"S110, S111",Lower,20
+Speech to text,Nemotron 3.5 Transcribe,Open,3.36,2,32,"34B, 4B active",Oct 2026,OpenMDW-1.1,,NVIDIA,32 GB uses NVIDIA's 4-bit build. 40 languages.,Yes,"S110, S111",Lower,21
+Speech to text,Cohere Transcribe 03-2026,Open,4.52,0,5,2B,Mar 2026,Apache 2.0,,Cohere,Memory estimated.,Yes,"S110, S111",Lower,22
+Speech to text,Qwen3-ASR-1.7B,Open,,,4,1.7B,,Not verified,,Alibaba (Qwen),No score on this test. 6.15% on the Open ASR leaderboard. Memory estimated. 30 languages.,Yes,"S110, S111",Lower,No score
+Speech to text,Granite Speech 5.0 2B,Open,,,5,2B,,Not verified,,IBM,No score on this test. 6.68% on the Open ASR leaderboard. Memory estimated.,Yes,"S110, S111",Lower,No score
+Speech to text,Voxtral Small 24B,Open,2.69,4,55,24B,2025,Not verified,,Mistral AI,Older. Memory estimated at 16-bit.,No,"S110, S111",Lower,Older
+Speech to text,Whisper Large v3,Open,3.93,6.78,4,1.5B,2023,Not verified,,OpenAI,Older. Memory estimated. 99 languages. Scores run from 3.93 to 9.92% depending on the host.,No,"S110, S111",Lower,Older
+Speech to text,Parakeet TDT 0.6B v3,Open,4.48,1.5,2,0.6B,2025,Not verified,,NVIDIA,Older. Memory estimated. 443x real time.,No,"S110, S111",Lower,Older
+Coding,Claude Opus 5.5,Closed,89.9,,,,22 Sep 2026,Proprietary,,Anthropic,General model.,Yes,"S112, S113, S114",Higher,1
+Coding,Tencent Hy4 preview,Open,65.7,,501,770B,28 Aug 2026,Apache 2.0,,Tencent,General model.,Yes,"S112, S113, S114",Higher,2
+Coding,Claude Opus 4.7,Closed,64.3,,,,16 Apr 2026,Proprietary,,Anthropic,General model.,Yes,"S112, S113, S114",Higher,3
+Coding,GPT-5.6 Terra,Closed,63.4,,,,9 Jul 2026,Proprietary,,OpenAI,General model.,Yes,"S112, S113, S114",Higher,4
+Coding,Claude Sonnet 5,Closed,63.2,,,,30 Jun 2026,Proprietary,,Anthropic,General model.,Yes,"S112, S113, S114",Higher,5
+Coding,GPT-5.6 Luna,Closed,62.7,,,,9 Jul 2026,Proprietary,,OpenAI,General model.,Yes,"S112, S113, S114",Higher,6
+Coding,Qwen3.8-Flash-Next,Open,62.5,,115,"180B, 6B active",26 Aug 2026,Not verified,,Alibaba (Qwen),General model.,Yes,"S112, S113, S114",Higher,7
+Coding,GLM-5.2,Open,62.1,,475,753B,16 Jun 2026,MIT,,Z.ai (Zhipu),General model.,Yes,"S112, S113, S114",Higher,8
+Coding,Qwen3.8 27B,Open,61.7,,19,27.8B,14 Aug 2026,Apache 2.0,,Alibaba (Qwen),General model. The best score that fits one 24 GB card.,Yes,"S112, S113, S114",Higher,9
+Coding,Laguna S 2.1,Open,59.4,,72,"118B, 8B active",21 Jul 2026,OpenMDW-1.1,,Poolside,Coding specialist. Memory from the 4-bit file size plus 5%.,Yes,"S112, S113, S114",Higher,10
+Coding,MiniMax M3,Open,59,,270,"427B, 23B active",12 Jun 2026,MiniMax Community License,,MiniMax,General model.,Yes,"S112, S113, S114",Higher,11
+Coding,Kimi K2.6,Open,58.6,,600,"1,027B",20 Apr 2026,Not verified,,Moonshot AI,General model.,Yes,"S112, S113, S114",Higher,12
+Coding,GPT-5.4,Closed,57.7,,,,5 Mar 2026,Proprietary,,OpenAI,General model.,Yes,"S112, S113, S114",Higher,13
+Coding,Inkling,Open,54.3,,600,952B,15 Jul 2026,Apache 2.0,,Thinking Machines Lab,General model.,Yes,"S112, S113, S114",Higher,14
+Coding,Qwen3.6-35B-A3B,Open,49.5,,23,"35B, 3B active",16 Apr 2026,Apache 2.0,,Alibaba (Qwen),General model.,Yes,"S112, S113, S114",Higher,15
+Coding,Laguna XS 2.1,Open,47.6,,21,"33B, 3B active",2 Jul 2026,Not verified,,Poolside,Coding specialist. Memory estimated from size. The maker says a 36 GB Mac runs it.,Yes,"S112, S113, S114",Higher,16
+Coding,Qwen3-Coder-Next,Open,44.3,,46,"80B, 3B active",4 Feb 2026,Apache 2.0,,Alibaba (Qwen),Coding specialist. Built for coding agents.,Yes,"S112, S113, S114",Higher,17
+Coding,North Mini Code 1.0,Open,40.2,,20,"30B, 3B active",9 Jun 2026,Apache 2.0,,Cohere,Coding specialist. Memory estimated from size.,Yes,"S112, S113, S114",Higher,18
+Coding,Kimi K2.7 Code,Open,,,600,"1,027B, 32B active",12 Jun 2026,Modified MIT,,Moonshot AI,Coding specialist. No score found on this test.,Yes,"S112, S113, S114",Higher,No score
+Coding,Devstral 2,Open,,,80,123B,Dec 2025,Modified MIT,,Mistral AI,Older. Coding specialist. 72.2% on the easier SWE-bench Verified. Memory estimated from size.,No,"S112, S113, S114",Higher,Older
+Coding,Devstral Small 2,Open,,,14,24B,Dec 2025,Apache 2.0,,Mistral AI,Older. Coding specialist. 68.0% on the easier SWE-bench Verified.,No,"S112, S113, S114",Higher,Older
+Embeddings (search and RAG),harrier-oss-v1-27b,Open,74.31,,65,27B,Mar 2026,MIT,,Microsoft,Memory estimated at 16-bit.,Yes,"S115, S116",Higher,1
+Embeddings (search and RAG),harrier-oss-v1-0.6b,Open,69.17,,2,0.6B,Mar 2026,MIT,,Microsoft,Memory estimated. Close to models many times its size.,Yes,"S115, S116",Higher,2
+Embeddings (search and RAG),jina-embeddings-v5-text-small,Open,67,,2,0.7B,Feb 2026,CC BY-NC 4.0,,Jina AI,Memory estimated.,Yes,"S115, S116",Higher,3
+Embeddings (search and RAG),jina-embeddings-v5-text-nano,Open,65.5,,1,0.24B,Feb 2026,CC BY-NC 4.0,,Jina AI,Memory estimated.,Yes,"S115, S116",Higher,4
+Embeddings (search and RAG),voyage-4-large,Closed,,0.12,,,Jan 2026,Proprietary,,Voyage (MongoDB),No full score published.,Yes,"S115, S116",Higher,No score
+Embeddings (search and RAG),Gemini Embedding 2,Closed,,0.2,,,Mar 2026,Proprietary,,Google,"No full score published. Covers text, images, video, audio and PDF.",Yes,"S115, S116",Higher,No score
+Embeddings (search and RAG),voyage-4-lite,Closed,,0.02,,,Jan 2026,Proprietary,,Voyage (MongoDB),No full score published.,Yes,"S115, S116",Higher,No score
+Embeddings (search and RAG),F2LLM-v2-14B,Open,,,34,14B,Mar 2026,Not verified,,Ant Group,No comparable score read. Memory estimated.,Yes,"S115, S116",Higher,No score
+Embeddings (search and RAG),Nemotron-3-Embed-8B,Open,,,19,8B,Jul 2026,OpenMDW-1.1,,NVIDIA,Benchmark coverage incomplete. Memory estimated.,Yes,"S115, S116",Higher,No score
+Embeddings (search and RAG),granite-embedding-311m-r2,Open,,,1,0.3B,Apr 2026,Apache 2.0,,IBM,No full score published. Memory estimated.,Yes,"S115, S116",Higher,No score
+Embeddings (search and RAG),Qwen3-Embedding-8B,Open,70.75,,19,8B,Jun 2025,Apache 2.0,,Alibaba (Qwen),Older. Memory estimated.,No,"S115, S116",Higher,Older
+Embeddings (search and RAG),Qwen3-Embedding-4B,Open,69.57,,10,4B,Jun 2025,Apache 2.0,,Alibaba (Qwen),Older. Memory estimated.,No,"S115, S116",Higher,Older
+Embeddings (search and RAG),gemini-embedding-001,Closed,68.84,,,,2025,Proprietary,,Google,Older. ,No,"S115, S116",Higher,Older
+Embeddings (search and RAG),EmbeddingGemma 300M,Open,61.15,,1,0.3B,2025,Gemma terms,,Google,Older. Memory estimated.,No,"S115, S116",Higher,Older

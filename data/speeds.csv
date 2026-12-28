@@ -1,0 +1,49 @@
+Model,Setup,Output speed (tokens/s),Time to first token (s),Time to first answer token (s),Time to complete (min),What was timed,Variant or setting,Provider or hardware,Engine,Measured by,Date read,Notes,Source
+Nemotron 3.5 Super VL,Hosted API,630,1.8,8.09,5.3,AA index task,"NVFP4 build, 100k-token prompts",Pre-release DeepInfra endpoint,,Independent: Artificial Analysis,15 Oct 2026; time and first answer token 28 Dec,Speed is from a special 100k-token-prompt test.,"S06, S01"
+Ling-3.0-Flash,Hosted API,399.1,,,,,,,,Independent: Artificial Analysis,"2026 capture, date not shown",,S08
+Mistral 5 Nano (preview),Hosted API,372,1.04,27.07,7.9,AA index task,Max,Mistral API,,Independent: Artificial Analysis,Dec 2026,A 21 Dec export showed 316 tokens/s.,"S08, S19, S01"
+Amazon Ergo 1.0,Hosted API,338,15.07,16.49,10.1,AA index task,,Amazon Bedrock,,Independent: Artificial Analysis,21 Dec 2026; time 28 Dec,The 15.07 s figure is labelled time to first token by WhatLLM.,"S19, S01"
+DeepSeek V4.1 Flash,Hosted API,269,,1.26,,,Non-reasoning,,,Independent: Artificial Analysis,"2026 capture, date not shown",September release.,S08
+Nemotron 3 Ultra,Hosted API,235,4.4,,,,100k-token prompts,,,Independent: Artificial Analysis,15 Oct 2026,Same special test as Nemotron 3.5 Super VL.,S06
+DeepSeek V4.1 Flash 1214,Hosted API,222,,18.55,20.9,AA index task,High,DeepSeek API,,Independent: Artificial Analysis,28 Dec 2026,279k output tokens per task.,S02
+DeepSeek V4.1 Flash 1214,Hosted API,220,,29.47,22.2,AA index task,Max,DeepSeek API,,Independent: Artificial Analysis,28 Dec 2026,292k output tokens per task.,S02
+DeepSeek V4.1 Flash,Hosted API,194,0.96,,,,"Reasoning, max effort",,,Independent: Artificial Analysis,"2026 capture, date not shown",September release.,S08
+MiniMax M3,Hosted API,179,,12.22,,,,,,Independent: Artificial Analysis,Dec 2026,,S08
+Qwen3.6-35B-A3B,Hosted API,168,2.29,,,,Reasoning,,,Independent: Artificial Analysis,"2026 capture, date not shown",,S08
+Mistral 5 Flash (preview),Hosted API,151,,44.28,13.8,AA index task,Max,Mistral API,,Independent: Artificial Analysis,Dec 2026,A 21 Dec export showed 174 tokens/s.,"S08, S19, S01"
+Nemotron 3 Super,Hosted API,140,,,,,100k-token prompts,,,Independent: Artificial Analysis,15 Oct 2026,Same special test as Nemotron 3.5 Super VL.,S06
+Qwen3.5-35B-A3B,Hosted API,139.7,,,,,Non-reasoning,,,Independent: Artificial Analysis,"2026 capture, date not shown",Other captures: 170 to 177.,S08
+Inkling Small,Hosted API,124,8.5,,,,100k-token prompts,,,Independent: Artificial Analysis,15 Oct 2026,Same special test as Nemotron 3.5 Super VL.,S06
+Qwen4-35B-A3B,Hosted API,117,,45.16,49.7,AA index task,Xhigh,Alibaba API,,Independent: Artificial Analysis,Dec 2026; time 28 Dec,Another capture showed 222 tokens/s.,"S08, S01"
+Amazon Ergo 1.0,Hosted API,111,0.53,,,,,OpenRouter,,OpenRouter data via modelgrep,Dec 2026,First streamed token may be a reasoning token.,S41
+Inkling 2 Small,Hosted API,105,2.31,36.64,27.1,AA index task,,Thinking Machines API,,Independent: Artificial Analysis,Dec 2026; time 28 Dec,"Other captures: 116 and 150 tokens/s. End-to-end time, mean of single-request workloads: 93.51 s.","S08, S01"
+Gemma 4 12B,Hosted API,105,,,,,Non-reasoning,,,Independent: Artificial Analysis,"2026 capture, date not shown",,S08
+DeepSeek V4 Flash,Hosted API,105,,,,,Non-reasoning,,,Independent: Artificial Analysis,"2026 capture, date not shown",,S08
+Muse Glimmer 1.0,Hosted API,101,1,,,,High,,,Independent: Artificial Analysis,"2026 capture, date not shown",Another capture showed 128 tokens/s.,S08
+GLM-5.4,Hosted API,98,,30.19,14.1,AA index task,Max,Z.ai API,,Independent: Artificial Analysis,Dec 2026; time 28 Dec,Another capture showed 89 tokens/s.,"S08, S01"
+Tencent Hy4,Hosted API,98,,63.91,15.7,AA index task,,Tencent API,,Independent: Artificial Analysis,Dec 2026; time 28 Dec,,"S08, S01"
+MiniMax M2.5,Hosted API,97,,,,,,,,Independent: Artificial Analysis,Dec 2026,,S08
+MiMo-V2.5,Hosted API,88,,,,,,,,Independent: Artificial Analysis,"2026 capture, date not shown",,S08
+GLM-5.4,Hosted API,86,,17.09,10.9,AA index task,High,Z.ai API,,Independent: Artificial Analysis,Dec 2026,Earlier capture than the Max row.,S08
+MiniMax M4,Hosted API,84,1.63,127.86,38.3,AA index task,Max,MiniMax API,,Independent: Artificial Analysis,21 Dec 2026; time 28 Dec,Weights pending.,"S19, S01"
+Hunyuan Hy3,Hosted API,81,,40.58,,,,,,Independent: Artificial Analysis,Dec 2026,Another capture showed 87 tokens/s.,S08
+GLM-5.4,Hosted API,77,,5.48,9.6,AA index task,Low,Z.ai API,,Independent: Artificial Analysis,Dec 2026,Earlier capture than the Max row.,S08
+DeepSeek V4 Pro,Hosted API,63,1.26,,,,"Reasoning, max effort",,,Independent: Artificial Analysis,"2026 capture, date not shown",,S08
+GLM-5.3-Flash,Hosted API,50,,89.35,36.7,AA index task,Max for time; speed setting not shown,,,Independent: Artificial Analysis,Speed: 2026 capture; time 28 Dec,,"S08, S01"
+GLM-5,Hosted API,43,1.7,,,,Reasoning,,,Independent: Artificial Analysis,"2026 capture, date not shown",Another capture showed 75 tokens/s.,S08
+Kimi K3,Hosted API,38,,,,,Max,,,Independent: Artificial Analysis,"2026 capture, date not shown",,S08
+Kimi K3.1 Pro,Hosted API,33,,163.84,40.7,AA index task,Max,Kimi API,,Independent: Artificial Analysis,27 Dec 2026,The 28 Dec leaderboard shows 148.82 s and 38.2 min. An earlier capture showed 77 tokens/s.,"S03, S01"
+Tencent Hy4 Flash,Hosted API,,,45.5,6.6,AA index task,,,,Independent: Artificial Analysis,28 Dec 2026,Speed not captured.,S01
+Beam 1.0,Hosted API,,,5.4,1.8,AA index task,,,,Independent: Artificial Analysis,28 Dec 2026,Speed not captured.,S01
+Inkling 2 Mini,Hosted API,,,33.94,32.3,AA index task,,,,Independent: Artificial Analysis,28 Dec 2026,Speed not captured.,S01
+MiMo-V2.6-Pro-RL,Hosted API,,,96.58,31.8,AA index task,,,,Independent: Artificial Analysis,28 Dec 2026,Speed not captured.,S01
+Mistral Large 4,Hosted API,,,28.76,15.3,AA index task,High,,,Independent: Artificial Analysis,28 Dec 2026,Speed not captured.,S01
+Ling 3.2 Flash,Hosted API,,,29.68,40,AA index task,,,,Independent: Artificial Analysis,28 Dec 2026,Speed not captured.,S01
+Qwen4-35B-A3B,Local,157.4,,,3.93,"One coding-agent task; 33,531 tokens generated",QAT build (third-party),"48 GB MacBook Pro, M5 Pro",Splash 1.8.2,Independent: Epoch AI,22 Dec 2026,Speed test only.,S11
+Inkling 2 Mini,Local,71.9,,,16.27,"One coding-agent task; 60,417 tokens generated",Native weights,"48 GB MacBook Pro, M5 Pro",Splash 1.8.2,Independent: Epoch AI,22 Dec 2026,,S11
+Muse Glimmer 1.5,Local,38.3,,,6.67,"One coding-agent task; 15,024 tokens generated",INT4 build (Meta weights),"48 GB MacBook Pro, M5 Pro",muse-inference,Independent: Epoch AI,22 Dec 2026,,S11
+Gemma 4 12B,Local,24,,,,Five everyday jobs: 11 to 44 s each,,"RTX 3080, 10 GB",,Author test (travis.media),Dec 2026,Low end of a reported 24 to 40 tokens/s. Four of five jobs correct.,S13
+Muse Glimmer 1.5,Local,3,,,,Five everyday jobs: 2 min 33 s to 9 min 3 s each,"15 GB text-only build, split with CPU","RTX 3080, 10 GB",,Author test (travis.media),Dec 2026,Low end of a reported 3 to 4 tokens/s. All five jobs correct.,S13
+Amazon Ergo 1.0,Maker claim,2200,,,,,,A pair of Amazon's own chips,,Amazon,Dec 2026,Not independently measured.,S30
+MiniMax M4,Maker claim,1589,,,,,At 100 tokens/s per user,"Per chip, Huawei Ascend 950DT",,MiniMax,Dec 2026,Not independently measured. Weights pending.,S53
+MiMo-V2.5-Pro,Maker claim,1000,,,,,UltraSpeed variant,One standard 8-GPU node,,Xiaomi,2026,"Over 1,000 tokens/s claimed, peaks near 1,200. Not independently measured.",S55

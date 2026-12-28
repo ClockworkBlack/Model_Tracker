@@ -1,0 +1,839 @@
+Scenario,Model,Access,Score,Rank,Rank among open,Time to complete (min),Cost per task (USD),Variant,Developer,Released,Measured by,Date read,Source,Notes,Benchmark,Better,Unit
+Overall intelligence (composite),Claude Opus 5.6,Closed,65,1,,27.5,11.54,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Claude Fable 5.2,Closed,62,2,,51.3,32.67,Max,Anthropic,2026-11-09,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),GPT-6.3 Astra,Closed,61,3,,16,8.71,Max,OpenAI,2026-12-11,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Gemini 4 Neon,Closed,59,4,,22.1,10.81,Xhigh,Google,2026-11-18,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Claude Sonnet 5.6,Closed,59,4,,21.9,7.96,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Gemini 4 Carbon,Closed,55,6,,29.9,8.75,High,Google,2026-11-10,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Gemini Helium,Closed,55,6,,12.7,3.8,Xhigh,Google,2026-12-18,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Claude Opus 5.5,Closed,55,6,,28.8,12.22,Max,Anthropic,2026-09-22,Independent: Artificial Analysis,19 to 21 Dec 2026,"S60, S61","Scored on Index v5.1, days before v5.1.1; the two differ by about 0.1 on average.",Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),GPT-6.2 Sol,Closed,54,9,,9.4,1.14,Max,OpenAI,2026-11-17,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Claude Sonnet 5.5,Closed,52,10,,38.9,12.25,Max,Anthropic,2026-09-28,Independent: Artificial Analysis,19 to 21 Dec 2026,"S60, S61","Scored on Index v5.1, days before v5.1.1; the two differ by about 0.1 on average.",Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Gemini 4 Hydrogen,Closed,51,11,,15.7,3.74,Xhigh,Google,2026-11-12,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),GPT-6.1 Terra,Closed,47,12,,14.8,1.08,Max,OpenAI,2026-10-26,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Muse Wonder Full,Closed,46,13,,,,Max,Meta,2026-10-12,Independent: Artificial Analysis,28 Dec 2026,S01,"No public API, so no time or cost.",Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Kimi K3.2 Flash,Open,44,14,1,,1.64,Max,Moonshot AI,2026-12-22,Independent: Artificial Analysis,28 Dec 2026,S01,Weights pending. No time measured yet.,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Kimi K3.1 Pro,Open,43,15,2,38.2,4.55,Max,Moonshot AI,2026-11-02,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),MiniMax M4,Open,43,15,2,38.3,1.8,Max,MiniMax,2026-12-03,Independent: Artificial Analysis,28 Dec 2026,S01,Weights pending.,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Ling 3.3 Flash,Open,41,17,4,,,,InclusionAI (Ant Group),2026-12-25,Independent: Artificial Analysis,28 Dec 2026,S01,"No hosted endpoint measured, so no cost or time.",Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Muse Wonder,Closed,40,18,,7.8,8.32,Max,Meta,2026-10-12,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),DeepSeek V4.1 Flash 1214,Open,40,18,5,22.2,1.17,Max,DeepSeek,2026-12-14,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Qwen4-Max,Closed,39,20,,24.1,2.38,Max,Alibaba (Qwen),2026-11-16,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Muse Ember 1.1,Closed,37,21,,6.7,0.0932,Max,Meta,Dec 2026,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Step 5,Closed,37,21,,6.3,1.9,,StepFun,2026-11-30,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),GLM-5.4,Open,37,21,6,14.1,9.25,Max,Z.ai (Zhipu),2026-12-23,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Mistral 5 Flash (preview),Open,37,21,6,13.8,0.97,Max,"Mistral AI, with NVIDIA",2026-12-17,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Amazon Ergo 1.0,Open,35,25,8,10.1,2.15,,Amazon,2026-12-01,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Grok 4.7,Closed,34,26,,32.4,16.07,Xhigh,SpaceXAI,2026-09-21,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Claude Haiku 5.5,Closed,34,26,,18.5,2.28,Max,Anthropic,2026-10-07,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Mistral 5 Nano (preview),Open,34,26,9,7.9,0.57,Max,"Mistral AI, with NVIDIA",2026-12-17,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Tencent Hy4,Open,32,29,10,15.7,1.19,,Tencent,2026-11-20,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Muse Glimmer 1.5,Open,31,30,11,,2.77,Xhigh,Meta,2026-12-18,Independent: Artificial Analysis,28 Dec 2026,S01,Time per task left blank: Artificial Analysis pages disagree (6.7 and 244.1 minutes).,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Ling 3.2 Flash,Open,30,31,12,40,6.25,,InclusionAI (Ant Group),2026-12-07,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Inkling 2 Small,Open,28,32,13,27.1,1.39,,Thinking Machines Lab,2026-11-12,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),MiMo-V2.6-Pro-RL,Open,27,33,14,31.8,0.32,,Xiaomi,2026-09-22,Independent: Artificial Analysis,28 Dec 2026,S01,Listed by Artificial Analysis as MiMo-V2.6-Pro.,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),GLM-5.3-Flash,Open,26,34,15,36.7,1.26,Max,Z.ai (Zhipu),2026-08-27,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),GPT-6 Luna,Closed,24,35,,11.2,0.27,Max,OpenAI,2026-09-22,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Mistral Large 4,Open,24,35,16,15.3,1.79,High,Mistral AI,2026-10-29,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Qwen4-35B-A3B,Open,24,35,16,49.7,0.24,Xhigh,Alibaba (Qwen),2026-12-04,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Tencent Hy4 Flash,Open,22,38,18,6.6,0.0675,,Tencent,2026-11-19,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Inkling 2 Mini,Open,19,39,19,32.3,0.72,,Thinking Machines Lab,2026-11-20,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Beam 1.0,Open,15,40,20,1.8,0.39,,Reflection AI,2026-10-16,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+Overall intelligence (composite),Nemotron 3.5 Super VL,Open,13,41,21,5.3,0.7,,NVIDIA,2026-10-15,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
+"Professional work (finance, coding, legal, tax)",GPT-6.3 Astra,Closed,71.74,1,,56.63,19.7,,OpenAI,2026-12-11,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Claude Fable 5.2,Closed,70.35,2,,43.7,17.93,,Anthropic,2026-11-09,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Claude Opus 5.6,Closed,70.03,3,,28.67,10.98,,Anthropic,2026-12-21,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Gemini 4 Neon,Closed,69.76,4,,31.28,7.36,,Google,2026-11-18,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Claude Sonnet 5.5,Closed,69.67,5,,86,16.17,,Anthropic,2026-09-28,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Gemini 4 Carbon,Closed,69.27,6,,47.77,10.51,,Google,2026-11-10,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Claude Opus 5.5,Closed,68.6,7,,83,24.93,,Anthropic,2026-09-22,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Claude Sonnet 5.6,Closed,68.28,8,,26.08,6.1,,Anthropic,2026-12-21,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Gemini 4 Hydrogen,Closed,67.3,9,,32.18,7.69,,Google,2026-11-12,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",GPT-6.2 Astra,Closed,66.91,10,,52.13,10.66,,OpenAI,2026-11-17,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",GPT-6.2 Sol,Closed,65,11,,41.65,3.17,,OpenAI,2026-11-17,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Gemini Helium,Closed,63.55,12,,9.17,1.66,,Google,2026-12-18,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Muse Wonder,Closed,63.27,13,,35.37,10.64,,Meta,2026-10-12,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",GPT-6.1 Sol,Closed,62.55,14,,44.42,3.45,,OpenAI,2026-09-29,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",MiniMax M4,Open,61.9,15,1,60,2.35,,MiniMax,2026-12-03,Independent: Vals AI,22 Dec 2026,S59,Weights pending.,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Muse Ember 1.1,Closed,61.72,16,,29.18,0.14,,Meta,Dec 2026,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",DeepSeek V4.1 Flash 1214,Open,61.46,17,2,37.87,0.87,,DeepSeek,2026-12-14,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Kimi K3.1 Pro,Open,61.15,18,3,64,6.42,,Moonshot AI,2026-11-02,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Mistral 5 Flash (preview),Open,60.25,19,4,29.47,0.88,,"Mistral AI, with NVIDIA",2026-12-17,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",GPT-6.1 Terra,Closed,59.84,20,,39.77,2.93,,OpenAI,2026-10-26,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",DeepSeek V4.1 Flash 1017,Open,59.7,21,5,39.85,0.66,,DeepSeek,2026-10-17,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Mistral 5 Nano (preview),Open,58.87,22,6,27.95,0.5,,"Mistral AI, with NVIDIA",2026-12-17,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Muse Ember,Closed,58.41,23,,15.03,0.15,,Meta,2026-11-09,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Amazon Ergo 1.0,Open,57.48,24,7,43.65,2.43,,Amazon,2026-12-01,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Claude Haiku 5.5,Closed,57.18,25,,50.05,3.17,,Anthropic,2026-10-07,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Muse Glimmer 1.5,Open,56.78,26,8,44.97,0.71,,Meta,2026-12-18,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",GLM-5.4,Open,56.09,27,9,39.73,6.39,,Z.ai (Zhipu),2026-12-23,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Mistral Large 4,Open,54.58,28,10,47.72,3.71,,Mistral AI,2026-10-29,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Inkling 2 Small,Open,54.39,29,11,50.62,3.51,,Thinking Machines Lab,2026-11-12,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Step 5 Preview,Closed,53.28,30,,65,3.59,,StepFun,2026-09-20,Independent: Vals AI,22 Dec 2026,S59,Open weights were planned for 15 Oct; release not confirmed.,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",MiniMax M3.1-Flash,Open,51.88,31,12,43.62,0.66,,MiniMax,2026-10-23,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Kimi K3,Open,51.15,32,13,75,6.97,,Moonshot AI,2026-07-27,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",GLM-5.3-Flash,Open,49.57,33,14,63,2.05,,Z.ai (Zhipu),2026-08-27,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Muse Spark Open,Open,45.58,34,15,82,4.75,,Meta,2026-10-15,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Inkling 2 Mini,Open,44.1,35,16,47.23,3.2,,Thinking Machines Lab,2026-11-20,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Beam 1.0,Open,41.65,36,17,7.47,,,Reflection AI,2026-10-16,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Nemotron 3.5 Super VL,Open,29.68,37,18,8.57,0.63,,NVIDIA,2026-10-15,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Inkling,Open,28.31,38,19,17.18,1.85,,Thinking Machines Lab,2026-07-15,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+"Professional work (finance, coding, legal, tax)",Inkling Small,Open,26.62,39,20,16.38,0.4,,Thinking Machines Lab,2026-07-30,Independent: Vals AI,22 Dec 2026,S59,,Vals Index v2.3,Higher,% score
+Knowledge-work deliverables,Claude Sonnet 5.5,Closed,1804,1,,,,,Anthropic,2026-09-28,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Claude Opus 5.5,Closed,1787,2,,,,,Anthropic,2026-09-22,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Claude Fable 5.2,Closed,1778,3,,,,,Anthropic,2026-11-09,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Claude Opus 5.6,Closed,1756,4,,,,,Anthropic,2026-12-21,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Gemini Helium,Closed,1751,5,,,,,Google,2026-12-18,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,GPT-6.3 Astra,Closed,1748,6,,,,,OpenAI,2026-12-11,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Claude Sonnet 5.6,Closed,1731,7,,,,,Anthropic,2026-12-21,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Muse Wonder Full,Closed,1729,8,,,,,Meta,2026-10-12,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Gemini 4 Neon,Closed,1691,9,,,,,Google,2026-11-18,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Qwen4-Max,Closed,1676,10,,,,,Alibaba (Qwen),2026-11-16,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Mistral 5 Flash (preview),Open,1673,11,1,,,,"Mistral AI, with NVIDIA",2026-12-17,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Kimi K3.1 Pro,Open,1662,12,2,,,,Moonshot AI,2026-11-02,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Muse Wonder,Closed,1659,13,,,,,Meta,2026-10-12,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Claude Opus 5,Closed,1653,14,,,,,Anthropic,2026-07-24,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,GLM-5.4,Open,1652,15,3,,,,Z.ai (Zhipu),2026-12-23,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,DeepSeek V4.1 Flash 1214,Open,1632,16,4,,,,DeepSeek,2026-12-14,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Grok 4.7,Closed,1629,17,,,,,SpaceXAI,2026-09-21,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,MiniMax M4,Open,1623,18,5,,,,MiniMax,2026-12-03,Independent: Artificial Analysis,28 Dec 2026,S81,Weights pending.,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Gemini 4 Carbon,Closed,1611,19,,,,,Google,2026-11-10,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,GPT-6.2 Sol,Closed,1607,20,,,,,OpenAI,2026-11-17,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Mistral 5 Nano (preview),Open,1590,21,6,,,,"Mistral AI, with NVIDIA",2026-12-17,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,GPT-6 Astra,Closed,1568,22,,,,,OpenAI,2026-09-03,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Claude Haiku 5.5,Closed,1567,23,,,,,Anthropic,2026-10-07,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Gemini 4 Hydrogen,Closed,1560,24,,,,,Google,2026-11-12,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Muse Glimmer 1.5,Open,1543,25,7,,,,Meta,2026-12-18,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Inkling 2 Small,Open,1527,26,8,,,,Thinking Machines Lab,2026-11-12,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Kimi K3,Open,1492,27,9,,,,Moonshot AI,2026-07-27,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,GLM-5.3,Open,1491,28,10,,,,Z.ai (Zhipu),2026-08-27,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Qwen4-35B-A3B,Open,1489,29,11,,,,Alibaba (Qwen),2026-12-04,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,GPT-6.1 Terra,Closed,1396,30,,,,,OpenAI,2026-10-26,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Qwen3.8 27B,Open,1391,31,12,,,,Alibaba (Qwen),2026-08-14,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Inkling 2 Mini,Open,1263,32,13,,,,Thinking Machines Lab,2026-11-20,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Knowledge-work deliverables,Qwen3.6 27B,Open,819,33,14,,,,Alibaba (Qwen),2026-04-22,Independent: Artificial Analysis,28 Dec 2026,S81,,AA-Briefcase v1.1,Higher,Elo
+Business workflow automation,Claude Opus 5.6,Closed,91.8,1,,,,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,21 Dec 2026,S60,,AutomationBench-AA v1.5,Higher,% score
+Business workflow automation,Gemini 4 Neon,Closed,89.3,2,,,,Xhigh,Google,2026-11-18,Independent: Artificial Analysis,21 Dec 2026,S60,,AutomationBench-AA v1.5,Higher,% score
+Business workflow automation,Gemini Helium,Closed,85.2,3,,,,Xhigh,Google,2026-12-18,Independent: Artificial Analysis,21 Dec 2026,S60,,AutomationBench-AA v1.5,Higher,% score
+Business workflow automation,Claude Sonnet 5.6,Closed,83.4,4,,,,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,21 Dec 2026,S60,,AutomationBench-AA v1.5,Higher,% score
+Business workflow automation,GPT-6.3 Astra,Closed,82.4,5,,,,Max,OpenAI,2026-12-11,Independent: Artificial Analysis,21 Dec 2026,S60,,AutomationBench-AA v1.5,Higher,% score
+Business workflow automation,Claude Fable 5.2,Closed,81.3,6,,,,Max,Anthropic,2026-11-09,Independent: Artificial Analysis,21 Dec 2026,S60,,AutomationBench-AA v1.5,Higher,% score
+Business workflow automation,DeepSeek V4.1 Flash 1214,Open,75.8,7,1,,,Max,DeepSeek,2026-12-14,Independent: Artificial Analysis,21 Dec 2026,S60,,AutomationBench-AA v1.5,Higher,% score
+Business workflow automation,Qwen4-Max,Closed,73.6,8,,,,Max,Alibaba (Qwen),2026-11-16,Independent: Artificial Analysis,21 Dec 2026,S60,,AutomationBench-AA v1.5,Higher,% score
+Business workflow automation,Kimi K3.1 Pro,Open,73.2,9,2,,,Max,Moonshot AI,2026-11-02,Independent: Artificial Analysis,21 Dec 2026,S60,,AutomationBench-AA v1.5,Higher,% score
+Business workflow automation,Claude Sonnet 5.5,Closed,69.3,10,,,,Max,Anthropic,2026-09-28,Independent: Artificial Analysis,21 Dec 2026,S60,,AutomationBench-AA v1.5,Higher,% score
+Business workflow automation,GPT-6.2 Sol,Closed,68.9,11,,,,Max,OpenAI,2026-11-17,Independent: Artificial Analysis,21 Dec 2026,S60,,AutomationBench-AA v1.5,Higher,% score
+Business workflow automation,Grok 4.7,Closed,68.7,12,,,,Xhigh,SpaceXAI,2026-09-21,Independent: Artificial Analysis,21 Dec 2026,S60,,AutomationBench-AA v1.5,Higher,% score
+Business workflow automation,Claude Opus 5.5,Closed,64.7,13,,,,Max,Anthropic,2026-09-22,Independent: Artificial Analysis,21 Dec 2026,S60,,AutomationBench-AA v1.5,Higher,% score
+Business workflow automation,GPT-6.1 Terra,Closed,64,14,,,,Max,OpenAI,2026-10-26,Independent: Artificial Analysis,21 Dec 2026,S60,,AutomationBench-AA v1.5,Higher,% score
+Business workflow automation,GLM-5.4,Open,57.6,15,3,,,Max,Z.ai (Zhipu),2026-12-23,Independent: Artificial Analysis,21 Dec 2026,S60,,AutomationBench-AA v1.5,Higher,% score
+Business workflow automation,Qwen4-35B-A3B,Open,49.1,16,4,,,Xhigh,Alibaba (Qwen),2026-12-04,Independent: Artificial Analysis,21 Dec 2026,S60,,AutomationBench-AA v1.5,Higher,% score
+Professional document reasoning,Kimi K3.1 Pro,Open,50.6,1,1,,,Max,Moonshot AI,2026-11-02,Independent: Artificial Analysis,21 Dec 2026,S60,,GDP.pdf v1.1,Higher,% all-pass
+Professional document reasoning,GPT-6.3 Astra,Closed,47.6,2,,,,Max,OpenAI,2026-12-11,Independent: Artificial Analysis,21 Dec 2026,S60,,GDP.pdf v1.1,Higher,% all-pass
+Professional document reasoning,Grok 4.7,Closed,45.2,3,,,,Xhigh,SpaceXAI,2026-09-21,Independent: Artificial Analysis,21 Dec 2026,S60,,GDP.pdf v1.1,Higher,% all-pass
+Professional document reasoning,GPT-6.2 Sol,Closed,44.8,4,,,,Max,OpenAI,2026-11-17,Independent: Artificial Analysis,21 Dec 2026,S60,,GDP.pdf v1.1,Higher,% all-pass
+Professional document reasoning,Claude Sonnet 5.5,Closed,44,5,,,,Max,Anthropic,2026-09-28,Independent: Artificial Analysis,21 Dec 2026,S60,,GDP.pdf v1.1,Higher,% all-pass
+Professional document reasoning,Claude Fable 5.2,Closed,43.6,6,,,,Max,Anthropic,2026-11-09,Independent: Artificial Analysis,21 Dec 2026,S60,,GDP.pdf v1.1,Higher,% all-pass
+Professional document reasoning,GLM-5.4,Open,42.8,7,2,,,Max,Z.ai (Zhipu),2026-12-23,Independent: Artificial Analysis,21 Dec 2026,S60,,GDP.pdf v1.1,Higher,% all-pass
+Professional document reasoning,GPT-6.1 Terra,Closed,42.6,8,,,,Max,OpenAI,2026-10-26,Independent: Artificial Analysis,21 Dec 2026,S60,,GDP.pdf v1.1,Higher,% all-pass
+Professional document reasoning,Claude Opus 5.6,Closed,42,9,,,,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,21 Dec 2026,S60,,GDP.pdf v1.1,Higher,% all-pass
+Professional document reasoning,Gemini 4 Neon,Closed,41,10,,,,Xhigh,Google,2026-11-18,Independent: Artificial Analysis,21 Dec 2026,S60,,GDP.pdf v1.1,Higher,% all-pass
+Professional document reasoning,Claude Opus 5.5,Closed,39.4,11,,,,Max,Anthropic,2026-09-22,Independent: Artificial Analysis,21 Dec 2026,S60,,GDP.pdf v1.1,Higher,% all-pass
+Professional document reasoning,Claude Sonnet 5.6,Closed,39.2,12,,,,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,21 Dec 2026,S60,,GDP.pdf v1.1,Higher,% all-pass
+Professional document reasoning,DeepSeek V4.1 Flash 1214,Open,38.8,13,3,,,Max,DeepSeek,2026-12-14,Independent: Artificial Analysis,21 Dec 2026,S60,,GDP.pdf v1.1,Higher,% all-pass
+Professional document reasoning,Gemini Helium,Closed,37.4,14,,,,Xhigh,Google,2026-12-18,Independent: Artificial Analysis,21 Dec 2026,S60,,GDP.pdf v1.1,Higher,% all-pass
+Professional document reasoning,Qwen4-Max,Closed,35,15,,,,Max,Alibaba (Qwen),2026-11-16,Independent: Artificial Analysis,21 Dec 2026,S60,,GDP.pdf v1.1,Higher,% all-pass
+Professional document reasoning,Qwen4-35B-A3B,Open,31.4,16,4,,,Xhigh,Alibaba (Qwen),2026-12-04,Independent: Artificial Analysis,21 Dec 2026,S60,,GDP.pdf v1.1,Higher,% all-pass
+Build an app from scratch,GPT-6.3 Astra,Closed,85.22,1,,63,16.01,,OpenAI,2026-12-11,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Claude Fable 5.2,Closed,83.52,2,,40.62,22.13,,Anthropic,2026-11-09,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Claude Sonnet 5.6,Closed,83.29,3,,14.25,4.17,,Anthropic,2026-12-21,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Claude Sonnet 5.5,Closed,80.88,4,,61,19.73,,Anthropic,2026-09-28,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Claude Opus 5.6,Closed,80.47,5,,16.85,5.53,,Anthropic,2026-12-21,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Gemini 4 Neon,Closed,80.23,6,,23.63,6.76,,Google,2026-11-18,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,GPT-6.2 Sol,Closed,79.48,7,,47.85,3.23,,OpenAI,2026-11-17,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Claude Fable 5.1,Closed,78.73,8,,57.67,33.37,,Anthropic,2026-09-01,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,GPT-6.2 Astra,Closed,78.57,9,,44.2,7.92,,OpenAI,2026-11-17,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Claude Opus 5.5,Closed,78.49,10,,96,35.77,,Anthropic,2026-09-22,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,GPT-6 Astra,Closed,77.53,11,,39.07,38.51,,OpenAI,2026-09-03,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Claude Haiku 5.5,Closed,76.59,12,,34.6,6.07,,Anthropic,2026-10-07,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,MiniMax M4,Open,76.43,13,1,36.05,3.22,,MiniMax,2026-12-03,Independent: Vals AI,22 Dec 2026,S62,Weights pending.,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Gemini 4 Hydrogen,Closed,76.16,14,,14.42,4.55,,Google,2026-11-12,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Gemini 4 Carbon,Closed,75.77,15,,36.2,8.25,,Google,2026-11-10,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,GPT-6.1 Terra,Closed,75.52,16,,37.5,6,,OpenAI,2026-10-26,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Gemini 4 Argon,Closed,75.36,17,,37.47,8.11,,Google,2026-09-30,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Claude Fable 5,Closed,75.3,18,,62,41.71,,Anthropic,2026-06-09,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,GPT-6.1 Sol,Closed,75.1,19,,75,6.23,,OpenAI,2026-09-29,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Gemini Helium,Closed,74.88,20,,8.98,2.1,,Google,2026-12-18,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,DeepSeek V4.1 Flash 1017,Open,74.64,21,2,16.23,0.58,,DeepSeek,2026-10-17,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Qwen4-Max,Closed,74.05,22,,70,41.4,,Alibaba (Qwen),2026-11-16,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,DeepSeek V4.1 Flash 1214,Open,72.93,23,3,12.48,0.56,,DeepSeek,2026-12-14,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Mistral 5 Nano (preview),Open,72.9,24,4,21.43,0.73,,"Mistral AI, with NVIDIA",2026-12-17,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Mistral 5 Flash (preview),Open,72.3,25,5,24.05,1.33,,"Mistral AI, with NVIDIA",2026-12-17,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,GPT-6 Sol,Closed,71.6,26,,38.93,26.36,,OpenAI,2026-09-22,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Kimi K3.1 Pro,Open,71.46,27,6,50.48,7.49,,Moonshot AI,2026-11-02,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Muse Ember 1.1,Closed,70.94,28,,5.28,0.05,,Meta,Dec 2026,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Claude Opus 5,Closed,70.41,29,,88,33.88,,Anthropic,2026-07-24,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Grok 4.7,Closed,69.07,30,,35.78,15.83,,SpaceXAI,2026-09-21,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Tencent Hy4,Open,68.88,31,7,38.02,2.39,,Tencent,2026-11-20,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Muse Wonder Full,Closed,68.64,32,,10.8,2.29,,Meta,2026-10-12,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Amazon Ergo 1.0,Open,68.51,33,8,35.08,2.44,,Amazon,2026-12-01,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Build an app from scratch,Kimi K3,Open,68.5,34,9,16.65,10.01,,Moonshot AI,2026-07-27,Independent: Vals AI,22 Dec 2026,S62,,Vibe Code Bench v1.1.1,Higher,% score
+Coding with an agent harness (aggregate),Claude Opus 5.6,Closed,95.7,1,,,,,Anthropic,2026-12-21,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Claude Fable 5.2,Closed,94.2,2,,,,,Anthropic,2026-11-09,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Claude Sonnet 5.6,Closed,92.3,3,,,,,Anthropic,2026-12-21,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),GPT-6.3 Astra,Closed,91.9,4,,,,,OpenAI,2026-12-11,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Gemini 4 Neon,Closed,80.8,5,,,,,Google,2026-11-18,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Gemini 4 Carbon,Closed,77.1,6,,,,,Google,2026-11-10,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),GPT-6.2 Sol,Closed,76.4,7,,,,,OpenAI,2026-11-17,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Gemini Helium,Closed,73.2,8,,,,,Google,2026-12-18,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),GPT-6.1 Terra,Closed,71.1,9,,,,,OpenAI,2026-10-26,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Kimi K3.2 Flash,Open,67.6,10,1,,,,Moonshot AI,2026-12-22,Third-party aggregate,24 Dec 2026,S17,Weights pending.,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Muse Wonder Full,Closed,67.6,10,,,,,Meta,2026-10-12,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),MiniMax M4,Open,66.5,12,2,,,,MiniMax,2026-12-03,Third-party aggregate,24 Dec 2026,S17,Weights pending.,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),DeepSeek V4.1 Flash 1214,Open,63.4,13,3,,,,DeepSeek,2026-12-14,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Gemini 4 Argon,Closed,63.2,14,,,,,Google,2026-09-30,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Kimi K3.1 Pro,Open,61.4,15,4,,,,Moonshot AI,2026-11-02,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Mistral 5 Flash (preview),Open,59.6,16,5,,,,"Mistral AI, with NVIDIA",2026-12-17,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Qwen4-Max,Closed,58.1,17,,,,,Alibaba (Qwen),2026-11-16,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Tencent Hy4,Open,55.3,18,6,,,,Tencent,2026-11-20,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),GLM-5.4,Open,54.7,19,7,,,,Z.ai (Zhipu),2026-12-23,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Muse Wonder,Closed,53.9,20,,,,,Meta,2026-10-12,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Muse Ember 1.1,Closed,53.6,21,,,,,Meta,Dec 2026,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Amazon Ergo 1.0,Open,52.1,22,8,,,,Amazon,2026-12-01,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Claude Haiku 5.5,Closed,51.5,23,,,,,Anthropic,2026-10-07,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Grok 4.7,Closed,51,24,,,,,SpaceXAI,2026-09-21,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Mistral 5 Nano (preview),Open,49.5,25,9,,,,"Mistral AI, with NVIDIA",2026-12-17,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),MiMo-V2.6-Pro-RL,Open,45.1,26,10,,,,Xiaomi,2026-09-22,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Muse Spark 1.3,Closed,41.8,27,,,,,Meta,2026-09-02,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Inkling 2 Small,Open,40.6,28,11,,,,Thinking Machines Lab,2026-11-12,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),MiMo-V2.6-Flash-RL,Open,39.6,29,12,,,,Xiaomi,2026-09-22,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Step 5 Preview,Closed,39.5,30,,,,,StepFun,2026-09-20,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),GPT-6 Luna,Closed,39.5,30,,,,,OpenAI,2026-09-22,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),MiniMax M3.1-Flash,Open,39.5,30,13,,,,MiniMax,2026-10-23,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Mistral Large 4,Open,38.7,33,14,,,,Mistral AI,2026-10-29,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),GLM-5.3-Flash,Open,37,34,15,,,,Z.ai (Zhipu),2026-08-27,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Gemini 3.8 Flash,Closed,35.8,35,,,,,Google,2026-09-02,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Inkling 2 Mini,Open,27.9,36,16,,,,Thinking Machines Lab,2026-11-20,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Beam 1.0,Open,17.4,37,17,,,,Reflection AI,2026-10-16,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Coding with an agent harness (aggregate),Nemotron 3.5 Super VL,Open,8.7,38,18,,,,NVIDIA,2026-10-15,Third-party aggregate,24 Dec 2026,S17,,"Neurohive coding aggregate, 24 Dec",Higher,"Score, 0 to 100"
+Fix real GitHub bugs (independent run),Claude Opus 5,Closed,97,1,,9.62,1.29,,Anthropic,2026-07-24,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),DeepSeek V4 Pro 0813,Open,96.4,2,1,4,0.1,,DeepSeek,2026-08-13,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),GPT-5.6 Sol,Closed,96.2,3,,3.03,1.15,,OpenAI,2026-07-09,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Grok 4.6,Closed,95.6,4,,10.07,0.78,,SpaceXAI,2026-08-12,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),GLM-5.3,Open,95.4,5,2,14.02,0.34,,Z.ai (Zhipu),2026-08-27,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),GPT-5.6 Terra,Closed,95.4,5,,3,0.4,,OpenAI,2026-07-09,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Claude Fable 5,Closed,95,7,,5.93,2.05,,Anthropic,2026-06-09,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Kimi K3,Open,93.4,8,3,10.32,0.76,,Moonshot AI,2026-07-27,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),GPT-5.6 Luna,Closed,93,9,,3.35,0.04,,OpenAI,2026-07-09,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),GLM-5.3-Flash,Open,92,10,4,64,0.02,,Z.ai (Zhipu),2026-08-27,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Claude Opus 4.8,Closed,88.6,11,,9.45,1.92,,Anthropic,2026-05-28,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Grok 4.5,Closed,86.6,12,,3.33,0.54,,SpaceXAI,2026-07-08,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Muse Spark 1.2,Closed,86.6,12,,8.12,0.55,,Meta,2026-08-05,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Qwen3.8-Max,Open,85.6,14,5,41.7,1.13,,Alibaba (Qwen),2026-08-12,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),GLM-5.2,Open,82.8,15,6,11.17,0.71,,Z.ai (Zhipu),2026-06-16,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),GPT-5.5,Closed,82.6,16,,7.1,1.36,,OpenAI,2026-04-24,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Inkling Small,Open,82.2,17,7,4.08,0.13,,Thinking Machines Lab,2026-07-30,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Muse Spark 1.1,Closed,82,18,,3.48,0.35,,Meta,2026-07-09,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Claude Opus 4.7,Closed,82,18,,7.37,2.42,,Anthropic,2026-04-16,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Gemini 3.7 Flash,Closed,80.8,20,,5.83,1.44,,Google,2026-08-13,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Gemini 3.8 Flash,Closed,80,21,,11.38,2.19,,Google,2026-09-02,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Gemini 3.6 Flash,Closed,79.6,22,,13.13,1.19,,Google,2026-07-21,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Claude Sonnet 5,Closed,79.6,22,,16.03,1.49,,Anthropic,2026-06-30,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Gemini 3.5 Flash,Closed,78.8,24,,4.23,0.95,,Google,2026-05-19,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Gemini 3.1 Pro Preview,Closed,78.8,24,,5.2,0.78,,Google,2026-02-19,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),GPT-5.4,Closed,78.2,26,,5.12,0.8,,OpenAI,2026-03-05,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Claude Opus 4.6,Closed,78.2,26,,5.85,1.22,,Anthropic,2026-02-05,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Claude Sonnet 4.6,Closed,77.4,28,,8.53,1.3,,Anthropic,2026-02-17,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),MiniMax M3,Open,75,29,8,12.1,0.42,,MiniMax,2026-06-12,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Muse Spark,Closed,74.4,30,,8.25,,,Meta,2026-04-08,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),MiniMax M2.5,Open,74.2,31,9,6.72,0.46,,MiniMax,2026-02-01,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),MiMo-V2.5-Pro,Open,74,32,10,7.85,0.02,,Xiaomi,2026-04-20,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),MiniMax M2.7,Open,73.8,33,11,14.77,0.47,,MiniMax,2026-03-01,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Qwen3.6-Plus,Closed,73.4,34,,7.07,0.87,,Alibaba (Qwen),2026-04-02,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),GLM-5,Open,71.4,35,12,8.57,0.45,,Z.ai (Zhipu),2026-02-11,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Fix real GitHub bugs (independent run),Nemotron 3 Ultra,Open,69,36,13,4.72,,,NVIDIA,2026-06-04,Independent: Vals AI,1 Sep 2026,S10,,"SWE-bench Verified, run with mini-swe-agent",Higher,% resolved
+Agentic coding on hard private tasks,Claude Opus 5.6,Closed,50.9,1,,,,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierCode-AA 2.0,Higher,% score
+Agentic coding on hard private tasks,Claude Sonnet 5.6,Closed,48.9,2,,,,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierCode-AA 2.0,Higher,% score
+Agentic coding on hard private tasks,Claude Fable 5.2,Closed,48.8,3,,,,Max,Anthropic,2026-11-09,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierCode-AA 2.0,Higher,% score
+Agentic coding on hard private tasks,GPT-6.3 Astra,Closed,48.4,4,,,,Max,OpenAI,2026-12-11,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierCode-AA 2.0,Higher,% score
+Agentic coding on hard private tasks,Claude Opus 5.5,Closed,46.9,5,,,,Max,Anthropic,2026-09-22,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierCode-AA 2.0,Higher,% score
+Agentic coding on hard private tasks,Gemini 4 Neon,Closed,44.4,6,,,,Xhigh,Google,2026-11-18,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierCode-AA 2.0,Higher,% score
+Agentic coding on hard private tasks,GPT-6.2 Sol,Closed,44.4,6,,,,Max,OpenAI,2026-11-17,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierCode-AA 2.0,Higher,% score
+Agentic coding on hard private tasks,GPT-6.1 Terra,Closed,42.1,8,,,,Max,OpenAI,2026-10-26,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierCode-AA 2.0,Higher,% score
+Agentic coding on hard private tasks,Claude Sonnet 5.5,Closed,41.9,9,,,,Max,Anthropic,2026-09-28,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierCode-AA 2.0,Higher,% score
+Agentic coding on hard private tasks,Gemini Helium,Closed,40.2,10,,,,Xhigh,Google,2026-12-18,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierCode-AA 2.0,Higher,% score
+Agentic coding on hard private tasks,Grok 4.7,Closed,28.9,11,,,,Xhigh,SpaceXAI,2026-09-21,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierCode-AA 2.0,Higher,% score
+Agentic coding on hard private tasks,DeepSeek V4.1 Flash 1214,Open,28.4,12,1,,,Max,DeepSeek,2026-12-14,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierCode-AA 2.0,Higher,% score
+Agentic coding on hard private tasks,GLM-5.4,Open,28.2,13,2,,,Max,Z.ai (Zhipu),2026-12-23,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierCode-AA 2.0,Higher,% score
+Agentic coding on hard private tasks,Qwen4-Max,Closed,26.5,14,,,,Max,Alibaba (Qwen),2026-11-16,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierCode-AA 2.0,Higher,% score
+Agentic coding on hard private tasks,Kimi K3.1 Pro,Open,25.5,15,3,,,Max,Moonshot AI,2026-11-02,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierCode-AA 2.0,Higher,% score
+Agentic coding on hard private tasks,Qwen4-35B-A3B,Open,16.1,16,4,,,Xhigh,Alibaba (Qwen),2026-12-04,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierCode-AA 2.0,Higher,% score
+Long software-engineering tasks,Claude Opus 5.5,Closed,72.3,1,,,,,Anthropic,2026-09-22,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,GPT-6.1 Sol,Closed,72.3,1,,,,,OpenAI,2026-09-29,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,GPT-6 Astra,Closed,72,3,,,,,OpenAI,2026-09-03,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,DeepSeek V4.1 Flash,Open,71.7,4,1,,,,DeepSeek,2026-09-10,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,Claude Opus 5,Closed,71.4,5,,,,,Anthropic,2026-07-24,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,Gemini 3.8 Flash,Closed,71.4,5,,,,,Google,2026-09-02,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,GLM-5.3,Open,70.5,7,2,,,,Z.ai (Zhipu),2026-08-27,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,GPT-5.6 Sol,Closed,70.5,7,,,,,OpenAI,2026-07-09,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,GPT-6 Sol,Closed,70.5,7,,,,,OpenAI,2026-09-22,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,Claude Sonnet 5.5,Closed,70.5,7,,,,,Anthropic,2026-09-28,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,GPT-5.6 Terra,Closed,70.2,11,,,,,OpenAI,2026-07-09,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,Claude Fable 5,Closed,67.3,12,,,,,Anthropic,2026-06-09,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,Claude Fable 5.1,Closed,67.3,12,,,,,Anthropic,2026-09-01,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,GPT-6 Luna,Closed,67,14,,,,,OpenAI,2026-09-22,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,Kimi K3,Open,66.4,15,3,,,,Moonshot AI,2026-07-27,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,GPT-5.5,Closed,66.1,16,,,,,OpenAI,2026-04-24,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,Gemini 3.7 Flash,Closed,65.5,17,,,,,Google,2026-08-13,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,GPT-5.6 Luna,Closed,64.3,18,,,,,OpenAI,2026-07-09,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,Grok 4.6,Closed,63.7,19,,,,,SpaceXAI,2026-08-12,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,Claude Haiku 5.5,Closed,59.9,20,,,,,Anthropic,2026-10-07,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,Claude Opus 4.8,Closed,59.6,21,,,,,Anthropic,2026-05-28,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,DeepSeek V4 Flash,Open,56.6,22,4,,,,DeepSeek,2026-04-24,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,DeepSeek V4 Pro 0813,Open,56.3,23,5,,,,DeepSeek,2026-08-13,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,Qwen3.8-Max,Open,53.1,24,6,,,,Alibaba (Qwen),2026-08-12,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,Claude Sonnet 5,Closed,49.6,25,,,,,Anthropic,2026-06-30,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,Grok 4.5,Closed,49.3,26,,,,,SpaceXAI,2026-07-08,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,Claude Opus 4.7,Closed,49.3,26,,,,,Anthropic,2026-04-16,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,Gemini 3.6 Flash,Closed,49.3,26,,,,,Google,2026-07-21,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,GPT-5.4,Closed,49,29,,,,,OpenAI,2026-03-05,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Long software-engineering tasks,GLM-5.3-Flash,Open,42.5,30,7,,,,Z.ai (Zhipu),2026-08-27,Independent: Mercor,Read 28 Dec 2026,S83,Newest models here date from October.,"DeepSWE v1.1, independent run",Higher,% score
+Terminal and command-line agent,Claude Opus 5.6,Closed,73.2,1,,,,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench 4.1, as graded in Index v5.1",Higher,% score
+Terminal and command-line agent,Kimi K3.1 Pro,Open,68.2,2,1,,,Max,Moonshot AI,2026-11-02,Independent: Artificial Analysis,21 Dec 2026,S60,Rankings tab shows the later v5.1.1 regrade.,"Terminal-Bench 4.1, as graded in Index v5.1",Higher,% score
+Terminal and command-line agent,GPT-6.3 Astra,Closed,66.2,3,,,,Max,OpenAI,2026-12-11,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench 4.1, as graded in Index v5.1",Higher,% score
+Terminal and command-line agent,Gemini 4 Neon,Closed,65.2,4,,,,Xhigh,Google,2026-11-18,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench 4.1, as graded in Index v5.1",Higher,% score
+Terminal and command-line agent,Claude Sonnet 5.5,Closed,65.2,4,,,,Max,Anthropic,2026-09-28,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench 4.1, as graded in Index v5.1",Higher,% score
+Terminal and command-line agent,Claude Sonnet 5.6,Closed,62.6,6,,,,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench 4.1, as graded in Index v5.1",Higher,% score
+Terminal and command-line agent,Claude Fable 5.2,Closed,61.6,7,,,,Max,Anthropic,2026-11-09,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench 4.1, as graded in Index v5.1",Higher,% score
+Terminal and command-line agent,Gemini Helium,Closed,61.6,7,,,,Xhigh,Google,2026-12-18,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench 4.1, as graded in Index v5.1",Higher,% score
+Terminal and command-line agent,GPT-6.2 Sol,Closed,60.1,9,,,,Max,OpenAI,2026-11-17,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench 4.1, as graded in Index v5.1",Higher,% score
+Terminal and command-line agent,Claude Opus 5.5,Closed,59.1,10,,,,Max,Anthropic,2026-09-22,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench 4.1, as graded in Index v5.1",Higher,% score
+Terminal and command-line agent,GPT-6.1 Terra,Closed,56.6,11,,,,Max,OpenAI,2026-10-26,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench 4.1, as graded in Index v5.1",Higher,% score
+Terminal and command-line agent,DeepSeek V4.1 Flash 1214,Open,53,12,2,,,Max,DeepSeek,2026-12-14,Independent: Artificial Analysis,21 Dec 2026,S60,Rankings tab shows the later v5.1.1 regrade.,"Terminal-Bench 4.1, as graded in Index v5.1",Higher,% score
+Terminal and command-line agent,Qwen4-Max,Closed,47.5,13,,,,Max,Alibaba (Qwen),2026-11-16,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench 4.1, as graded in Index v5.1",Higher,% score
+Terminal and command-line agent,GLM-5.4,Open,46.5,14,3,,,Max,Z.ai (Zhipu),2026-12-23,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench 4.1, as graded in Index v5.1",Higher,% score
+Terminal and command-line agent,Grok 4.7,Closed,24.2,15,,,,Xhigh,SpaceXAI,2026-09-21,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench 4.1, as graded in Index v5.1",Higher,% score
+Terminal and command-line agent,Qwen4-35B-A3B,Open,21.2,16,4,,,Xhigh,Alibaba (Qwen),2026-12-04,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench 4.1, as graded in Index v5.1",Higher,% score
+Fix real GitHub bugs (maker-published),Ornith-1.5-397B,Open,86,1,1,,,,Ornith AI (DeepReinforce),2026-08-19,Maker-published,25 Dec 2026,"S18, S36",,"SWE-bench Verified, maker-published. Open models only here; see the independent run for closed ones",Higher,% resolved
+Fix real GitHub bugs (maker-published),Beam 1.0,Open,80.9,2,2,,,,Reflection AI,2026-10-16,Maker-published,25 Dec 2026,S18,,"SWE-bench Verified, maker-published. Open models only here; see the independent run for closed ones",Higher,% resolved
+Fix real GitHub bugs (maker-published),Inkling Small,Open,80.2,3,3,,,,Thinking Machines Lab,2026-07-30,Maker-published,25 Dec 2026,S18,,"SWE-bench Verified, maker-published. Open models only here; see the independent run for closed ones",Higher,% resolved
+Fix real GitHub bugs (maker-published),Kimi K2.6,Open,80.2,3,3,,,,Moonshot AI,2026-04-20,Maker-published,25 Dec 2026,S18,,"SWE-bench Verified, maker-published. Open models only here; see the independent run for closed ones",Higher,% resolved
+Fix real GitHub bugs (maker-published),Ornith-1.5-35B-A3B,Open,79,5,5,,,,Ornith AI (DeepReinforce),2026-08-19,Maker-published,25 Dec 2026,"S18, S36",,"SWE-bench Verified, maker-published. Open models only here; see the independent run for closed ones",Higher,% resolved
+Fix real GitHub bugs (maker-published),Hunyuan Hy3,Open,78,6,6,,,,Tencent,2026-07-01,Maker-published,25 Dec 2026,S18,,"SWE-bench Verified, maker-published. Open models only here; see the independent run for closed ones",Higher,% resolved
+Fix real GitHub bugs (maker-published),GLM-5,Open,77.8,7,7,,,,Z.ai (Zhipu),2026-02-11,Maker-published,25 Dec 2026,S18,,"SWE-bench Verified, maker-published. Open models only here; see the independent run for closed ones",Higher,% resolved
+Fix real GitHub bugs (maker-published),Inkling,Open,77.6,8,8,,,,Thinking Machines Lab,2026-07-15,Maker-published,25 Dec 2026,S18,,"SWE-bench Verified, maker-published. Open models only here; see the independent run for closed ones",Higher,% resolved
+Fix real GitHub bugs (maker-published),Kimi K2.5,Open,76.8,9,9,,,,Moonshot AI,2026-01-27,Maker-published,25 Dec 2026,S18,,"SWE-bench Verified, maker-published. Open models only here; see the independent run for closed ones",Higher,% resolved
+Fix real GitHub bugs (maker-published),Qwen3.6-35B-A3B,Open,73.4,10,10,,,,Alibaba (Qwen),2026-04-16,Maker-published,25 Dec 2026,S57,From Alibaba's release materials.,"SWE-bench Verified, maker-published. Open models only here; see the independent run for closed ones",Higher,% resolved
+Fix real GitHub bugs (maker-published),Ornith-1.5-9B,Open,70.6,11,11,,,,Ornith AI (DeepReinforce),2026-08-19,Maker-published,25 Dec 2026,S36,,"SWE-bench Verified, maker-published. Open models only here; see the independent run for closed ones",Higher,% resolved
+"Web development, human preference",GPT-6.3 Astra,Closed,1949,1,,,,,OpenAI,2026-12-11,Human votes: Arena,15 Dec 2026,S77,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Claude Opus 5.5,Closed,1818,2,,,,,Anthropic,2026-09-22,Human votes: Arena,15 Dec 2026,S77,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Claude Fable 5.2,Closed,1817,3,,,,,Anthropic,2026-11-09,Human votes: Arena,15 Dec 2026,S77,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",GPT-6.2 Astra,Closed,1776,4,,,,,OpenAI,2026-11-17,Human votes: Arena,15 Dec 2026,S77,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Kimi K3.2 Flash,Open,1776,4,1,,,,Moonshot AI,2026-12-22,Human votes: Arena,22 Dec 2026,S22,Added from a 22 Dec reading. Weights pending.,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Claude Sonnet 5.5,Closed,1771,6,,,,,Anthropic,2026-09-28,Human votes: Arena,15 Dec 2026,S77,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",GPT-6 Astra,Closed,1766,7,,,,,OpenAI,2026-09-03,Human votes: Arena,15 Dec 2026,S77,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Gemini 4 Carbon,Closed,1758,8,,,,,Google,2026-11-10,Human votes: Arena,15 Dec 2026,S77,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Gemini 4 Neon,Closed,1758,8,,,,,Google,2026-11-18,Human votes: Arena,15 Dec 2026,S77,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",GPT-6.2 Sol,Closed,1755,10,,,,,OpenAI,2026-11-17,Human votes: Arena,15 Dec 2026,S77,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",GPT-6.1 Sol,Closed,1750,11,,,,,OpenAI,2026-09-29,Human votes: Arena,15 Dec 2026,S77,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Claude Fable 5.1,Closed,1743,12,,,,,Anthropic,2026-09-01,Human votes: Arena,15 Dec 2026,S77,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Qwen4-Max,Closed,1739,13,,,,,Alibaba (Qwen),2026-11-16,Human votes: Arena,15 Dec 2026,S77,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",MiniMax M4,Open,1732,14,2,,,,MiniMax,2026-12-03,Human votes: Arena,15 Dec 2026,S77,Weights pending.,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Muse Wonder Full,Closed,1722,15,,,,,Meta,2026-10-12,Human votes: Arena,15 Dec 2026,S77,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Mistral 5 Nano (preview),Open,1606,16,3,,,,"Mistral AI, with NVIDIA",2026-12-17,Human votes: Arena,21 Dec 2026,S42,Added from a 21 Dec reading.,Code Arena: WebDev,Higher,Arena score
+"Agentic tasks, human preference",Claude Fable 5.2,Closed,1432,1,,,,,Anthropic,2026-11-09,Human votes: Arena,6 Dec 2026,S78,,Agent Arena Index,Higher,Arena score
+"Agentic tasks, human preference",Claude Opus 5.5,Closed,1359,2,,,,,Anthropic,2026-09-22,Human votes: Arena,6 Dec 2026,S78,,Agent Arena Index,Higher,Arena score
+"Agentic tasks, human preference",Gemini 4 Neon,Closed,1315,3,,,,,Google,2026-11-18,Human votes: Arena,6 Dec 2026,S78,Preliminary score.,Agent Arena Index,Higher,Arena score
+"Agentic tasks, human preference",Gemini 4 Carbon,Closed,1307,4,,,,,Google,2026-11-10,Human votes: Arena,6 Dec 2026,S78,,Agent Arena Index,Higher,Arena score
+"Agentic tasks, human preference",Claude Sonnet 5.5,Closed,1289,5,,,,,Anthropic,2026-09-28,Human votes: Arena,6 Dec 2026,S78,,Agent Arena Index,Higher,Arena score
+"Agentic tasks, human preference",GPT-6 Astra,Closed,1277,6,,,,,OpenAI,2026-09-03,Human votes: Arena,6 Dec 2026,S78,,Agent Arena Index,Higher,Arena score
+"Agentic tasks, human preference",Claude Fable 5.1,Closed,1273,7,,,,,Anthropic,2026-09-01,Human votes: Arena,6 Dec 2026,S78,,Agent Arena Index,Higher,Arena score
+"Agentic tasks, human preference",Gemini 4 Hydrogen,Closed,1264,8,,,,,Google,2026-11-12,Human votes: Arena,6 Dec 2026,S78,Preliminary score.,Agent Arena Index,Higher,Arena score
+"Agentic tasks, human preference",Kimi K3.2 Flash,Open,1245,9,1,,,,Moonshot AI,2026-12-22,Human votes: Arena,22 Dec 2026,S22,Added from a 22 Dec reading. Weights pending.,Agent Arena Index,Higher,Arena score
+"Agentic tasks, human preference",GPT-6.1 Sol,Closed,1238,10,,,,,OpenAI,2026-09-29,Human votes: Arena,6 Dec 2026,S78,,Agent Arena Index,Higher,Arena score
+"Agentic tasks, human preference",GPT-6.1 Terra,Closed,1231,11,,,,,OpenAI,2026-10-26,Human votes: Arena,6 Dec 2026,S78,,Agent Arena Index,Higher,Arena score
+"Agentic tasks, human preference",Gemini 4 Argon,Closed,1231,11,,,,,Google,2026-09-30,Human votes: Arena,6 Dec 2026,S78,,Agent Arena Index,Higher,Arena score
+"Agentic tasks, human preference",GPT-6.2 Astra,Closed,1228,13,,,,,OpenAI,2026-11-17,Human votes: Arena,6 Dec 2026,S78,,Agent Arena Index,Higher,Arena score
+"Agentic tasks, human preference",MiniMax M4,Open,1227,14,2,,,,MiniMax,2026-12-03,Human votes: Arena,6 Dec 2026,S78,Weights pending.,Agent Arena Index,Higher,Arena score
+"Agentic tasks, human preference",GPT-6.2 Sol,Closed,1209,15,,,,,OpenAI,2026-11-17,Human votes: Arena,6 Dec 2026,S78,,Agent Arena Index,Higher,Arena score
+"General chat, human preference",Gemini 4 Carbon,Closed,1527,1,,,,,Google,2026-11-10,Human votes: Arena,22 Nov 2026,S79,"Closed scores were read on 22 Nov and open ones in Dec, so treat small gaps as ties.",LMArena Text,Higher,Arena score
+"General chat, human preference",Gemini 4 Argon,Closed,1520,2,,,,,Google,2026-09-30,Human votes: Arena,22 Nov 2026,S79,"Closed scores were read on 22 Nov and open ones in Dec, so treat small gaps as ties.",LMArena Text,Higher,Arena score
+"General chat, human preference",Gemini 4 Neon,Closed,1512,3,,,,,Google,2026-11-18,Human votes: Arena,22 Nov 2026,S79,"Closed scores were read on 22 Nov and open ones in Dec, so treat small gaps as ties.",LMArena Text,Higher,Arena score
+"General chat, human preference",Muse Wonder,Closed,1512,3,,,,,Meta,2026-10-12,Human votes: Arena,22 Nov 2026,S79,"Closed scores were read on 22 Nov and open ones in Dec, so treat small gaps as ties.",LMArena Text,Higher,Arena score
+"General chat, human preference",Claude Opus 5.5,Closed,1507,5,,,,,Anthropic,2026-09-22,Human votes: Arena,22 Nov 2026,S79,"Closed scores were read on 22 Nov and open ones in Dec, so treat small gaps as ties.",LMArena Text,Higher,Arena score
+"General chat, human preference",Claude Fable 5,Closed,1504,6,,,,,Anthropic,2026-06-09,Human votes: Arena,22 Nov 2026,S79,"Closed scores were read on 22 Nov and open ones in Dec, so treat small gaps as ties.",LMArena Text,Higher,Arena score
+"General chat, human preference",Claude Opus 4.6,Closed,1503,7,,,,,Anthropic,2026-02-05,Human votes: Arena,22 Nov 2026,S79,"Closed scores were read on 22 Nov and open ones in Dec, so treat small gaps as ties.",LMArena Text,Higher,Arena score
+"General chat, human preference",Claude Fable 5.2,Closed,1502,8,,,,,Anthropic,2026-11-09,Human votes: Arena,22 Nov 2026,S79,"Closed scores were read on 22 Nov and open ones in Dec, so treat small gaps as ties.",LMArena Text,Higher,Arena score
+"General chat, human preference",Claude Fable 5.1,Closed,1502,8,,,,,Anthropic,2026-09-01,Human votes: Arena,22 Nov 2026,S79,"Closed scores were read on 22 Nov and open ones in Dec, so treat small gaps as ties.",LMArena Text,Higher,Arena score
+"General chat, human preference",Claude Opus 4.7,Closed,1501,10,,,,,Anthropic,2026-04-16,Human votes: Arena,22 Nov 2026,S79,"Closed scores were read on 22 Nov and open ones in Dec, so treat small gaps as ties.",LMArena Text,Higher,Arena score
+"General chat, human preference",Gemini 3.8 Flash,Closed,1498,11,,,,,Google,2026-09-02,Human votes: Arena,22 Nov 2026,S79,"Closed scores were read on 22 Nov and open ones in Dec, so treat small gaps as ties.",LMArena Text,Higher,Arena score
+"General chat, human preference",Muse Spark 1.3,Closed,1498,11,,,,,Meta,2026-09-02,Human votes: Arena,22 Nov 2026,S79,"Closed scores were read on 22 Nov and open ones in Dec, so treat small gaps as ties.",LMArena Text,Higher,Arena score
+"General chat, human preference",Muse Spark 1.2,Closed,1493,13,,,,,Meta,2026-08-05,Human votes: Arena,22 Nov 2026,S79,"Closed scores were read on 22 Nov and open ones in Dec, so treat small gaps as ties.",LMArena Text,Higher,Arena score
+"General chat, human preference",Kimi K3,Open,1487.8,14,1,,,,Moonshot AI,2026-07-27,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",GLM-5.3,Open,1482.6,15,2,,,,Z.ai (Zhipu),2026-08-27,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",MiMo-V2.6-Pro-RL,Open,1480.7,16,3,,,,Xiaomi,2026-09-22,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",Kimi K3.1 Pro,Open,1480.5,17,4,,,,Moonshot AI,2026-11-02,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",GLM-5.2,Open,1475.4,18,5,,,,Z.ai (Zhipu),2026-06-16,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",GLM-5.3-Flash,Open,1475,19,6,,,,Z.ai (Zhipu),2026-08-27,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",MiMo-V2.5-Pro,Open,1466.1,20,7,,,,Xiaomi,2026-04-20,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",GLM-5.1,Open,1465.3,21,8,,,,Z.ai (Zhipu),2026-04-01,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",DeepSeek V4 Pro 0813,Open,1463.9,22,9,,,,DeepSeek,2026-08-13,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",Kimi K2.6,Open,1461.5,23,10,,,,Moonshot AI,2026-04-20,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",DeepSeek V4 Pro,Open,1458.3,24,11,,,,DeepSeek,2026-04-24,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",GLM-5,Open,1457.1,25,12,,,,Z.ai (Zhipu),2026-02-11,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",Hunyuan Hy3,Open,1456.4,26,13,,,,Tencent,2026-07-01,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",Gemma 4 31B,Open,1452.4,27,14,,,,Google,2026-04-02,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",MiMo-V2.6-Flash-RL,Open,1450.1,28,15,,,,Xiaomi,2026-09-22,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",Kimi K2.5,Open,1449.2,29,16,,,,Moonshot AI,2026-01-27,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",Mistral 5 Flash (preview),Open,1443.2,30,17,,,,"Mistral AI, with NVIDIA",2026-12-17,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",Inkling,Open,1442.4,31,18,,,,Thinking Machines Lab,2026-07-15,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",Qwen3.5-397B-A17B,Open,1441.3,32,19,,,,Alibaba (Qwen),2026-02-16,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",DeepSeek V4 Flash,Open,1439,33,20,,,,DeepSeek,2026-04-24,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",Gemma 4 26B-A4B,Open,1438,34,21,,,,Google,2026-04-02,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",Qwen3.8 27B,Open,1437.6,35,22,,,,Alibaba (Qwen),2026-08-14,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",MiMo-V2.5,Open,1434.1,36,23,,,,Xiaomi,2026-04-20,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",Beam 1.0,Open,1432.7,37,24,,,,Reflection AI,2026-10-16,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",MiniMax M3,Open,1431.8,38,25,,,,MiniMax,2026-06-12,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",Nemotron 3 Ultra,Open,1426.5,39,26,,,,NVIDIA,2026-06-04,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",Muse Glimmer 1.0,Open,1425.4,40,27,,,,Meta,2026-08-10,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",Mistral Large 4,Open,1423.1,41,28,,,,Mistral AI,2026-10-29,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+"General chat, human preference",Mistral 5 Nano (preview),Open,1419,42,29,,,,"Mistral AI, with NVIDIA",2026-12-17,Human votes: Arena,Dec 2026,S12,,LMArena Text,Higher,Arena score
+Computer use (desktop control),Claude Fable 5.2,Closed,89.3,1,,,,,Anthropic,2026-11-09,Maker-published,Dec 2026,S28,From MiniMax's launch comparison.,OSWorld v2.1,Higher,% score
+Computer use (desktop control),Claude Opus 5.5,Closed,81.8,2,,,,,Anthropic,2026-09-22,Maker-published,Dec 2026,S28,From MiniMax's launch comparison.,OSWorld v2.1,Higher,% score
+Computer use (desktop control),MiniMax M4,Open,80,3,1,,,,MiniMax,2026-12-03,Maker-published,Dec 2026,S28,From MiniMax's launch comparison. Weights pending.,OSWorld v2.1,Higher,% score
+Computer use (desktop control),Kimi K3.1 Pro,Open,79.6,4,2,,,,Moonshot AI,2026-11-02,Maker-published,Dec 2026,S28,From MiniMax's launch comparison.,OSWorld v2.1,Higher,% score
+Computer use (desktop control),DeepSeek V4.1 Flash,Open,69.3,5,3,,,,DeepSeek,2026-09-10,Maker-published,Dec 2026,S28,From MiniMax's launch comparison.,OSWorld v2.1,Higher,% score
+Finance agent,Claude Fable 5.2,Closed,69.47,1,,3.47,4.83,,Anthropic,2026-11-09,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Gemini 4 Neon,Closed,68.56,2,,20.53,5.85,,Google,2026-11-18,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Claude Opus 5.6,Closed,67.9,3,,4.18,2.87,,Anthropic,2026-12-21,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Claude Opus 5.5,Closed,67.85,4,,33,8.91,,Anthropic,2026-09-22,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Gemini 4 Argon,Closed,67.66,5,,13.22,4.32,,Google,2026-09-30,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Muse Wonder Full,Closed,67.58,6,,14.17,2.68,,Meta,2026-10-12,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Inkling 2 Small,Open,67.54,7,1,4.93,0.18,,Thinking Machines Lab,2026-11-12,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Claude Sonnet 5.5,Closed,67.28,8,,34.43,6.95,,Anthropic,2026-09-28,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Gemini 4 Carbon,Closed,67.16,9,,29.67,7.29,,Google,2026-11-10,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Qwen4-Max,Closed,66.68,10,,24.42,1.74,,Alibaba (Qwen),2026-11-16,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,MiniMax M4,Open,66.67,11,2,29.18,1.01,,MiniMax,2026-12-03,Independent: Vals AI,22 Dec 2026,S70,Weights pending.,Finance Agent v2.1,Higher,% score
+Finance agent,GPT-6.3 Astra,Closed,65.95,12,,27.92,10.19,,OpenAI,2026-12-11,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Gemini 3.8 Flash,Closed,65.76,13,,7.4,1.99,,Google,2026-09-02,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Muse Wonder,Closed,65.55,14,,5.17,2.62,,Meta,2026-10-12,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,DeepSeek V4.1 Flash,Open,65.43,15,3,16,0.37,,DeepSeek,2026-09-10,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Claude Haiku 5.5,Closed,65.37,16,,31.08,1.64,,Anthropic,2026-10-07,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Gemini Helium,Closed,65.24,17,,4.45,1.71,,Google,2026-12-18,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,DeepSeek V4.1 Flash 1214,Open,65.22,18,4,8.07,0.31,,DeepSeek,2026-12-14,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Gemini 4 Hydrogen,Closed,65.12,19,,17.97,4.36,,Google,2026-11-12,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Claude Sonnet 5.6,Closed,65.01,20,,3.35,1.39,,Anthropic,2026-12-21,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,GLM-5.3,Open,65,21,5,20.1,1.03,,Z.ai (Zhipu),2026-08-27,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Tencent Hy4,Open,64.7,22,6,37.32,1.28,,Tencent,2026-11-20,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,MiMo-V2.6-Pro-RL,Open,64.26,23,7,11.37,0.18,,Xiaomi,2026-09-22,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Muse Ember 1.1,Closed,64.17,24,,3.02,0.04,,Meta,Dec 2026,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Muse Ember,Closed,63.83,25,,1.49,0.06,,Meta,2026-11-09,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,MiMo-V2.6-Flash-RL,Open,63.32,26,8,15.6,0.07,,Xiaomi,2026-09-22,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Muse Glimmer 1.5,Open,63.29,27,9,15.6,0.18,,Meta,2026-12-18,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Mistral 5 Flash (preview),Open,63.01,28,10,20.62,0.31,,"Mistral AI, with NVIDIA",2026-12-17,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,DeepSeek V4.1 Flash 1017,Open,62.93,29,11,15.15,0.47,,DeepSeek,2026-10-17,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,GLM-5.4,Open,62.55,30,12,4.97,0.63,,Z.ai (Zhipu),2026-12-23,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Mistral 5 Nano (preview),Open,61.88,31,13,9.1,0.18,,"Mistral AI, with NVIDIA",2026-12-17,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,GPT-6.1 Sol,Closed,61.82,32,,19.08,1.63,,OpenAI,2026-09-29,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Mistral Large 4,Open,61.72,33,14,6.45,0.35,,Mistral AI,2026-10-29,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Amazon Ergo 1.0,Open,61.72,33,14,12.5,0.87,,Amazon,2026-12-01,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Tencent Hy4 preview,Open,61.62,35,16,25.05,0.67,,Tencent,2026-08-28,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Kimi K3.1 Pro,Open,61.49,36,17,34.98,2.29,,Moonshot AI,2026-11-02,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Tencent Hy4 Flash,Open,60.81,37,18,5.75,0.05,,Tencent,2026-11-19,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,GPT-6.2 Astra,Closed,60.75,38,,37.63,7.98,,OpenAI,2026-11-17,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Muse Spark Open,Open,60.66,39,19,26.87,2.76,,Meta,2026-10-15,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,GLM-5.3-Flash,Open,60.59,40,20,4.93,0.07,,Z.ai (Zhipu),2026-08-27,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,Grok 4.7,Closed,60.59,40,,10.87,2.24,,SpaceXAI,2026-09-21,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Finance agent,GPT-6 Astra,Closed,60.43,42,,20.48,7.82,,OpenAI,2026-09-03,Independent: Vals AI,22 Dec 2026,S70,,Finance Agent v2.1,Higher,% score
+Corporate tax research,Gemini 4 Neon,Closed,54.89,1,,23.17,4.95,,Google,2026-11-18,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Gemini 4 Hydrogen,Closed,52.3,2,,18.23,3.87,,Google,2026-11-12,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Gemini 4 Carbon,Closed,51.78,3,,34.77,6.34,,Google,2026-11-10,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Claude Fable 5.1,Closed,50.75,4,,28.57,13.18,,Anthropic,2026-09-01,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Gemini 4 Argon,Closed,49.22,5,,16.43,3.47,,Google,2026-09-30,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Claude Opus 5,Closed,47.1,6,,16.8,5.14,,Anthropic,2026-07-24,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Claude Opus 5.5,Closed,44.54,7,,67,14.4,,Anthropic,2026-09-22,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,MiniMax M4,Open,44.51,8,1,49.82,1.23,,MiniMax,2026-12-03,Independent: Vals AI,22 Dec 2026,S74,Weights pending.,Tax Agent Bench,Higher,% score
+Corporate tax research,Gemini Helium,Closed,44.47,9,,3.53,0.87,,Google,2026-12-18,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,DeepSeek V4.1 Flash 1017,Open,44.35,10,2,21.07,0.46,,DeepSeek,2026-10-17,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,GLM-5.3,Open,43.33,11,3,50.88,1.8,,Z.ai (Zhipu),2026-08-27,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Muse Wonder Full,Closed,43,12,,18.07,2.15,,Meta,2026-10-12,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Muse Spark 1.3,Closed,42.44,13,,4.15,0.39,,Meta,2026-09-02,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,GLM-5.4,Open,42.16,14,4,33.55,2.97,,Z.ai (Zhipu),2026-12-23,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Claude Sonnet 5.5,Closed,41.96,15,,59.35,8.73,,Anthropic,2026-09-28,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,DeepSeek V4.1 Flash 1214,Open,41.77,16,5,11.02,0.31,,DeepSeek,2026-12-14,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Qwen4-Max,Closed,40.35,17,,24.55,1.03,,Alibaba (Qwen),2026-11-16,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Mistral 5 Flash (preview),Open,39.35,18,6,21.22,0.23,,"Mistral AI, with NVIDIA",2026-12-17,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Inkling 2 Small,Open,38.91,19,7,6.9,0.14,,Thinking Machines Lab,2026-11-12,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Claude Opus 5.6,Closed,38.29,20,,6.95,3.1,,Anthropic,2026-12-21,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Claude Fable 5,Closed,38.28,21,,14.45,6.7,,Anthropic,2026-06-09,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Muse Ember,Closed,38.23,22,,1.5,0.03,,Meta,2026-11-09,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Muse Wonder,Closed,36.27,23,,8.22,1.88,,Meta,2026-10-12,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Mistral 5 Nano (preview),Open,36.24,24,8,10.18,0.13,,"Mistral AI, with NVIDIA",2026-12-17,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Grok 4.7,Closed,35.75,25,,16.6,1.8,,SpaceXAI,2026-09-21,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Tencent Hy4,Open,34.4,26,9,63,1.69,,Tencent,2026-11-20,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Muse Ember 1.1,Closed,34.13,27,,3.33,0.03,,Meta,Dec 2026,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Grok 4.6,Closed,33.66,28,,10.97,0.98,,SpaceXAI,2026-08-12,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Kimi K3,Open,33.37,29,10,40.25,2.79,,Moonshot AI,2026-07-27,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Muse Spark 1.2,Closed,32.8,30,,2,0.27,,Meta,2026-08-05,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Tencent Hy4 preview,Open,32.62,31,11,41.07,0.59,,Tencent,2026-08-28,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,MiMo-V2.6-Pro-RL,Open,32.39,32,12,25.8,0.13,,Xiaomi,2026-09-22,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,MiniMax M3.1-Flash,Open,32.14,33,13,32.72,0.32,,MiniMax,2026-10-23,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Gemini 3.8 Flash,Closed,32.12,34,,2.97,0.86,,Google,2026-09-02,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Qwen3.8-Max,Open,32.09,35,14,40.6,1.55,,Alibaba (Qwen),2026-08-12,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Claude Fable 5.2,Closed,32.09,35,,5,3.31,,Anthropic,2026-11-09,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Claude Haiku 5.5,Closed,31.92,37,,49.57,1.16,,Anthropic,2026-10-07,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,GLM-5.3-Flash,Open,31.55,38,15,21.62,0.14,,Z.ai (Zhipu),2026-08-27,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,GPT-5.6 Sol,Closed,31.09,39,,44.68,7.51,,OpenAI,2026-07-09,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,GPT-6.3 Astra,Closed,31.03,40,,54.35,13.15,,OpenAI,2026-12-11,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Corporate tax research,Claude Sonnet 5.6,Closed,30.99,41,,5.4,1.4,,Anthropic,2026-12-21,Independent: Vals AI,22 Dec 2026,S74,,Tax Agent Bench,Higher,% score
+Legal reasoning,GPT-6.3 Astra,Closed,89.12,1,,0.19,,,OpenAI,2026-12-11,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Claude Fable 5,Closed,88.56,2,,0.15,,,Anthropic,2026-06-09,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Claude Fable 5.1,Closed,88.51,3,,0.21,,,Anthropic,2026-09-01,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Gemini 4 Argon,Closed,88.3,4,,0.21,,,Google,2026-09-30,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Muse Wonder Full,Closed,87.42,5,,0.64,,,Meta,2026-10-12,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Gemini 3.1 Pro Preview,Closed,87.4,6,,0.17,,,Google,2026-02-19,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Gemini 3.7 Flash,Closed,87.26,7,,0.04,,,Google,2026-08-13,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Gemini 3.8 Flash,Closed,86.99,8,,0.06,,,Google,2026-09-02,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Claude Opus 5,Closed,86.97,9,,0.07,,,Anthropic,2026-07-24,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,GPT-5.6 Sol,Closed,86.97,9,,0.1,,,OpenAI,2026-07-09,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Gemini 3.6 Flash,Closed,86.7,11,,0.05,,,Google,2026-07-21,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,GPT-5.5,Closed,86.52,12,,0.3,,,OpenAI,2026-04-24,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Grok 4.6,Closed,86.31,13,,0.46,,,SpaceXAI,2026-08-12,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Kimi K3,Open,86.21,14,1,0.12,,,Moonshot AI,2026-07-27,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,GPT-5.4,Closed,86.04,15,,0.46,,,OpenAI,2026-03-05,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Grok 4.5,Closed,85.97,16,,1.13,,,SpaceXAI,2026-07-08,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,MiniMax M3,Open,85.42,17,2,0.14,,,MiniMax,2026-06-12,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Claude Opus 4.6,Closed,85.3,18,,0.06,,,Anthropic,2026-02-05,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Muse Spark 1.2,Closed,85.26,19,,0.5,,,Meta,2026-08-05,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Claude Opus 4.7,Closed,85.25,20,,0.44,,,Anthropic,2026-04-16,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,GPT-5.6 Terra,Closed,85.11,21,,0.05,,,OpenAI,2026-07-09,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Muse Spark 1.1,Closed,84.98,22,,0.29,,,Meta,2026-07-09,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,GLM-5.3,Open,84.84,23,3,0.37,,,Z.ai (Zhipu),2026-08-27,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Kimi K2.6,Open,84.74,24,4,0.83,,,Moonshot AI,2026-04-20,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,GLM-5.1,Open,84.39,25,5,0.23,,,Z.ai (Zhipu),2026-04-01,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Grok 4.7,Closed,84.39,25,,0.43,,,SpaceXAI,2026-09-21,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Qwen3.6-Plus,Closed,84.23,27,,0.32,,,Alibaba (Qwen),2026-04-02,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Legal reasoning,Muse Spark,Closed,84.22,28,,0.57,,,Meta,2026-04-08,Independent: Vals AI,20 Dec 2026,S71,Time is the wait per question.,LegalBench,Higher,% score
+Medical coding,Claude Opus 5,Closed,63.57,1,,0.41,,,Anthropic,2026-07-24,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Gemini 3.1 Pro Preview,Closed,59.06,2,,0.64,,,Google,2026-02-19,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Gemini 4 Argon,Closed,58.8,3,,1.33,,,Google,2026-09-30,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Claude Fable 5,Closed,56.07,4,,1.52,,,Anthropic,2026-06-09,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Gemini 3.5 Flash,Closed,55.83,5,,0.42,,,Google,2026-05-19,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Claude Opus 4.7,Closed,54.86,6,,0.9,,,Anthropic,2026-04-16,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Claude Fable 5.1,Closed,53.51,7,,3.58,,,Anthropic,2026-09-01,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Gemini 3.7 Flash,Closed,53.39,8,,0.15,,,Google,2026-08-13,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Claude Opus 4.8,Closed,53.22,9,,1.77,,,Anthropic,2026-05-28,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Gemini 3.6 Flash,Closed,53.15,10,,0.28,,,Google,2026-07-21,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Claude Sonnet 5.5,Closed,52.92,11,,3.98,,,Anthropic,2026-09-28,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Claude Haiku 5.5,Closed,51.54,12,,3.77,,,Anthropic,2026-10-07,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Muse Spark,Closed,51.31,13,,2.05,,,Meta,2026-04-08,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Muse Wonder Full,Closed,49.93,14,,3.05,,,Meta,2026-10-12,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Claude Opus 5.5,Closed,49.8,15,,4.12,,,Anthropic,2026-09-22,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Grok 4.7,Closed,49.55,16,,3.55,,,SpaceXAI,2026-09-21,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Kimi K3,Open,49.36,17,1,0.62,,,Moonshot AI,2026-07-27,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Muse Spark 1.2,Closed,49.35,18,,1,,,Meta,2026-08-05,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Claude Opus 4.6,Closed,49.13,19,,2.6,,,Anthropic,2026-02-05,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,GPT-5.5,Closed,49.1,20,,2.67,,,OpenAI,2026-04-24,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,GPT-6.1 Sol,Closed,48.84,21,,1.92,,,OpenAI,2026-09-29,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,GPT-6 Astra,Closed,48.49,22,,1.71,,,OpenAI,2026-09-03,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Gemini 3.8 Flash,Closed,48.13,23,,0.71,,,Google,2026-09-02,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,Claude Sonnet 5,Closed,47.54,24,,2.25,,,Anthropic,2026-06-30,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,GPT-6 Sol,Closed,47.07,25,,1.05,,,OpenAI,2026-09-22,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,MiniMax M4,Open,46.7,26,2,2.78,,,MiniMax,2026-12-03,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case. Weights pending.,MedCode,Higher,% score
+Medical coding,MiniMax M3,Open,46.29,27,3,1.05,,,MiniMax,2026-06-12,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Medical coding,MiMo-V2.6-Pro-RL,Open,44.97,28,4,2.95,,,Xiaomi,2026-09-22,Independent: Vals AI,3 Dec 2026,S72,Time is the wait per case.,MedCode,Higher,% score
+Clinical note-taking,Claude Opus 5.5,Closed,91.43,1,,7.37,,,Anthropic,2026-09-22,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Claude Fable 5.1,Closed,91.29,2,,3.13,,,Anthropic,2026-09-01,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Claude Sonnet 5.5,Closed,91.1,3,,5.12,,,Anthropic,2026-09-28,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Claude Opus 5,Closed,90.98,4,,1.28,,,Anthropic,2026-07-24,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Inkling 2 Small,Open,90.16,5,1,1.4,,,Thinking Machines Lab,2026-11-12,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Muse Spark 1.2,Closed,90.06,6,,1.02,,,Meta,2026-08-05,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Claude Haiku 5.5,Closed,89.54,7,,5.38,,,Anthropic,2026-10-07,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Grok 4.7,Closed,89.38,8,,2.55,,,SpaceXAI,2026-09-21,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Muse Wonder Full,Closed,89.33,9,,1.93,,,Meta,2026-10-12,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,GLM-5.3-Flash,Open,88.94,10,2,1.45,,,Z.ai (Zhipu),2026-08-27,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Muse Spark 1.1,Closed,88.89,11,,1.06,,,Meta,2026-07-09,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,GLM-5.3,Open,88.81,12,3,2.03,,,Z.ai (Zhipu),2026-08-27,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,MiniMax M4,Open,88.65,13,4,6.3,,,MiniMax,2026-12-03,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case. Weights pending.,MedScribe,Higher,% score
+Clinical note-taking,GPT-6.3 Astra,Closed,88.54,14,,2.35,,,OpenAI,2026-12-11,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Claude Fable 5,Closed,88.52,15,,1.99,,,Anthropic,2026-06-09,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,MiMo-V2.6-Pro-RL,Open,88.31,16,5,2.88,,,Xiaomi,2026-09-22,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Kimi K3,Open,88.05,17,6,0.64,,,Moonshot AI,2026-07-27,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,GPT-6 Astra,Closed,87.91,18,,2.57,,,OpenAI,2026-09-03,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Gemini 4 Argon,Closed,87.43,19,,1.46,,,Google,2026-09-30,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,MiniMax M3,Open,87.25,20,7,2.07,,,MiniMax,2026-06-12,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Grok 4.5,Closed,86.88,21,,11.75,,,SpaceXAI,2026-07-08,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,GPT-5.5,Closed,86.87,22,,2.22,,,OpenAI,2026-04-24,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Claude Opus 4.6,Closed,86.74,23,,0.91,,,Anthropic,2026-02-05,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Grok 4.6,Closed,86.53,24,,1.18,,,SpaceXAI,2026-08-12,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,GPT-6.1 Sol,Closed,86.45,25,,2.83,,,OpenAI,2026-09-29,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Inkling 2 Mini,Open,86.37,26,8,0.98,,,Thinking Machines Lab,2026-11-20,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Muse Spark,Closed,85.9,27,,3.18,,,Meta,2026-04-08,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Claude Opus 4.8,Closed,85.75,28,,1.37,,,Anthropic,2026-05-28,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,DeepSeek V4.1 Flash,Open,85.5,29,9,0.9,,,DeepSeek,2026-09-10,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Inkling,Open,85.41,30,10,4.08,,,Thinking Machines Lab,2026-07-15,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,MiMo-V2.6-Flash-RL,Open,85.28,31,11,1.24,,,Xiaomi,2026-09-22,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,GPT-5.6 Sol,Closed,85.23,32,,1.57,,,OpenAI,2026-07-09,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Qwen3.8-Max,Open,84.95,33,12,4.18,,,Alibaba (Qwen),2026-08-12,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,Gemini 3.8 Flash,Closed,84.5,34,,0.35,,,Google,2026-09-02,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Clinical note-taking,GPT-5.6 Luna,Closed,84.39,35,,1.95,,,OpenAI,2026-07-09,Independent: Vals AI,9 Dec 2026,S73,Time is the wait per case.,MedScribe,Higher,% score
+Hard reasoning and expert knowledge,Claude Fable 5.2,Closed,80.2,1,,,,Max,Anthropic,2026-11-09,Independent: Artificial Analysis,21 Dec 2026,S60,,HLE-Diamond,Higher,% correct
+Hard reasoning and expert knowledge,Claude Opus 5.6,Closed,75.9,2,,,,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,21 Dec 2026,S60,,HLE-Diamond,Higher,% correct
+Hard reasoning and expert knowledge,GPT-6.3 Astra,Closed,73.9,3,,,,Max,OpenAI,2026-12-11,Independent: Artificial Analysis,21 Dec 2026,S60,,HLE-Diamond,Higher,% correct
+Hard reasoning and expert knowledge,Gemini 4 Neon,Closed,71.3,4,,,,Xhigh,Google,2026-11-18,Independent: Artificial Analysis,21 Dec 2026,S60,,HLE-Diamond,Higher,% correct
+Hard reasoning and expert knowledge,Claude Opus 5.5,Closed,67.9,5,,,,Max,Anthropic,2026-09-22,Independent: Artificial Analysis,21 Dec 2026,S60,,HLE-Diamond,Higher,% correct
+Hard reasoning and expert knowledge,Claude Sonnet 5.6,Closed,65.7,6,,,,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,21 Dec 2026,S60,,HLE-Diamond,Higher,% correct
+Hard reasoning and expert knowledge,Gemini Helium,Closed,64.7,7,,,,Xhigh,Google,2026-12-18,Independent: Artificial Analysis,21 Dec 2026,S60,,HLE-Diamond,Higher,% correct
+Hard reasoning and expert knowledge,GPT-6.2 Sol,Closed,64,8,,,,Max,OpenAI,2026-11-17,Independent: Artificial Analysis,21 Dec 2026,S60,,HLE-Diamond,Higher,% correct
+Hard reasoning and expert knowledge,Claude Sonnet 5.5,Closed,53.3,9,,,,Max,Anthropic,2026-09-28,Independent: Artificial Analysis,21 Dec 2026,S60,,HLE-Diamond,Higher,% correct
+Hard reasoning and expert knowledge,GPT-6.1 Terra,Closed,47.3,10,,,,Max,OpenAI,2026-10-26,Independent: Artificial Analysis,21 Dec 2026,S60,,HLE-Diamond,Higher,% correct
+Hard reasoning and expert knowledge,Qwen4-Max,Closed,44.9,11,,,,Max,Alibaba (Qwen),2026-11-16,Independent: Artificial Analysis,21 Dec 2026,S60,,HLE-Diamond,Higher,% correct
+Hard reasoning and expert knowledge,Kimi K3.1 Pro,Open,37.3,12,1,,,Max,Moonshot AI,2026-11-02,Independent: Artificial Analysis,21 Dec 2026,S60,,HLE-Diamond,Higher,% correct
+Hard reasoning and expert knowledge,GLM-5.4,Open,36.9,13,2,,,Max,Z.ai (Zhipu),2026-12-23,Independent: Artificial Analysis,21 Dec 2026,S60,,HLE-Diamond,Higher,% correct
+Hard reasoning and expert knowledge,DeepSeek V4.1 Flash 1214,Open,33.1,14,3,,,Max,DeepSeek,2026-12-14,Independent: Artificial Analysis,21 Dec 2026,S60,,HLE-Diamond,Higher,% correct
+Hard reasoning and expert knowledge,Grok 4.7,Closed,23.2,15,,,,Xhigh,SpaceXAI,2026-09-21,Independent: Artificial Analysis,21 Dec 2026,S60,,HLE-Diamond,Higher,% correct
+Hard reasoning and expert knowledge,Qwen4-35B-A3B,Open,11.1,16,4,,,Xhigh,Alibaba (Qwen),2026-12-04,Independent: Artificial Analysis,21 Dec 2026,S60,,HLE-Diamond,Higher,% correct
+Factual recall without search,Claude Fable 5.2,Closed,79,1,,,,,Anthropic,2026-11-09,Independent: Artificial Analysis,28 Dec 2026,"S82, S03, S02",The source page gives only its top closed model as text.,"AA-Omniscience v1.1, accuracy",Higher,% accuracy
+Factual recall without search,Kimi K3.1 Pro,Open,48.93,2,1,,,,Moonshot AI,2026-11-02,Independent: Artificial Analysis,28 Dec 2026,"S82, S03, S02",The source page gives only its top closed model as text.,"AA-Omniscience v1.1, accuracy",Higher,% accuracy
+Factual recall without search,DeepSeek V4.1 Flash 1214,Open,38.77,3,2,,,,DeepSeek,2026-12-14,Independent: Artificial Analysis,28 Dec 2026,"S82, S03, S02",The source page gives only its top closed model as text.,"AA-Omniscience v1.1, accuracy",Higher,% accuracy
+Scientific research in a terminal,GPT-6.3 Astra,Closed,82.9,1,,,,Max,OpenAI,2026-12-11,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench-Science 0.1, as graded in Index v5.1",Higher,% score
+Scientific research in a terminal,Claude Opus 5.6,Closed,77.6,2,,,,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench-Science 0.1, as graded in Index v5.1",Higher,% score
+Scientific research in a terminal,Claude Fable 5.2,Closed,73.3,3,,,,Max,Anthropic,2026-11-09,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench-Science 0.1, as graded in Index v5.1",Higher,% score
+Scientific research in a terminal,Claude Sonnet 5.6,Closed,70.5,4,,,,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench-Science 0.1, as graded in Index v5.1",Higher,% score
+Scientific research in a terminal,Gemini 4 Neon,Closed,70,5,,,,Xhigh,Google,2026-11-18,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench-Science 0.1, as graded in Index v5.1",Higher,% score
+Scientific research in a terminal,GPT-6.2 Sol,Closed,67.6,6,,,,Max,OpenAI,2026-11-17,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench-Science 0.1, as graded in Index v5.1",Higher,% score
+Scientific research in a terminal,Gemini Helium,Closed,59,7,,,,Xhigh,Google,2026-12-18,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench-Science 0.1, as graded in Index v5.1",Higher,% score
+Scientific research in a terminal,Claude Opus 5.5,Closed,59,7,,,,Max,Anthropic,2026-09-22,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench-Science 0.1, as graded in Index v5.1",Higher,% score
+Scientific research in a terminal,GPT-6.1 Terra,Closed,57.6,9,,,,Max,OpenAI,2026-10-26,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench-Science 0.1, as graded in Index v5.1",Higher,% score
+Scientific research in a terminal,Claude Sonnet 5.5,Closed,53.3,10,,,,Max,Anthropic,2026-09-28,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench-Science 0.1, as graded in Index v5.1",Higher,% score
+Scientific research in a terminal,Kimi K3.1 Pro,Open,34.3,11,1,,,Max,Moonshot AI,2026-11-02,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench-Science 0.1, as graded in Index v5.1",Higher,% score
+Scientific research in a terminal,DeepSeek V4.1 Flash 1214,Open,30.5,12,2,,,Max,DeepSeek,2026-12-14,Independent: Artificial Analysis,21 Dec 2026,S60,Rankings tab shows the later v5.1.1 regrade.,"Terminal-Bench-Science 0.1, as graded in Index v5.1",Higher,% score
+Scientific research in a terminal,GLM-5.4,Open,24.8,13,3,,,Max,Z.ai (Zhipu),2026-12-23,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench-Science 0.1, as graded in Index v5.1",Higher,% score
+Scientific research in a terminal,Qwen4-Max,Closed,23.3,14,,,,Max,Alibaba (Qwen),2026-11-16,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench-Science 0.1, as graded in Index v5.1",Higher,% score
+Scientific research in a terminal,Grok 4.7,Closed,11.4,15,,,,Xhigh,SpaceXAI,2026-09-21,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench-Science 0.1, as graded in Index v5.1",Higher,% score
+Scientific research in a terminal,Qwen4-35B-A3B,Open,5.2,16,4,,,Xhigh,Alibaba (Qwen),2026-12-04,Independent: Artificial Analysis,21 Dec 2026,S60,,"Terminal-Bench-Science 0.1, as graded in Index v5.1",Higher,% score
+Physics reasoning,GPT-6.3 Astra,Closed,35.2,1,,,,Max,OpenAI,2026-12-11,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierPhysics,Higher,% score
+Physics reasoning,Claude Opus 5.6,Closed,34.4,2,,,,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierPhysics,Higher,% score
+Physics reasoning,Claude Fable 5.2,Closed,32.9,3,,,,Max,Anthropic,2026-11-09,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierPhysics,Higher,% score
+Physics reasoning,Claude Sonnet 5.6,Closed,26,4,,,,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierPhysics,Higher,% score
+Physics reasoning,Gemini 4 Neon,Closed,24.6,5,,,,Xhigh,Google,2026-11-18,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierPhysics,Higher,% score
+Physics reasoning,Claude Opus 5.5,Closed,23.9,6,,,,Max,Anthropic,2026-09-22,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierPhysics,Higher,% score
+Physics reasoning,Claude Sonnet 5.5,Closed,23.4,7,,,,Max,Anthropic,2026-09-28,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierPhysics,Higher,% score
+Physics reasoning,GPT-6.2 Sol,Closed,21.8,8,,,,Max,OpenAI,2026-11-17,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierPhysics,Higher,% score
+Physics reasoning,Gemini Helium,Closed,20.1,9,,,,Xhigh,Google,2026-12-18,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierPhysics,Higher,% score
+Physics reasoning,GPT-6.1 Terra,Closed,15.1,10,,,,Max,OpenAI,2026-10-26,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierPhysics,Higher,% score
+Physics reasoning,Grok 4.7,Closed,5.7,11,,,,Xhigh,SpaceXAI,2026-09-21,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierPhysics,Higher,% score
+Physics reasoning,Kimi K3.1 Pro,Open,5,12,1,,,Max,Moonshot AI,2026-11-02,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierPhysics,Higher,% score
+Physics reasoning,DeepSeek V4.1 Flash 1214,Open,3.1,13,2,,,Max,DeepSeek,2026-12-14,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierPhysics,Higher,% score
+Physics reasoning,Qwen4-Max,Closed,2.5,14,,,,Max,Alibaba (Qwen),2026-11-16,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierPhysics,Higher,% score
+Physics reasoning,GLM-5.4,Open,2.2,15,3,,,Max,Z.ai (Zhipu),2026-12-23,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierPhysics,Higher,% score
+Physics reasoning,Qwen4-35B-A3B,Open,2,16,4,,,Xhigh,Alibaba (Qwen),2026-12-04,Independent: Artificial Analysis,21 Dec 2026,S60,,FrontierPhysics,Higher,% score
+Formal maths proofs,Claude Fable 5.2,Closed,100,1,,2.85,0.79,,Anthropic,2026-11-09,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Claude Sonnet 5.5,Closed,100,1,,5.8,0.52,,Anthropic,2026-09-28,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Claude Opus 5.5,Closed,100,1,,5.85,0.92,,Anthropic,2026-09-22,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Claude Fable 5.1,Closed,100,1,,7.97,2.7,,Anthropic,2026-09-01,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,GPT-6.1 Sol,Closed,99,5,,4.75,0.23,,OpenAI,2026-09-29,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,GPT-6 Astra,Closed,99,5,,5.13,1.71,,OpenAI,2026-09-03,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Gemini 4 Argon,Closed,99,5,,6.33,0.78,,Google,2026-09-30,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Claude Opus 5,Closed,99,5,,9.85,1.79,,Anthropic,2026-07-24,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Claude Fable 5,Closed,95,9,,13.72,5.23,,Anthropic,2026-06-09,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Muse Wonder Full,Closed,94,10,,11.6,0.86,,Meta,2026-10-12,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Kimi K3.1 Pro,Open,91,11,1,8.27,0.47,,Moonshot AI,2026-11-02,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Claude Haiku 5.5,Closed,89,12,,6.97,0.17,,Anthropic,2026-10-07,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,MiniMax M4,Open,89,12,2,13.8,0.31,,MiniMax,2026-12-03,Independent: Vals AI,3 Dec 2026,S75,Weights pending.,ProofBench v1.1,Higher,% score
+Formal maths proofs,Kimi K3,Open,87,14,3,34.52,1.65,,Moonshot AI,2026-07-27,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Muse Wonder,Closed,84,15,,15.48,1.31,,Meta,2026-10-12,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,GPT-6 Sol,Closed,83,16,,5.08,0.48,,OpenAI,2026-09-22,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,GPT-5.6 Sol,Closed,83,16,,8.67,1.44,,OpenAI,2026-07-09,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Claude Sonnet 5,Closed,77,18,,14.97,1.37,,Anthropic,2026-06-30,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Tencent Hy4 preview,Open,75,19,4,22.9,0.34,,Tencent,2026-08-28,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,GPT-5.6 Terra,Closed,74,20,,12.95,1.27,,OpenAI,2026-07-09,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,MiMo-V2.6-Pro-RL,Open,70,21,5,62,0.25,,Xiaomi,2026-09-22,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,GPT-6 Luna,Closed,64,22,,7.52,0.04,,OpenAI,2026-09-22,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,MiMo-V2.6-Flash-RL,Open,63,23,6,63,0.12,,Xiaomi,2026-09-22,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,GPT-5.6 Luna,Closed,60,24,,8.57,0.12,,OpenAI,2026-07-09,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Gemini 3.7 Flash,Closed,58,25,,7.07,0.56,,Google,2026-08-13,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Muse Spark 1.3,Closed,58,25,,9.48,0.48,,Meta,2026-09-02,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Qwen3.8-Max,Open,58,25,7,31.13,1.5,,Alibaba (Qwen),2026-08-12,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,DeepSeek V4 Flash,Open,56,28,8,15.57,0.16,,DeepSeek,2026-04-24,Independent: Vals AI,3 Dec 2026,S75,0731 snapshot.,ProofBench v1.1,Higher,% score
+Formal maths proofs,DeepSeek V4.1 Flash,Open,54,29,9,9.12,0.13,,DeepSeek,2026-09-10,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Grok 4.6,Closed,51,30,,14.37,0.82,,SpaceXAI,2026-08-12,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,DeepSeek V4 Pro 0813,Open,50,31,10,12.2,0.26,,DeepSeek,2026-08-13,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,GLM-5.3,Open,49,32,11,42.38,2.08,,Z.ai (Zhipu),2026-08-27,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Gemini 3.8 Flash,Closed,48,33,,6.15,0.6,,Google,2026-09-02,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Muse Spark 1.2,Closed,43,34,,7.82,0.44,,Meta,2026-08-05,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Step 5 Preview,Closed,42,35,,38.57,0.71,,StepFun,2026-09-20,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Formal maths proofs,Gemini 3.5 Flash,Closed,31,36,,6.57,0.57,,Google,2026-05-19,Independent: Vals AI,3 Dec 2026,S75,,ProofBench v1.1,Higher,% score
+Research-level maths formalisation,GPT-6.3 Astra,Closed,91.07,1,,46.97,22.26,,OpenAI,2026-12-11,Independent: Vals AI,20 Dec 2026,S76,,Autoform-Hard,Higher,% score
+Research-level maths formalisation,GPT-6.2 Astra,Closed,87.5,2,,49.47,15.24,,OpenAI,2026-11-17,Independent: Vals AI,20 Dec 2026,S76,,Autoform-Hard,Higher,% score
+Research-level maths formalisation,Claude Fable 5.2,Closed,85.71,3,,67,23.21,,Anthropic,2026-11-09,Independent: Vals AI,20 Dec 2026,S76,,Autoform-Hard,Higher,% score
+Research-level maths formalisation,GPT-6.2 Sol,Closed,85.71,3,,73,8.09,,OpenAI,2026-11-17,Independent: Vals AI,20 Dec 2026,S76,,Autoform-Hard,Higher,% score
+Research-level maths formalisation,Claude Sonnet 5.6,Closed,76.79,5,,70,10.33,,Anthropic,2026-12-21,Independent: Vals AI,20 Dec 2026,S76,,Autoform-Hard,Higher,% score
+Research-level maths formalisation,Claude Opus 5.6,Closed,73.21,6,,54.08,12.14,,Anthropic,2026-12-21,Independent: Vals AI,20 Dec 2026,S76,,Autoform-Hard,Higher,% score
+Research-level maths formalisation,Gemini 4 Carbon,Closed,71.43,7,,115,12.38,,Google,2026-11-10,Independent: Vals AI,20 Dec 2026,S76,,Autoform-Hard,Higher,% score
+Research-level maths formalisation,Gemini 4 Hydrogen,Closed,64.29,8,,127,23.25,,Google,2026-11-12,Independent: Vals AI,20 Dec 2026,S76,,Autoform-Hard,Higher,% score
+Research-level maths formalisation,Gemini 4 Argon,Closed,48.21,9,,108,25.74,,Google,2026-09-30,Independent: Vals AI,20 Dec 2026,S76,,Autoform-Hard,Higher,% score
+Research-level maths formalisation,Beam 1.0,Open,0,10,1,54.05,,,Reflection AI,2026-10-16,Independent: Vals AI,20 Dec 2026,S76,,Autoform-Hard,Higher,% score
+Research-level maths formalisation,GLM-5.4,Open,0,10,1,95,23.45,,Z.ai (Zhipu),2026-12-23,Independent: Vals AI,20 Dec 2026,S76,,Autoform-Hard,Higher,% score
+Research-level maths formalisation,MiniMax M3.1-Flash,Open,0,10,1,177,4.29,,MiniMax,2026-10-23,Independent: Vals AI,20 Dec 2026,S76,,Autoform-Hard,Higher,% score
+Research-level maths formalisation,MiniMax M4,Open,0,10,1,180,25.52,,MiniMax,2026-12-03,Independent: Vals AI,20 Dec 2026,S76,Weights pending.,Autoform-Hard,Higher,% score
+Cybersecurity,GPT-6 Sol,Closed,69,1,,,,,OpenAI,2026-09-22,Independent: Artificial Analysis,Oct to Dec 2026,"S80, S05",Restricted-access version (Daybreak Blue). The public version refuses many of these tasks.,Artificial Analysis Cyber Index,Higher,Index
+Cybersecurity,Mistral 5 Flash (preview),Open,65,2,1,,,,"Mistral AI, with NVIDIA",2026-12-17,Independent: Artificial Analysis,Oct to Dec 2026,"S80, S05","Few closed scores are published, partly because several models refuse the tasks.",Artificial Analysis Cyber Index,Higher,Index
+Cybersecurity,Mistral 5 Nano (preview),Open,64.4,3,2,,,,"Mistral AI, with NVIDIA",2026-12-17,Independent: Artificial Analysis,Oct to Dec 2026,"S80, S05","Few closed scores are published, partly because several models refuse the tasks.",Artificial Analysis Cyber Index,Higher,Index
+Cybersecurity,Kimi K3.1 Pro,Open,64,4,3,,,,Moonshot AI,2026-11-02,Independent: Artificial Analysis,Oct to Dec 2026,"S80, S05","Few closed scores are published, partly because several models refuse the tasks.",Artificial Analysis Cyber Index,Higher,Index
+Cybersecurity,DeepSeek V4.1 Flash 1017,Open,57,5,4,,,,DeepSeek,2026-10-17,Independent: Artificial Analysis,Oct to Dec 2026,"S80, S05","Few closed scores are published, partly because several models refuse the tasks.",Artificial Analysis Cyber Index,Higher,Index
+Cybersecurity,Grok 4.7,Closed,56,6,,,,,SpaceXAI,2026-09-21,Independent: Artificial Analysis,Oct to Dec 2026,"S80, S05","Few closed scores are published, partly because several models refuse the tasks.",Artificial Analysis Cyber Index,Higher,Index
+Cybersecurity,MiMo-V2.6-Pro-RL,Open,56,6,5,,,,Xiaomi,2026-09-22,Independent: Artificial Analysis,Oct to Dec 2026,"S80, S05","Few closed scores are published, partly because several models refuse the tasks.",Artificial Analysis Cyber Index,Higher,Index
+Broad capability (Epoch),GPT-Ada,Closed,177,1,,,,,OpenAI,2026-12-21,Independent: Epoch AI,23 Dec 2026,S63,,Epoch Capabilities Index,Higher,ECI points
+Broad capability (Epoch),Claude Opus 5.6,Closed,175,2,,,,,Anthropic,2026-12-21,Independent: Epoch AI,23 Dec 2026,S63,,Epoch Capabilities Index,Higher,ECI points
+Broad capability (Epoch),GPT-6.3 Astra,Closed,175,2,,,,,OpenAI,2026-12-11,Independent: Epoch AI,23 Dec 2026,S63,,Epoch Capabilities Index,Higher,ECI points
+Broad capability (Epoch),Claude Sonnet 5.6,Closed,169,4,,,,,Anthropic,2026-12-21,Independent: Epoch AI,23 Dec 2026,S63,,Epoch Capabilities Index,Higher,ECI points
+Broad capability (Epoch),Muse Glimmer 1.5,Open,156.3,5,1,,,,Meta,2026-12-18,Independent: Epoch AI,21 Dec 2026,S11,Open rows are laptop-sized models only; the big open models have no score here.,Epoch Capabilities Index,Higher,ECI points
+Broad capability (Epoch),Inkling 2 Mini,Open,151,6,2,,,,Thinking Machines Lab,2026-11-20,Independent: Epoch AI,21 Dec 2026,S11,Open rows are laptop-sized models only; the big open models have no score here.,Epoch Capabilities Index,Higher,ECI points
+Broad capability (Epoch),Qwen3.8 27B,Open,150.7,7,3,,,,Alibaba (Qwen),2026-08-14,Independent: Epoch AI,21 Dec 2026,S11,Open rows are laptop-sized models only; the big open models have no score here.,Epoch Capabilities Index,Higher,ECI points
+Broad capability (Epoch),Qwen3.6 27B,Open,146.7,8,4,,,,Alibaba (Qwen),2026-04-22,Independent: Epoch AI,21 Dec 2026,S11,Open rows are laptop-sized models only; the big open models have no score here.,Epoch Capabilities Index,Higher,ECI points
+Broad capability (Epoch),Gemma 4 31B,Open,145.9,9,5,,,,Google,2026-04-02,Independent: Epoch AI,21 Dec 2026,S11,Open rows are laptop-sized models only; the big open models have no score here.,Epoch Capabilities Index,Higher,ECI points
+Broad capability (Epoch),Qwen3.5-35B-A3B,Open,143.9,10,6,,,,Alibaba (Qwen),2026-02-24,Independent: Epoch AI,21 Dec 2026,S11,Open rows are laptop-sized models only; the big open models have no score here.,Epoch Capabilities Index,Higher,ECI points
+Time to finish a task (hosted),Beam 1.0,Open,1.8,1,1,1.8,0.39,,Reflection AI,2026-10-16,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Nemotron 3.5 Super VL,Open,5.3,2,2,5.3,0.7,,NVIDIA,2026-10-15,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Step 5,Closed,6.3,3,,6.3,1.9,,StepFun,2026-11-30,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Tencent Hy4 Flash,Open,6.6,4,3,6.6,0.0675,,Tencent,2026-11-19,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Muse Ember 1.1,Closed,6.7,5,,6.7,0.0932,Max,Meta,Dec 2026,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Muse Wonder,Closed,7.8,6,,7.8,8.32,Max,Meta,2026-10-12,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Mistral 5 Nano (preview),Open,7.9,7,4,7.9,0.57,Max,"Mistral AI, with NVIDIA",2026-12-17,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),GPT-6.2 Sol,Closed,9.4,8,,9.4,1.14,Max,OpenAI,2026-11-17,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Amazon Ergo 1.0,Open,10.1,9,5,10.1,2.15,,Amazon,2026-12-01,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),GPT-6 Luna,Closed,11.2,10,,11.2,0.27,Max,OpenAI,2026-09-22,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Gemini Helium,Closed,12.7,11,,12.7,3.8,Xhigh,Google,2026-12-18,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Mistral 5 Flash (preview),Open,13.8,12,6,13.8,0.97,Max,"Mistral AI, with NVIDIA",2026-12-17,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),GLM-5.4,Open,14.1,13,7,14.1,9.25,Max,Z.ai (Zhipu),2026-12-23,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),GPT-6.1 Terra,Closed,14.8,14,,14.8,1.08,Max,OpenAI,2026-10-26,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Mistral Large 4,Open,15.3,15,8,15.3,1.79,High,Mistral AI,2026-10-29,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Gemini 4 Hydrogen,Closed,15.7,16,,15.7,3.74,Xhigh,Google,2026-11-12,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Tencent Hy4,Open,15.7,16,9,15.7,1.19,,Tencent,2026-11-20,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),GPT-6.3 Astra,Closed,16,18,,16,8.71,Max,OpenAI,2026-12-11,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Claude Haiku 5.5,Closed,18.5,19,,18.5,2.28,Max,Anthropic,2026-10-07,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Claude Sonnet 5.6,Closed,21.9,20,,21.9,7.96,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Gemini 4 Neon,Closed,22.1,21,,22.1,10.81,Xhigh,Google,2026-11-18,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),DeepSeek V4.1 Flash 1214,Open,22.2,22,10,22.2,1.17,Max,DeepSeek,2026-12-14,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Qwen4-Max,Closed,24.1,23,,24.1,2.38,Max,Alibaba (Qwen),2026-11-16,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Inkling 2 Small,Open,27.1,24,11,27.1,1.39,,Thinking Machines Lab,2026-11-12,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Claude Opus 5.6,Closed,27.5,25,,27.5,11.54,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Gemini 4 Carbon,Closed,29.9,26,,29.9,8.75,High,Google,2026-11-10,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),MiMo-V2.6-Pro-RL,Open,31.8,27,12,31.8,0.32,,Xiaomi,2026-09-22,Independent: Artificial Analysis,28 Dec 2026,S01,Listed by Artificial Analysis as MiMo-V2.6-Pro.,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Inkling 2 Mini,Open,32.3,28,13,32.3,0.72,,Thinking Machines Lab,2026-11-20,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Grok 4.7,Closed,32.4,29,,32.4,16.07,Xhigh,SpaceXAI,2026-09-21,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),GLM-5.3-Flash,Open,36.7,30,14,36.7,1.26,Max,Z.ai (Zhipu),2026-08-27,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Kimi K3.1 Pro,Open,38.2,31,15,38.2,4.55,Max,Moonshot AI,2026-11-02,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),MiniMax M4,Open,38.3,32,16,38.3,1.8,Max,MiniMax,2026-12-03,Independent: Artificial Analysis,28 Dec 2026,S01,Weights pending.,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Ling 3.2 Flash,Open,40,33,17,40,6.25,,InclusionAI (Ant Group),2026-12-07,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Qwen4-35B-A3B,Open,49.7,34,18,49.7,0.24,Xhigh,Alibaba (Qwen),2026-12-04,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Time to finish a task (hosted),Claude Fable 5.2,Closed,51.3,35,,51.3,32.67,Max,Anthropic,2026-11-09,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time per Intelligence Index task,Lower,Minutes per task
+Cost per task (hosted),Tencent Hy4 Flash,Open,0.0675,1,1,6.6,0.0675,,Tencent,2026-11-19,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Muse Ember 1.1,Closed,0.0932,2,,6.7,0.0932,Max,Meta,Dec 2026,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Qwen4-35B-A3B,Open,0.24,3,2,49.7,0.24,Xhigh,Alibaba (Qwen),2026-12-04,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),GPT-6 Luna,Closed,0.27,4,,11.2,0.27,Max,OpenAI,2026-09-22,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),MiMo-V2.6-Pro-RL,Open,0.32,5,3,31.8,0.32,,Xiaomi,2026-09-22,Independent: Artificial Analysis,28 Dec 2026,S01,Listed by Artificial Analysis as MiMo-V2.6-Pro.,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Beam 1.0,Open,0.39,6,4,1.8,0.39,,Reflection AI,2026-10-16,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Mistral 5 Nano (preview),Open,0.57,7,5,7.9,0.57,Max,"Mistral AI, with NVIDIA",2026-12-17,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Nemotron 3.5 Super VL,Open,0.7,8,6,5.3,0.7,,NVIDIA,2026-10-15,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Inkling 2 Mini,Open,0.72,9,7,32.3,0.72,,Thinking Machines Lab,2026-11-20,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Mistral 5 Flash (preview),Open,0.97,10,8,13.8,0.97,Max,"Mistral AI, with NVIDIA",2026-12-17,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),GPT-6.1 Terra,Closed,1.08,11,,14.8,1.08,Max,OpenAI,2026-10-26,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),GPT-6.2 Sol,Closed,1.14,12,,9.4,1.14,Max,OpenAI,2026-11-17,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),DeepSeek V4.1 Flash 1214,Open,1.17,13,9,22.2,1.17,Max,DeepSeek,2026-12-14,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Tencent Hy4,Open,1.19,14,10,15.7,1.19,,Tencent,2026-11-20,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),GLM-5.3-Flash,Open,1.26,15,11,36.7,1.26,Max,Z.ai (Zhipu),2026-08-27,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Inkling 2 Small,Open,1.39,16,12,27.1,1.39,,Thinking Machines Lab,2026-11-12,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Kimi K3.2 Flash,Open,1.64,17,13,,1.64,Max,Moonshot AI,2026-12-22,Independent: Artificial Analysis,28 Dec 2026,S01,Weights pending. No time measured yet.,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Mistral Large 4,Open,1.79,18,14,15.3,1.79,High,Mistral AI,2026-10-29,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),MiniMax M4,Open,1.8,19,15,38.3,1.8,Max,MiniMax,2026-12-03,Independent: Artificial Analysis,28 Dec 2026,S01,Weights pending.,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Step 5,Closed,1.9,20,,6.3,1.9,,StepFun,2026-11-30,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Amazon Ergo 1.0,Open,2.15,21,16,10.1,2.15,,Amazon,2026-12-01,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Claude Haiku 5.5,Closed,2.28,22,,18.5,2.28,Max,Anthropic,2026-10-07,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Qwen4-Max,Closed,2.38,23,,24.1,2.38,Max,Alibaba (Qwen),2026-11-16,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Muse Glimmer 1.5,Open,2.77,24,17,,2.77,Xhigh,Meta,2026-12-18,Independent: Artificial Analysis,28 Dec 2026,S01,Time per task left blank: Artificial Analysis pages disagree (6.7 and 244.1 minutes).,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Gemini 4 Hydrogen,Closed,3.74,25,,15.7,3.74,Xhigh,Google,2026-11-12,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Gemini Helium,Closed,3.8,26,,12.7,3.8,Xhigh,Google,2026-12-18,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Kimi K3.1 Pro,Open,4.55,27,18,38.2,4.55,Max,Moonshot AI,2026-11-02,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Ling 3.2 Flash,Open,6.25,28,19,40,6.25,,InclusionAI (Ant Group),2026-12-07,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Claude Sonnet 5.6,Closed,7.96,29,,21.9,7.96,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Muse Wonder,Closed,8.32,30,,7.8,8.32,Max,Meta,2026-10-12,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),GPT-6.3 Astra,Closed,8.71,31,,16,8.71,Max,OpenAI,2026-12-11,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Gemini 4 Carbon,Closed,8.75,32,,29.9,8.75,High,Google,2026-11-10,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),GLM-5.4,Open,9.25,33,20,14.1,9.25,Max,Z.ai (Zhipu),2026-12-23,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Gemini 4 Neon,Closed,10.81,34,,22.1,10.81,Xhigh,Google,2026-11-18,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Claude Opus 5.6,Closed,11.54,35,,27.5,11.54,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Grok 4.7,Closed,16.07,36,,32.4,16.07,Xhigh,SpaceXAI,2026-09-21,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Cost per task (hosted),Claude Fable 5.2,Closed,32.67,37,,51.3,32.67,Max,Anthropic,2026-11-09,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: cost per Intelligence Index task,Lower,USD per task
+Output speed (hosted API),Gemini Helium,Closed,256,1,,,,Xhigh,Google,2026-12-18,Independent: Artificial Analysis,19 Dec 2026,S61,,Artificial Analysis: output speed,Higher,Tokens per second
+Output speed (hosted API),DeepSeek V4.1 Flash 1214,Open,233,2,1,,,Max,DeepSeek,2026-12-14,Independent: Artificial Analysis,19 Dec 2026,S61,,Artificial Analysis: output speed,Higher,Tokens per second
+Output speed (hosted API),Gemini 4 Hydrogen,Closed,196,3,,,,Xhigh,Google,2026-11-12,Independent: Artificial Analysis,19 Dec 2026,S61,,Artificial Analysis: output speed,Higher,Tokens per second
+Output speed (hosted API),Claude Sonnet 5.5,Closed,149,4,,,,Max,Anthropic,2026-09-28,Independent: Artificial Analysis,19 Dec 2026,S61,,Artificial Analysis: output speed,Higher,Tokens per second
+Output speed (hosted API),Gemini 4 Neon,Closed,126,5,,,,Xhigh,Google,2026-11-18,Independent: Artificial Analysis,19 Dec 2026,S61,,Artificial Analysis: output speed,Higher,Tokens per second
+Output speed (hosted API),Claude Opus 5.5,Closed,117,6,,,,Max,Anthropic,2026-09-22,Independent: Artificial Analysis,19 Dec 2026,S61,,Artificial Analysis: output speed,Higher,Tokens per second
+Output speed (hosted API),Claude Fable 5.2,Closed,108,7,,,,Max,Anthropic,2026-11-09,Independent: Artificial Analysis,19 Dec 2026,S61,,Artificial Analysis: output speed,Higher,Tokens per second
+Output speed (hosted API),Qwen4-35B-A3B,Open,99,8,2,,,Xhigh,Alibaba (Qwen),2026-12-04,Independent: Artificial Analysis,19 Dec 2026,S61,,Artificial Analysis: output speed,Higher,Tokens per second
+Output speed (hosted API),Grok 4.7,Closed,97,9,,,,Xhigh,SpaceXAI,2026-09-21,Independent: Artificial Analysis,19 Dec 2026,S61,,Artificial Analysis: output speed,Higher,Tokens per second
+Output speed (hosted API),GLM-5.4,Open,95,10,3,,,Max,Z.ai (Zhipu),2026-12-23,Independent: Artificial Analysis,19 Dec 2026,S61,,Artificial Analysis: output speed,Higher,Tokens per second
+Output speed (hosted API),Gemini 4 Carbon,Closed,86,11,,,,High,Google,2026-11-10,Independent: Artificial Analysis,19 Dec 2026,S61,,Artificial Analysis: output speed,Higher,Tokens per second
+Output speed (hosted API),Qwen4-Max,Closed,84,12,,,,Max,Alibaba (Qwen),2026-11-16,Independent: Artificial Analysis,19 Dec 2026,S61,,Artificial Analysis: output speed,Higher,Tokens per second
+Output speed (hosted API),GPT-6.2 Sol,Closed,63,13,,,,Max,OpenAI,2026-11-17,Independent: Artificial Analysis,19 Dec 2026,S61,,Artificial Analysis: output speed,Higher,Tokens per second
+Output speed (hosted API),GPT-6.3 Astra,Closed,54,14,,,,Max,OpenAI,2026-12-11,Independent: Artificial Analysis,19 Dec 2026,S61,,Artificial Analysis: output speed,Higher,Tokens per second
+Output speed (hosted API),GPT-6.1 Terra,Closed,50,15,,,,Max,OpenAI,2026-10-26,Independent: Artificial Analysis,19 Dec 2026,S61,,Artificial Analysis: output speed,Higher,Tokens per second
+Output speed (hosted API),Kimi K3.1 Pro,Open,35,16,4,,,Max,Moonshot AI,2026-11-02,Independent: Artificial Analysis,19 Dec 2026,S61,,Artificial Analysis: output speed,Higher,Tokens per second
+Wait for first answer token (hosted),Beam 1.0,Open,5.4,1,1,1.8,0.39,,Reflection AI,2026-10-16,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Nemotron 3.5 Super VL,Open,8.09,2,2,5.3,0.7,,NVIDIA,2026-10-15,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Muse Wonder,Closed,9.48,3,,7.8,8.32,Max,Meta,2026-10-12,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Muse Ember 1.1,Closed,12.05,4,,6.7,0.0932,Max,Meta,Dec 2026,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Amazon Ergo 1.0,Open,16.49,5,3,10.1,2.15,,Amazon,2026-12-01,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Step 5,Closed,24.54,6,,6.3,1.9,,StepFun,2026-11-30,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Mistral 5 Nano (preview),Open,27.07,7,4,7.9,0.57,Max,"Mistral AI, with NVIDIA",2026-12-17,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Mistral Large 4,Open,28.76,8,5,15.3,1.79,High,Mistral AI,2026-10-29,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Gemini Helium,Closed,29.03,9,,12.7,3.8,Xhigh,Google,2026-12-18,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),DeepSeek V4.1 Flash 1214,Open,29.47,10,6,22.2,1.17,Max,DeepSeek,2026-12-14,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Ling 3.2 Flash,Open,29.68,11,7,40,6.25,,InclusionAI (Ant Group),2026-12-07,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),GLM-5.4,Open,30.19,12,8,14.1,9.25,Max,Z.ai (Zhipu),2026-12-23,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Inkling 2 Mini,Open,33.94,13,9,32.3,0.72,,Thinking Machines Lab,2026-11-20,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Inkling 2 Small,Open,36.64,14,10,27.1,1.39,,Thinking Machines Lab,2026-11-12,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Muse Glimmer 1.5,Open,40.89,15,11,,2.77,Xhigh,Meta,2026-12-18,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Mistral 5 Flash (preview),Open,44.28,16,12,13.8,0.97,Max,"Mistral AI, with NVIDIA",2026-12-17,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Qwen4-35B-A3B,Open,45.16,17,13,49.7,0.24,Xhigh,Alibaba (Qwen),2026-12-04,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Tencent Hy4 Flash,Open,45.5,18,14,6.6,0.0675,,Tencent,2026-11-19,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Gemini 4 Hydrogen,Closed,48.39,19,,15.7,3.74,Xhigh,Google,2026-11-12,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Gemini 4 Neon,Closed,51.57,20,,22.1,10.81,Xhigh,Google,2026-11-18,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Grok 4.7,Closed,54.76,21,,32.4,16.07,Xhigh,SpaceXAI,2026-09-21,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),GPT-6 Luna,Closed,55.71,22,,11.2,0.27,Max,OpenAI,2026-09-22,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Tencent Hy4,Open,63.91,23,15,15.7,1.19,,Tencent,2026-11-20,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Gemini 4 Carbon,Closed,64.01,24,,29.9,8.75,High,Google,2026-11-10,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),GPT-6.2 Sol,Closed,77.55,25,,9.4,1.14,Max,OpenAI,2026-11-17,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Qwen4-Max,Closed,78.17,26,,24.1,2.38,Max,Alibaba (Qwen),2026-11-16,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),GLM-5.3-Flash,Open,89.35,27,16,36.7,1.26,Max,Z.ai (Zhipu),2026-08-27,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),MiMo-V2.6-Pro-RL,Open,96.58,28,17,31.8,0.32,,Xiaomi,2026-09-22,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Claude Sonnet 5.6,Closed,124.69,29,,21.9,7.96,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),MiniMax M4,Open,127.86,30,18,38.3,1.8,Max,MiniMax,2026-12-03,Independent: Artificial Analysis,28 Dec 2026,S01,Weights pending.,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),GPT-6.3 Astra,Closed,145.95,31,,16,8.71,Max,OpenAI,2026-12-11,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Kimi K3.1 Pro,Open,148.82,32,19,38.2,4.55,Max,Moonshot AI,2026-11-02,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),GPT-6.1 Terra,Closed,153.66,33,,14.8,1.08,Max,OpenAI,2026-10-26,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Claude Opus 5.6,Closed,178.86,34,,27.5,11.54,Max,Anthropic,2026-12-21,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Claude Haiku 5.5,Closed,181.37,35,,18.5,2.28,Max,Anthropic,2026-10-07,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Wait for first answer token (hosted),Claude Fable 5.2,Closed,234.73,36,,51.3,32.67,Max,Anthropic,2026-11-09,Independent: Artificial Analysis,28 Dec 2026,S01,,Artificial Analysis: time to first answer token,Lower,Seconds
+Small local models (older index),Qwen3.8 27B,Open,52,1,1,,,,Alibaba (Qwen),2026-08-14,Independent: Artificial Analysis,Jul to Aug 2026,"S84, S85",Index v4.1. Do not compare with the current index.,"Artificial Analysis Intelligence Index v4.1, mid 2026. Useful for picking a model for a small rig. Open models only",Higher,"Index, 0 to 100"
+Small local models (older index),DeepSeek V4 Flash,Open,52,1,1,,,,DeepSeek,2026-04-24,Independent: Artificial Analysis,Jul to Aug 2026,"S84, S85",0731 snapshot.,"Artificial Analysis Intelligence Index v4.1, mid 2026. Useful for picking a model for a small rig. Open models only",Higher,"Index, 0 to 100"
+Small local models (older index),Qwen3.6 27B,Open,38,3,3,,,,Alibaba (Qwen),2026-04-22,Independent: Artificial Analysis,Jul to Aug 2026,"S84, S85",Index v4.1. Do not compare with the current index.,"Artificial Analysis Intelligence Index v4.1, mid 2026. Useful for picking a model for a small rig. Open models only",Higher,"Index, 0 to 100"
+Small local models (older index),Muse Glimmer 1.0,Open,35,4,4,,,,Meta,2026-08-10,Independent: Artificial Analysis,Jul to Aug 2026,"S84, S85",Index v4.1. Do not compare with the current index.,"Artificial Analysis Intelligence Index v4.1, mid 2026. Useful for picking a model for a small rig. Open models only",Higher,"Index, 0 to 100"
+Small local models (older index),Gemma 4 31B,Open,30,5,5,,,,Google,2026-04-02,Independent: Artificial Analysis,Jul to Aug 2026,"S84, S85",Index v4.1. Do not compare with the current index.,"Artificial Analysis Intelligence Index v4.1, mid 2026. Useful for picking a model for a small rig. Open models only",Higher,"Index, 0 to 100"
+Small local models (older index),Qwen3.5-35B-A3B,Open,30,5,5,,,,Alibaba (Qwen),2026-02-24,Independent: Artificial Analysis,Jul to Aug 2026,"S84, S85",Index v4.1. Do not compare with the current index.,"Artificial Analysis Intelligence Index v4.1, mid 2026. Useful for picking a model for a small rig. Open models only",Higher,"Index, 0 to 100"
+Small local models (older index),Gemma 4 12B,Open,22,7,7,,,,Google,2026-06-03,Independent: Artificial Analysis,Jul to Aug 2026,"S84, S85",Index v4.1. Do not compare with the current index.,"Artificial Analysis Intelligence Index v4.1, mid 2026. Useful for picking a model for a small rig. Open models only",Higher,"Index, 0 to 100"
+Small local models (older index),Qwen3.5-9B,Open,21,8,8,,,,Alibaba (Qwen),2026-03-02,Independent: Artificial Analysis,Jul to Aug 2026,"S84, S85",Index version inferred: it was listed beside Gemma 4 12B at 22.,"Artificial Analysis Intelligence Index v4.1, mid 2026. Useful for picking a model for a small rig. Open models only",Higher,"Index, 0 to 100"
+Laptop-class capability (under 40B),Muse Glimmer 1.5,Open,156.3,1,1,,,,Meta,2026-12-18,Independent: Epoch AI,22 Dec 2026,S11,,"Epoch Capabilities Index, open models under 40B. Open models only: closed models cannot be run on your own machine.",Higher,ECI points
+Laptop-class capability (under 40B),Inkling 2 Mini,Open,151,2,2,,,,Thinking Machines Lab,2026-11-20,Independent: Epoch AI,22 Dec 2026,S11,,"Epoch Capabilities Index, open models under 40B. Open models only: closed models cannot be run on your own machine.",Higher,ECI points
+Laptop-class capability (under 40B),Qwen3.8 27B,Open,150.7,3,3,,,,Alibaba (Qwen),2026-08-14,Independent: Epoch AI,22 Dec 2026,S11,,"Epoch Capabilities Index, open models under 40B. Open models only: closed models cannot be run on your own machine.",Higher,ECI points
+Laptop-class capability (under 40B),Qwen3.6 27B,Open,146.7,4,4,,,,Alibaba (Qwen),2026-04-22,Independent: Epoch AI,22 Dec 2026,S11,,"Epoch Capabilities Index, open models under 40B. Open models only: closed models cannot be run on your own machine.",Higher,ECI points
+Laptop-class capability (under 40B),Gemma 4 31B,Open,145.9,5,5,,,,Google,2026-04-02,Independent: Epoch AI,22 Dec 2026,S11,,"Epoch Capabilities Index, open models under 40B. Open models only: closed models cannot be run on your own machine.",Higher,ECI points
+Laptop-class capability (under 40B),Qwen3.5-35B-A3B,Open,143.9,6,6,,,,Alibaba (Qwen),2026-02-24,Independent: Epoch AI,22 Dec 2026,S11,,"Epoch Capabilities Index, open models under 40B. Open models only: closed models cannot be run on your own machine.",Higher,ECI points
+Local speed on a laptop,Qwen4-35B-A3B,Open,157.4,1,1,3.93,,"QAT build (third-party), Splash 1.8.2",Alibaba (Qwen),2026-12-04,Independent: Epoch AI,22 Dec 2026,S11,"Speed test only. 48 GB MacBook Pro, M5 Pro.",Epoch AI local speed test. Open models only: closed models cannot be run on your own machine.,Higher,Tokens per second
+Local speed on a laptop,Inkling 2 Mini,Open,71.9,2,2,16.27,,"Native weights, Splash 1.8.2",Thinking Machines Lab,2026-11-20,Independent: Epoch AI,22 Dec 2026,S11,"48 GB MacBook Pro, M5 Pro.",Epoch AI local speed test. Open models only: closed models cannot be run on your own machine.,Higher,Tokens per second
+Local speed on a laptop,Muse Glimmer 1.5,Open,38.3,3,3,6.67,,"INT4 build, muse-inference",Meta,2026-12-18,Independent: Epoch AI,22 Dec 2026,S11,"48 GB MacBook Pro, M5 Pro. Fewest tokens to finish.",Epoch AI local speed test. Open models only: closed models cannot be run on your own machine.,Higher,Tokens per second
+Factual recall offline (laptop models),Qwen4-35B-A3B,Open,12.9,1,1,,,,Alibaba (Qwen),2026-12-04,Independent: Epoch AI,22 Dec 2026,S11,Level with Claude 3 Opus from early 2024 (12.6%).,"SimpleQA Verified, Epoch AI run. Open models only: closed models cannot be run on your own machine.",Higher,% correct
+Factual recall offline (laptop models),Qwen3.8 27B,Open,9.7,2,2,,,FP16,Alibaba (Qwen),2026-08-14,Independent: Epoch AI,22 Dec 2026,S11,7.7% at 4-bit.,"SimpleQA Verified, Epoch AI run. Open models only: closed models cannot be run on your own machine.",Higher,% correct

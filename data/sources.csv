@@ -1,0 +1,117 @@
+ID,Publisher,What it is,Link,Published or read
+S01,Artificial Analysis,"LLM leaderboard: Intelligence Index v5.1.1, cost per task, time per task, first answer token",https://artificialanalysis.ai/leaderboards/models,Read 28 Dec 2026
+S02,Artificial Analysis,DeepSeek V4.1 Flash 1214 model page,https://artificialanalysis.ai/models/deepseek-v4-1-flash-1214-high,Read 28 Dec 2026
+S03,Artificial Analysis,Kimi K3.1 Pro model page,https://artificialanalysis.ai/models/kimi-k3-1-pro,Read 27 Dec 2026
+S04,Artificial Analysis,Announcing Intelligence Index v5,https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5,Published 27 Oct 2026
+S05,Artificial Analysis,Mistral 5 Flash and Nano launch analysis,https://artificialanalysis.ai/articles/mistral-5-flash-and-nano,Published 17 Dec 2026
+S06,Artificial Analysis,NVIDIA releases Nemotron 3.5 Super and Bolt,https://artificialanalysis.ai/articles/nemotron-3-5-super-and-bolt,Published 15 Oct 2026
+S07,Artificial Analysis,"Model comparison page: definitions of output speed, first answer token and time per task",https://artificialanalysis.ai/models,Read 27 Dec 2026
+S08,Artificial Analysis,"Individual model, release and comparison pages, as captured by web search",https://artificialanalysis.ai/models,Captured Dec 2026 unless noted; exact day not shown
+S09,Vals AI,Best open-source LLM: open-weight results on Vals benchmarks,https://www.vals.ai/content/best-open-source-llm,Results read 3 to 15 Dec 2026
+S10,Vals AI,SWE-bench Verified leaderboard (archived),https://www.vals.ai/benchmarks/swe_bench_verified,Updated 1 Sep 2026
+S11,Epoch AI,Laptop-sized open models versus the frontier: ECI gap and local speed test,https://epoch.ai/data-insights/laptop-open-models-eci-gap,Published 22 Dec 2026
+S12,llmrun.dev (mirror of LMArena),LMArena Text: open models ranked,https://llmrun.dev/benchmark/lmarena-text,Data through Dec 2026
+S13,travis.media,Best open-weight models in December 2026,https://travis.media/blog/best-open-weight-models.md,As of 23 Dec 2026
+S14,Second Talent,Open-weight LLMs in 2026: every major model and licence,https://www.secondtalent.com/resources/open-weight-llms/,Checked 1 Dec 2026
+S15,zplatform.ai,Best open source LLMs: Hugging Face Hub data (JSON),https://zplatform.ai/best-ai-tools/best-open-source-llms/data.json,Hub data of 4 Dec 2026
+S16,AI Wiki,Timeline of open-weight models,https://aiwiki.ai/wiki/timeline_of_open_weight_models,Updated 19 Nov 2026
+S17,Neurohive,Best AI for coding: 33 models on six benchmarks,https://neurohive.io/en/guides/best-ai-for-coding/,Recalculated 2 Dec 2026
+S18,AI/TLDR,Best open-weights models for coding (maker-published SWE-bench Verified),https://ai-tldr.dev/models/best/open-source-coding/,Updated 25 Dec 2026
+S19,WhatLLM,Model pages carrying Artificial Analysis endpoint data,https://whatllm.org/models/amazon-ergo,Data exported 21 Dec 2026
+S20,Pasquale Pillitteri,Ant releases Ling 3.3 Flash with MIT weights,https://pasqualepillitteri.it/en/news/47034/ant-releases-ling-3-3-flash-mit-weights,25 Dec 2026
+S21,Pandaily,Zhipu AI releases open weights for GLM-5.4,https://pandaily.com/zhipu-ai-glm-5-4-open-weights-754b-loop-transformer,25 Dec 2026
+S22,TestingCatalog,Moonshot AI launches Kimi K3.2 Flash,https://testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context,22 Dec 2026
+S23,Wccftech,"Meta's Muse Glimmer 1.5, with Meta's published benchmark table",https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu/,Dec 2026
+S24,TestingCatalog,Meta releases Muse Glimmer 1.5,https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/,18 Dec 2026
+S25,Tech Insider,Mistral 5 Flash and Nano open weights,https://tech-insider.org/mistral-5-flash-nano-open-weights-nvidia-422b-95b-0-21-per-million/,Dec 2026
+S26,The New Stack,Alibaba's open-weight Qwen4 model,https://thenewstack.io/alibaba-qwen4-open-weights/,4 Dec 2026
+S27,MarkTechPost,"Alibaba Qwen4-35B-A3B, with Alibaba's benchmark chart",https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/,4 Dec 2026
+S28,BetaNews,"MiniMax M4 API launch, with MiniMax's published benchmarks",https://betanews.com/article/minimax-m4-model-api-launch/,Dec 2026
+S29,Amazon Web Services,Amazon Ergo product page,https://aws.amazon.com/products/ergo/,Read Dec 2026
+S30,"DeepLearning.AI, The Batch",Ergo turbocharges U.S. open models,https://www.deeplearning.ai/the-batch/ergo-turbocharges-u-s-open-models/,Dec 2026
+S31,CoinCentral,"Amazon launches Ergo, with Amazon's DeepSWE comparison",https://coincentral.com/?p=218891,Dec 2026
+S32,TechNode,Tencent releases Hy4 model weights,https://technode.com/2026/11/20/tencent-releases-hy4-model-weights-with-million-token-context/,20 Nov 2026
+S33,FourWeekMBA,"Tencent opens 770B Hy4 weights, with a $50M revenue cap",https://fourweekmba.com/ai-tencent-opens-770b-hy4-weights-with-a-50m-revenue-cap/,Nov 2026
+S34,"DeepLearning.AI, The Batch",An unexpected open weights leader (MiMo-V2.6),https://www.deeplearning.ai/the-batch/an-unexpected-open-weights-leader,Autumn 2026
+S35,NVIDIA,Nemotron 3.5 Super VL and Bolt announcement,https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/,15 Oct 2026
+S36,DataNorth,Ornith releases Ornith-1.5,https://datanorth.ai/news/ornith-releases-ornith-1-5,20 Aug 2026
+S37,TechNode,MiniMax releases open weights for M3.1 Flash,https://technode.com/2026/10/23/minimax-releases-open-weights-for-428-billion-parameter-m3-1-flash-model/,23 Oct 2026
+S38,AI Tools Review,Artificial Analysis Intelligence Index v5.1 explained,https://aitoolsreview.co.uk/insights/artificial-analysis-intelligence-index-v5-1,19 Dec 2026
+S39,AlphaSignal,Artificial Analysis regraded its benchmarks (Index v5.1.1),https://alphasignal.ai/news/artificial-analysis-regraded-its-ai-benchmarks-and-some-models-jumped-11-points,Dec 2026
+S40,Hugging Face,Meta is back with Muse Glimmer,https://huggingface.co/blog/muse-glimmer,10 Aug 2026
+S41,modelgrep,"Amazon Ergo, OpenRouter speed data",https://modelgrep.com/models/amazon/ergo-1.0,Read Dec 2026
+S42,LLM Stats,"Mistral 5 Nano, Arena ratings",https://llm-stats.com/models/mistral-5-nano,21 Dec 2026
+S43,Artificial Analysis,Recent open weights model launches,https://artificialanalysis.ai/articles/recent-open-weights-model-launches,Published 30 Apr 2026
+S44,TechNode,Tencent open-sources Hy4 preview,https://technode.com/2026/08/28/tencent-open-sources-hy4-preview-with-770b-parameters-and-a-1m-token-context/,28 Aug 2026
+S45,Spawning Point,Qwen 4 open-weight models,https://spawningpoint.com/article/qwen4-open-weight-models-2026,Dec 2026
+S46,BenchmarkList,Model release timeline,https://benchmarklist.com/timeline/,Updated 16 Jun 2026
+S47,TechTimes,"Epoch local-model findings, speed test details",https://www.techtimes.com/articles/332960/20261224/local-ai-models-code-within-months-frontier-recall-facts-like-28-month-old-ones-epoch-finds.htm,24 Dec 2026
+S48,ST-Hakky,Z.ai releases GLM-5.4 weights for personal and commercial use,https://book.st-hakky.com/en/news/glm-5-4-open-weight-model-free,24 Dec 2026
+S49,AI Release Tracker,MiniMax M4,https://aireleasetracker.com/model/minimax/minimax-m4,3 Dec 2026
+S50,Cybernews,Leaderboard update hits open-weight rankings (Index v5),https://cybernews.com/ai-news/artificial-analysis-leaderboard-update-open-weight-ai-ranking-hit/,28 Oct 2026
+S51,Gigazine,Qwen3.6-35B-A3B open-sourced,https://gigazine.net/gsc_news/en/20260417-qwen36-35b-a3b,17 Apr 2026
+S52,TestingCatalog,"MiniMax rolls out M4, with release history",https://testingcatalog.com/minimax-rolls-out-3t-parameter-m4-model-on-apis-and-code,3 Dec 2026
+S53,Blogspan,MiniMax M4: weights status and Huawei throughput claim,https://www.blogspan.net/minimax-m4-gewichte-huawei/,Dec 2026
+S54,freeCodeCamp,GPT-5.4 vs GLM-5,https://www.freecodecamp.org/news/gpt-5-4-vs-glm-5-is-open-source-finally-matching-proprietary-ai,2026
+S55,DEV Community,"Local LLMs, including the MiMo UltraSpeed claim",https://dev.to/max_quimby/local-llms-answer-71-of-real-queries-mimo-sets-the-bar-2oje,2026
+S57,"RITS, NYU Shanghai","Qwen3.6-35B-A3B release, with Alibaba's published scores",https://rits.shanghai.nyu.edu/ai/qwen3-6-35b-a3b-alibaba-open-sources-a-frontier-class-agentic-coder/,Apr 2026
+S58,HostingSeekers,10 best open-source LLMs in 2026 (release dates),https://www.hostingseekers.com/blog/best-open-source-llms/,Updated 27 Jul 2026
+S56,"RITS, NYU Shanghai",Kimi K3 open weights ship,https://rits.shanghai.nyu.edu/ai/kimi-k3-open-weights-ship-2-8t-parameters-1-4-tb-to-run/,Jul 2026
+S59,Vals AI,"Vals Index v2.3, all models",https://www.vals.ai/benchmarks/vals_index?log=off&models=all,Updated 22 Dec 2026
+S60,Hardware Busters,Artificial Analysis v5.1 charts for closed and open models,https://hwbusters.com/systems/claude-opus-5-6-sonnet-5-6-benchmarks-vs-gpt-6-3-gemini-local-ai/5/,2026-12-21
+S61,Hardware Busters,"Artificial Analysis output speed, time and cost charts",https://hwbusters.com/systems/gemini-helium-vs-sonnet-5-5-gpt-6-2-sol-qwen4-deepseek-benchmarks/5/,2026-12-19
+S62,Vals AI,Vibe Code Bench v1.1.1 leaderboard,https://www.vals.ai/benchmarks/vibe-code-v1-1-1,Updated 22 Dec 2026
+S63,Crypto Briefing,Epoch Capabilities Index for the newest closed models,https://cryptobriefing.com/claude-opus-5-6-ties-gpt-6-3-astra-eci/,2026-12-23
+S64,Tech Insider,Tencent Hy4.1 Flash release,https://tech-insider.org/tencent-hy4-1-flash-220b-open-weights-12b-active-1m-context/,Dec 2026
+S65,Masai School,2026 model release timeline (closed model dates),https://www.masaischool.com/blog/ai-model-releases-2026-timeline/,Read 28 Dec 2026
+S66,"RITS, NYU Shanghai",Muse Wonder release,https://rits.shanghai.nyu.edu/ai/meta-releases-muse-wonder-frontier-agent-models/,Oct 2026
+S67,Crypto Briefing,"Muse Spark 1.1, 1.2 and 1.3 release dates",https://cryptobriefing.com/meta-muse-spark-ai-model-competitors/,Sep 2026
+S68,OpenCode,Muse Ember and Step 5 release dates,https://opencode.ai/data/compare/meta/muse-ember-1-0/stepfun/step-5.md,Updated 1 Dec 2026
+S69,Tech Jacks Solutions,GPT-5.6 family release date,https://techjacksolutions.com/ai-tools/muse-spark/muse-spark-vs-gpt-5-6/,2026-07-09
+S70,Vals AI,Finance Agent v2.1,https://www.vals.ai/benchmarks/fabv2-1,Updated 22 Dec 2026
+S71,Vals AI,LegalBench,https://www.vals.ai/benchmarks/legal_bench,Updated 20 Dec 2026
+S72,Vals AI,MedCode,https://www.vals.ai/benchmarks/medcode,Updated 3 Dec 2026
+S73,Vals AI,MedScribe,https://www.vals.ai/benchmarks/medscribe,Updated 9 Dec 2026
+S74,Vals AI,Tax Agent Bench,https://www.vals.ai/benchmarks/tax_agent_bench,Updated 22 Dec 2026
+S75,Vals AI,ProofBench v1.1,https://www.vals.ai/benchmarks/proof_bench,Updated 3 Dec 2026
+S76,Vals AI,Autoform-Hard,https://www.vals.ai/benchmarks/autoform_hard,Updated 20 Dec 2026
+S77,Arena,Code Arena: WebDev leaderboard,https://arena.ai/leaderboard/code/webdev,2026-12-15
+S78,Arena,Agent Arena leaderboard,https://arena.ai/leaderboard/agent,2026-12-06
+S79,Arena,"Text leaderboard, top 15",https://arena.ai/leaderboard/text,2026-11-22
+S80,Artificial Analysis,Cyber Index,https://artificialanalysis.ai/evaluations/artificial-analysis-cyber-index,Read 28 Dec 2026
+S81,Artificial Analysis,AA-Briefcase v1.1 leaderboard,https://artificialanalysis.ai/evaluations/aa-briefcase,Read 28 Dec 2026
+S82,Artificial Analysis,AA-Omniscience v1.1,https://artificialanalysis.ai/evaluations/omniscience,Read 28 Dec 2026
+S83,Mercor,DeepSWE v1.1 leaderboard,https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/sample-task/,Read 28 Dec 2026
+S84,Hacker News; tech-now.io,Artificial Analysis v4.1 scores for small models,https://news.ycombinator.com/item?id=49334544,Aug 2026
+S85,Artificial Analysis,"Gemma 4 12B and Qwen3.5 35B comparison, index v4.1.1",https://artificialanalysis.ai/models/releases/comparisons/gemma-4-12b-vs-qwen3-5-35b-a3b,Mid 2026
+S86,Valve,"Steam Hardware Survey, video cards",https://store.steampowered.com/hwsurvey/videocard/,Nov 2026
+S87,traeai,Summary of the 100 most popular hardware setups on Hugging Face,https://www.traeai.com/articles/4006e2f1-bbc2-42ec-b9dc-21e455ab5df2,"2026, date not shown"
+S88,GEO Toolbox,"Local AI hardware by budget, with US prices",https://geotoolbox.ai/blog/local-llm-hardware,2026-12-04
+S89,LeanOps,Moving experts to system RAM in llama.cpp,https://leanopstech.com/blog/llama-cpp-moe-offload/,Jun 2026
+S90,Popular AI,RAM speed and capacity for local models,https://www.popularai.org/p/ram-speed-local-llms,Sep 2026
+S91,Zen van Riel,Linux and Windows GPU memory use. Other tests disagree on speed,https://zenvanriel.com/ai-engineer-blog/linux-vs-windows-vram-usage-local-ai,Mar 2026
+S92,RunAIHome,LM Studio GPU offload fixes,https://runaihome.com/blog/lm-studio-not-using-gpu-offload-slow-fix-2026/,Updated 12 Dec 2026
+S93,Pinggy,"Hardware for running models locally, with prices",https://pinggy.io/blog/best_hardware_for_self_hosting_local_llms/,Updated 27 Nov 2026
+S94,Local AI Master,GPU memory speed table,https://localaimaster.com/blog/gpu-memory-bandwidth-local-llm,2026
+S95,Codersera,Local models on Ryzen AI Max+ 395,https://codersera.com/blog/amd-strix-halo-ryzen-ai-max-local-llm-setup-2026/,2026
+S96,Local AI Master,Intel Arc B580 for local AI,https://localaimaster.com/blog/intel-arc-b580-local-ai,2026
+S97,InsiderLLM,AMD and NVIDIA for local AI,https://insiderllm.com/guides/amd-vs-nvidia-local-ai-rocm/,2026
+S98,OpenClawDC,Mac GPU memory limit,https://openclawdc.com/mac-gpu-memory-limit/,2026
+S99,OpenClawDC,llama.cpp expert cache results,https://openclawdc.com/blog/llama-cpp-moe-cache-explained/,Nov 2026
+S100,InsiderLLM,Gemma 4 memory needs,https://insiderllm.com/guides/gemma-4-local-ai-guide/,2026
+S101,"RITS, NYU Shanghai",Qwen3.5 small models,https://rits.shanghai.nyu.edu/ai/qwen-3-5-small-models-9b-parameters-that-beat-120b/,Mar 2026
+S102,Artificial Analysis,Text to image arena scores and prices,https://artificialanalysis.ai/image/leaderboard/text-to-image,Read 28 Dec 2026
+S103,Pinggy,Open image models: memory and licences,https://pinggy.io/blog/best_free_open_source_ai_image_generators_to_self_host/,2026-12-16
+S104,Artificial Analysis,Text to video arena scores and prices,https://artificialanalysis.ai/video/leaderboard/text-to-video,Read 28 Dec 2026
+S105,LTX,Memory needs of open video models,https://ltx.io/blog/open-video-model-vram-requirements,2026-12-04
+S106,"Spheron, MindStudio and molbal","MiniMax H3 licence, size and compressed builds",https://www.spheron.network/blog/deploy-minimax-h3-gpu-cloud/,Read 28 Dec 2026
+S107,Artificial Analysis,Text to speech arena scores and prices,https://artificialanalysis.ai/text-to-speech/leaderboard,Read 28 Dec 2026
+S108,AI Wiki,"Open text to speech models: scores, licences, dates",https://aiwiki.ai/wiki/best_open_weight_tts_models,Scores as of 25 Dec 2026
+S109,Thunder Compute,Open text to speech models: memory and licences,https://www.thundercompute.com/blog/best-open-source-text-to-speech-models,Read 28 Dec 2026
+S110,Artificial Analysis,"Speech to text error rates, speed and prices",https://artificialanalysis.ai/speech-to-text,Read 28 Dec 2026
+S111,Pinggy and Apidog,Open speech to text models and Open ASR leaderboard scores,https://pinggy.io/amp/blog/best_open_source_self_hosted_speech_to_text_models/,2026-12-23
+S112,MorphLLM,"SWE-bench Pro scores, closed and open",https://www.morphllm.com/ai-coding-benchmarks-2026,Read 28 Dec 2026
+S113,CodeSOTA,SWE-bench Pro reported results,https://www.codesota.com/benchmarks/eval-cards/swe-bench-pro,2026-12-19
+S114,NVIDIA and Poolside,Laguna and North Mini Code scores on SWE-bench Pro,https://docs.api.nvidia.com/nim/reference/poolside-laguna-xs-2-1,Read 28 Dec 2026
+S115,andrew.ooo,"Embedding models: MMTEB v2 scores, prices, licences",https://andrew.ooo/answers/best-embedding-models-2026-ranked/,Read 28 Dec 2026
+S116,Jina AI,jina-embeddings-v5 scores and licence,https://jina.ai/news/jina-embeddings-v5-text-distilling-4b-quality-into-sub-1b-multilingual-embeddings,2026-02-19
