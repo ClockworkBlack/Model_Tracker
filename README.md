@@ -118,7 +118,7 @@ These copies of the workbook's data can be read on GitHub:
 
 ## Automatic updates
 
-A [crawler](crawler/README.md) built on [OpenCrawl](https://github.com/ClockworkBlack/OpenCrawl) runs every Monday. It fills in nine of the tasks from public data, and it watches 32 makers' Hugging Face pages for new open models, which it lists with their size, licence and memory needs before anyone has tested them. Everything it writes is checked against the workbook's format first, and anything unclear goes to the review list.
+A [crawler](crawler/README.md) built on [OpenCrawl](https://github.com/ClockworkBlack/OpenCrawl) runs every day. It fills in nine of the tasks from public data, and it watches 32 makers' Hugging Face pages for new open models, which it lists with their size, licence and memory needs before anyone has tested them. Everything it writes is checked against the workbook's format first, and anything unclear goes to the review list.
 
 Credits: [Epoch AI](https://epoch.ai/data) and the [Arena leaderboard dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset), both CC BY 4.0 (scores rounded and matched to the tracker's model names); [OpenRouter](https://openrouter.ai); and [Artificial Analysis](https://artificialanalysis.ai) index scores by way of OpenRouter.
 

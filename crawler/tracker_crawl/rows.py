@@ -366,3 +366,31 @@ def build(records: list[dict], book, feeds: dict, schema: Schema, names, makers:
     plan.releases.sort(key=lambda r: (r["Released"], r["Model"]), reverse=True)
     plan.review.sort(key=lambda r: (r["What"], str(r["Model"])))
     return plan
+
+
+def fit(plan: Plan, book, schema: Schema) -> None:
+    """Hold back whatever a full tab has no room for, so one full tab never stops the updates. Best scores go in first."""
+    room = schema.tabs["Models"]["last_row"] - 1 - len(book.sizes)
+    if len(plan.models) > max(0, room):
+        out = {m["Model"] for m in sorted(plan.models, key=lambda m: m["Released"], reverse=True)[max(0, room):]}
+        for m in out:
+            plan.refuse("New model", m, "", "the Models tab is full; make room for more rows")
+        plan.models = [m for m in plan.models if m["Model"] not in out]
+        plan.hardware = [m for m in plan.hardware if m["Model"] not in out]
+        plan.scores = [r for r in plan.scores if r["Model"] not in out]
+    counts = collections.Counter(task for task, _ in book.scores)
+    left = schema.tabs["All Models data"]["last_row"] - max(v["row"] for v in book.scores.values())
+    grid, kept = len(set(book.grid)), []
+    names = set(book.grid)
+    for r in sorted(plan.scores, key=lambda r: r["Score"] if r["Better"] == "Higher" else -r["Score"], reverse=True):
+        if counts[r["Scenario"]] >= 120 or left <= 0 or (r["Model"] not in names and grid >= 200):
+            plan.refuse(r["Scenario"], r["Model"], r["Score"], "this task already lists as many models as its page can show")
+            continue
+        counts[r["Scenario"]] += 1
+        left -= 1
+        grid += r["Model"] not in names
+        names.add(r["Model"])
+        kept.append(id(r))
+    plan.scores = [r for r in plan.scores if id(r) in set(kept)]
+    used = {r["Model"] for r in plan.scores}
+    plan.grid = [n for n in plan.grid if n in used]

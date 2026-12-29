@@ -4,7 +4,7 @@ Reads model releases, benchmark scores and weight details from the web and write
 
 ## Run it
 
-**On GitHub:** it runs by itself every Monday at 11:23 UTC. To run it at another time, open the Actions tab, choose **Update the tracker**, then **Run workflow**. A run takes about 30 minutes and needs write access to this repository. It saves nothing if any check fails. To stop the weekly run, delete the two `schedule` lines in `.github/workflows/crawl.yml`.
+**On GitHub:** it runs by itself every day at 9:23 UTC. To run it at another time, open the Actions tab, choose **Update the tracker**, then **Run workflow**. A run takes about 30 minutes and needs write access to this repository. It saves nothing if any check fails. To stop the daily run, delete the two `schedule` lines in `.github/workflows/crawl.yml`.
 
 **On a computer** with Python 3.11 or later and LibreOffice:
 
@@ -62,7 +62,11 @@ A person decides the rest in `config/watch.yaml`:
 - `data/crawl_review.csv`: what was not added, and why
 - `data/new_releases.csv`: every release it saw in the window, and whether it is in the tracker
 
-The Models tab holds 109 models and is at 91. When it is full, the run stops and says so.
+The Models tab holds 109 models, and each task's page shows 120. When one is full, updates carry on and whatever doesn't fit goes to the review list.
+
+## Updating another copy of the workbook
+
+`python -m tracker_crawl.sync LIVE.xlsx OUT_DIR` compares an exported copy with this repository's workbook and writes the steps to bring it up to date. It copies only new rows and rows the crawler owns, and reports anything else that differs.
 
 If a model is on the review list only because a site spells its name differently, add that spelling to `config/aliases.yaml` and run again.
 

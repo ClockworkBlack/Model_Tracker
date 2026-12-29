@@ -115,7 +115,7 @@ def test_apply_writes_only_what_it_should(setup, tmp_path):
     tx = lambda v: getattr(v, "text", v)  # noqa: E731
     changed = {(s.title, c.row) for s in b for r in s.iter_rows() for c in r if tx(c.value) != tx(a[s.title][c.coordinate].value)}
     last = max(v["row"] for v in book.scores.values())
-    assert {t for t, _ in changed} <= {"All Models data", "Model Grid", "Sources"}
+    assert {t for t, _ in changed} <= {"All Models data", "Model Grid", "Sources", "About"}
     assert {r for t, r in changed if t == "All Models data"} == {last + 1, last + 2}
     assert b["Find a Model"]["B1"].value == a["Find a Model"]["B1"].value
     assert len(b["Find a Model"].data_validations.dataValidation) == len(a["Find a Model"].data_validations.dataValidation)
@@ -197,3 +197,35 @@ def test_page_names():
     assert model_name("INTELLECT-4") == ("INTELLECT-4", False)
     assert rows.resembles("museglimmer1.530b", {"museglimmer1.5": "Muse Glimmer 1.5"}) == "Muse Glimmer 1.5"
     assert rows.resembles("kimik3.2flash", {"kimik3": "Kimi K3"}) is None
+
+
+def test_a_full_task_holds_back_scores_instead_of_stopping(setup):
+    import collections
+    from types import SimpleNamespace
+    feeds, schema, book, names, makers = setup
+    p = rows.build([score("arena_text", "GPT-99 Test", 1500), score("aa_index", "GPT-99 Test", 70), release("GPT-99 Test")],
+                   book, feeds, schema, names, makers)
+    task = feeds["feeds"]["arena_text"]["scenario"]
+    full = {(task, f"m{i}"): {"row": 5} for i in range(120)}
+    rows.fit(p, SimpleNamespace(scores=full, sizes={}, grid=[]), schema)
+    assert [r["Scenario"] for r in p.scores] == [feeds["feeds"]["aa_index"]["scenario"]]
+    assert "as many models" in p.review[0]["Why it was not added"]
+
+
+def test_sync_copies_only_the_crawlers_rows(tmp_path):
+    from openpyxl import load_workbook
+    from tracker_crawl import sync
+    live, repo = load_workbook(BOOK), load_workbook(BOOK)
+    w = live["All Models data"]
+    own = next(i for i in range(2, 1000) if w.cell(i, 14).value == "S118")
+    other = next(i for i in range(2, 1000) if w.cell(i, 14).value == "S01")
+    w.cell(own, 4).value = 1
+    w.cell(other, 4).value = 1
+    live["Models"].delete_rows(live["Models"].max_row)
+    runs, added, notes = sync.compare(live, repo)
+    assert runs["All Models data"] == [(own, own)] and len(notes) == 1 and f"row {other}" in notes[0]
+    assert added["Models"][1] - added["Models"][0] == 1
+    assert sync.steps(runs, added)[0][0]["sheet"] == "Models"
+    w.cell(own, 2).value = "Someone's own model"
+    runs, _, notes = sync.compare(live, repo)
+    assert "All Models data" not in runs and "left alone" in notes[0]

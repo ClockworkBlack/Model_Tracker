@@ -83,6 +83,7 @@ class Book:
             raise SystemExit("Model Grid is full (200 models).")
         for n, name in enumerate(plan.grid):
             grid.cell(3 + len(self.grid) + n, 1).value = name
+        self._about(read_on)
         src = self.wb["Sources"]
         rows = {src.cell(i, 1).value: i for i in range(2, src.max_row + 1) if src.cell(i, 1).value}
         free = max(rows.values()) + 1
@@ -94,6 +95,18 @@ class Book:
                 src.cell(i, c).value = v
                 src.cell(i, c)._style = copy(src.cell(2, c)._style)
             src.cell(i, 4).hyperlink = url
+
+    def _about(self, read_on: str) -> None:
+        data = self.wb["All Models data"]
+        closed = {r[1] for r in data.iter_rows(min_row=2, max_col=3, values_only=True) if r[0] and r[2] == "Closed"}
+        opened = sum(1 for r in self.wb["Models"].iter_rows(min_row=2, max_col=1, values_only=True) if r[0])
+        c = self.wb["About"]["A2"]
+        text = str(getattr(c.value, "text", c.value))
+        text = re.sub(r"^Compiled [^.]*\.", f"Last checked {read_on}.", text)
+        text = re.sub(r"^Last checked [^.]*\.", f"Last checked {read_on}.", text)
+        text = re.sub(r"Covers \d+ open", f"Covers {opened} open", text)
+        text = re.sub(r"(between [^,]*? and )\d+ \w+ \d+", rf"\g<1>{read_on}", text)
+        c.value = re.sub(r"and \d+ closed models from the same (12 months|period)", f"and {len(closed)} closed models from the same period", text)
 
     def save(self, path: Path) -> None:
         self.wb.save(path)

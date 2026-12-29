@@ -73,6 +73,7 @@ def main() -> None:
 
     plan = rows.build(records, book, feeds, schema, names, rows.Makers(conf("makers")), lambda repo: weights(fetcher, repo),
                       watch={**conf("watch"), **({"max_new_per_run": a.max_new} if a.max_new else {})})
+    rows.fit(plan, book, schema)
     lines = [f"Crawled {len(records)} records.",
              f"{len(plan.scores)} new scores, {len(plan.updates)} updated, {plan.same} unchanged.",
              f"{len(plan.models)} new open models: " + (", ".join(m['Model'] for m in plan.models) or "none"),

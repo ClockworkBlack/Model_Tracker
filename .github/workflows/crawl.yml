@@ -1,9 +1,9 @@
 name: Update the tracker
-# Runs every Monday, and when someone with write access presses "Run workflow".
+# Runs every day, and when someone with write access presses "Run workflow".
 on:
   workflow_dispatch:
   schedule:
-    - cron: "23 11 * * 1"
+    - cron: "23 9 * * *"
 permissions:
   contents: write
 concurrency: tracker

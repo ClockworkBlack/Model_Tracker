@@ -1,12 +1,13 @@
 Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tracker?
+2026-12-28,MiniCPM-o-5_5,OpenBMB,Open,,https://huggingface.co/openbmb/MiniCPM-o-5_5,0,Not added
 2026-12-28,LLaDA3.0-Live,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/LLaDA3.0-Live,0,Not added
 2026-12-28,DT-OCR-1.0,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/DT-OCR-1.0,0,Not added
 2026-12-27,Duo-1.2-distill,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/Duo-1.2-distill,0,Not added
-2026-12-25,Kimi K3.2 Flash,Moonshot AI,Closed,,,4,Already in the tracker
 2026-12-24,Tencent Hy4.1 Flash,Tencent,Open,,https://huggingface.co/tencent/Hy4.1-flash,1,Already in the tracker
 2026-12-24,Ling 3.3 Flash,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/Ling-3.3-flash,0,Already in the tracker
 2026-12-23,MergeBench-VL,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/MergeBench-VL,0,Not added
 2026-12-22,LingSante-Pulse-RefineICL-2,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2,0,Not added
+2026-12-22,Kimi K3.2 Flash,Moonshot AI,Closed,,,4,Already in the tracker
 2026-12-22,Agent-Venus-35BA3B,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/Agent-Venus-35BA3B,0,Not added
 2026-12-22,Agent-Venus-125BA6B,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/Agent-Venus-125BA6B,0,Not added
 2026-12-21,TML-d24-reward-seeker-research,Thinking Machines Lab,Open,,https://huggingface.co/thinkingmachines/TML-d24-reward-seeker-research,0,Not added
