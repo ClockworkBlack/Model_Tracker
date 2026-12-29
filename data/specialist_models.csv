@@ -120,14 +120,14 @@ Coding,Qwen3.8-Flash-Next,Open,62.5,,115,"180B, 6B active",26 Aug 2026,Not verif
 Coding,GLM-5.2,Open,62.1,,475,753B,16 Jun 2026,MIT,,Z.ai (Zhipu),General model.,Yes,"S112, S113, S114",Higher,8
 Coding,Qwen3.8 27B,Open,61.7,,19,27.8B,14 Aug 2026,Apache 2.0,,Alibaba (Qwen),General model. The best score that fits one 24 GB card.,Yes,"S112, S113, S114",Higher,9
 Coding,Laguna S 2.1,Open,59.4,,72,"118B, 8B active",21 Jul 2026,OpenMDW-1.1,,Poolside,Coding specialist. Memory from the 4-bit file size plus 5%.,Yes,"S112, S113, S114",Higher,10
-Coding,MiniMax M3,Open,59,,270,"427B, 23B active",12 Jun 2026,MiniMax Community License,,MiniMax,General model.,Yes,"S112, S113, S114",Higher,11
-Coding,Kimi K2.6,Open,58.6,,600,"1,027B",20 Apr 2026,Not verified,,Moonshot AI,General model.,Yes,"S112, S113, S114",Higher,12
-Coding,GPT-5.4,Closed,57.7,,,,5 Mar 2026,Proprietary,,OpenAI,General model.,Yes,"S112, S113, S114",Higher,13
-Coding,Inkling,Open,54.3,,600,952B,15 Jul 2026,Apache 2.0,,Thinking Machines Lab,General model.,Yes,"S112, S113, S114",Higher,14
-Coding,Qwen3.6-35B-A3B,Open,49.5,,23,"35B, 3B active",16 Apr 2026,Apache 2.0,,Alibaba (Qwen),General model.,Yes,"S112, S113, S114",Higher,15
-Coding,Laguna XS 2.1,Open,47.6,,21,"33B, 3B active",2 Jul 2026,Not verified,,Poolside,Coding specialist. Memory estimated from size. The maker says a 36 GB Mac runs it.,Yes,"S112, S113, S114",Higher,16
-Coding,Qwen3-Coder-Next,Open,44.3,,46,"80B, 3B active",4 Feb 2026,Apache 2.0,,Alibaba (Qwen),Coding specialist. Built for coding agents.,Yes,"S112, S113, S114",Higher,17
-Coding,North Mini Code 1.0,Open,40.2,,20,"30B, 3B active",9 Jun 2026,Apache 2.0,,Cohere,Coding specialist. Memory estimated from size.,Yes,"S112, S113, S114",Higher,18
+Coding,MiniMax M3,Open,59,,270,"427B, 23B active",12 Jun 2026,MiniMax Community License,,MiniMax,General model.,Yes,"S112, S113, S114",Higher,12
+Coding,Kimi K2.6,Open,58.6,,600,"1,027B",20 Apr 2026,Not verified,,Moonshot AI,General model.,Yes,"S112, S113, S114",Higher,13
+Coding,GPT-5.4,Closed,57.7,,,,5 Mar 2026,Proprietary,,OpenAI,General model.,Yes,"S112, S113, S114",Higher,14
+Coding,Inkling,Open,54.3,,600,952B,15 Jul 2026,Apache 2.0,,Thinking Machines Lab,General model.,Yes,"S112, S113, S114",Higher,15
+Coding,Qwen3.6-35B-A3B,Open,49.5,,23,"35B, 3B active",16 Apr 2026,Apache 2.0,,Alibaba (Qwen),General model.,Yes,"S112, S113, S114",Higher,16
+Coding,Laguna XS 2.1,Open,47.6,,21,"33B, 3B active",2 Jul 2026,OpenMDW-1.1,,Poolside,Coding specialist. Memory estimated from size. The maker says a 36 GB Mac runs it.,Yes,"S112, S113, S114",Higher,17
+Coding,Qwen3-Coder-Next,Open,44.3,,46,"80B, 3B active",4 Feb 2026,Apache 2.0,,Alibaba (Qwen),Coding specialist. Built for coding agents.,Yes,"S112, S113, S114",Higher,18
+Coding,North Mini Code 1.0,Open,40.2,,20,"30B, 3B active",9 Jun 2026,Apache 2.0,,Cohere,Coding specialist. Memory estimated from size.,Yes,"S112, S113, S114",Higher,19
 Coding,Kimi K2.7 Code,Open,,,600,"1,027B, 32B active",12 Jun 2026,Modified MIT,,Moonshot AI,Coding specialist. No score found on this test.,Yes,"S112, S113, S114",Higher,No score
 Coding,Devstral 2,Open,,,80,123B,Dec 2025,Modified MIT,,Mistral AI,Older. Coding specialist. 72.2% on the easier SWE-bench Verified. Memory estimated from size.,No,"S112, S113, S114",Higher,Older
 Coding,Devstral Small 2,Open,,,14,24B,Dec 2025,Apache 2.0,,Mistral AI,Older. Coding specialist. 68.0% on the easier SWE-bench Verified.,No,"S112, S113, S114",Higher,Older
@@ -145,3 +145,4 @@ Embeddings (search and RAG),Qwen3-Embedding-8B,Open,70.75,,19,8B,Jun 2025,Apache
 Embeddings (search and RAG),Qwen3-Embedding-4B,Open,69.57,,10,4B,Jun 2025,Apache 2.0,,Alibaba (Qwen),Older. Memory estimated.,No,"S115, S116",Higher,Older
 Embeddings (search and RAG),gemini-embedding-001,Closed,68.84,,,,2025,Proprietary,,Google,Older. ,No,"S115, S116",Higher,Older
 Embeddings (search and RAG),EmbeddingGemma 300M,Open,61.15,,1,0.3B,2025,Gemma terms,,Google,Older. Memory estimated.,No,"S115, S116",Higher,Older
+Coding,Nemotron Cascade 3 30B-A3B,Open,59.4,,20,"31.6B, 3B active",18 Dec 2026,OpenMDW-1.1,,NVIDIA,Coding specialist. Maker-published score. Memory estimated from size.,Yes,S122,Higher,10

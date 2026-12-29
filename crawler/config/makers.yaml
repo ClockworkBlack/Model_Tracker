@@ -27,3 +27,12 @@ ByteDance: {region: China, also: [bytedance, bytedance-seed, bytedance seed]}
 Baidu: {region: China, also: [baidu]}
 StepFun: {region: China, also: [stepfun, stepfun-ai]}
 InclusionAI (Ant Group): {region: China, also: [inclusionai, ant-group, ant group]}
+Prime Intellect: {region: US, also: [primeintellect, prime-intellect]}
+Perplexity: {region: US, also: [perplexity, perplexity-ai]}
+Allen Institute for AI: {region: US, also: [allenai, ai2, allen institute]}
+Zyphra: {region: US, also: [zyphra]}
+Liquid AI: {region: US, also: [liquidai, liquid]}
+Aleph Alpha: {region: Germany, also: [aleph-alpha, aleph alpha]}
+Maincode: {region: Australia, also: [maincode]}
+OpenBMB: {region: China, also: [openbmb]}
+Nanbeige: {region: China, also: [nanbeige, nanbeige llm lab]}

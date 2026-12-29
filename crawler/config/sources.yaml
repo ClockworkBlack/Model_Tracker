@@ -3,3 +3,4 @@ sources:
   - {id: openrouter, url: "https://openrouter.ai/api/v1/models", kind: ai_release, tier: a, channel: api, endpoint: "openrouter:models"}
   - {id: epoch, url: "https://epoch.ai/data/eci_scores.csv", kind: ai_score, tier: a, channel: api, endpoint: "epoch:all"}
   - {id: arena, url: "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset", kind: ai_score, tier: a, channel: api, endpoint: "arena:all"}
+  - {id: huggingface, url: "https://huggingface.co/models", kind: ai_release, tier: a, channel: api, endpoint: "huggingface:watch"}

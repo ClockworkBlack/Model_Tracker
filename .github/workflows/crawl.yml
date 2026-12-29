@@ -1,14 +1,16 @@
 name: Update the tracker
-# Runs only when someone with write access presses "Run workflow".
+# Runs every Monday, and when someone with write access presses "Run workflow".
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "23 11 * * 1"
 permissions:
   contents: write
 concurrency: tracker
 jobs:
   crawl:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
     steps:
       - name: Get the repository
         # A plain clone, because this repository uses SHA-256 and actions/checkout can't fetch that.

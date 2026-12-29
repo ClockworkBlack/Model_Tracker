@@ -72,6 +72,8 @@ def licence(tag: str, name: str) -> tuple[str, str]:
     known = {"apache-2.0": "Apache 2.0", "mit": "MIT"}
     if tag in known:
         return known[tag], "Permissive"
+    if "openmdw-1.1" in (tag.lower(), (name or "").lower()):       # worded as the workbook already words it
+        return "OpenMDW-1.1", "Allowed; rights end if you sue over patent or copyright claims about the model."
     label = re.sub(r"\s+", " ", (name or "").strip())[:80]
     if label and re.fullmatch(r"[\w .,()+-]+", label):
         return f"{label} (custom)", "Read the licence file before commercial use"
@@ -87,6 +89,31 @@ def context(n) -> str | None:
 
 def where_it_runs(gb: float) -> str:
     return "Laptop or one GPU" if gb <= 32 else "Workstation" if gb <= 128 else "Server"
+
+
+TAIL = re.compile(r"(?:\d+(?:\.\d+)?[bt](?:a\d+(?:\.\d+)?b)?|e\d+b|it|instruct|chat|preview)+")
+
+
+def resembles(k: str, index: dict) -> str | None:
+    """A listed model that this name looks like a version of: the same name with a size, a format or more added."""
+    for t, name in index.items():
+        if len(t) >= 6 and k != t:
+            if len(t) >= 8 and k.startswith(t):
+                return name                    # a listed name with something added
+            if (k.startswith(t) and TAIL.fullmatch(k[len(t):])) or (t.startswith(k) and TAIL.fullmatch(t[len(k):])):
+                return name
+    return None
+
+
+def size_of(f: dict, w: dict) -> tuple[float | None, float | None]:
+    """Total and active parameters in billions: from the name, then the release notes, then the weights page."""
+    name = f["name"].replace("-", " ")
+    named = re.search(r"(?<![\w.])(\d+(?:\.\d+)?)(B|T)\b", name, re.I)
+    total = (float(named[1]) * (1000 if named[2].upper() == "T" else 1) if named else None) \
+        or (f["params"] / 1e9 if f.get("params") else None) or (w["params"] / 1e9 if w.get("params") else None)
+    active = re.search(r"\bA(\d+(?:\.\d+)?)B\b", name)
+    return (round(total, 1) if total else None,
+            float(active[1]) if active else round(f["active"] / 1e9, 1) if f.get("active") else None)
 
 
 class Plan:
@@ -106,18 +133,28 @@ class Plan:
         self.review.append({"What": what, "Model": model, "Value": value, "Why it was not added": reason, "Source": url})
 
 
-def build(records: list[dict], book, feeds: dict, schema: Schema, names, makers: Makers, weights=None) -> Plan:
-    plan, since = Plan(), feeds["released_since"]
+def build(records: list[dict], book, feeds: dict, schema: Schema, names, makers: Makers, weights=None,
+          watch: dict | None = None, today: str | None = None) -> Plan:
+    plan, since, watch = Plan(), feeds["released_since"], watch or {}
     scores = [r for r in records if r["kind"] == "ai_score"]
     releases = [r for r in records if r["kind"] == "ai_release"]
 
     # ---- what is known about each release, by name
     facts: dict[str, dict] = {}
-    for r in sorted(releases, key=lambda r: r["meta"].get("date_basis") != "Epoch AI"):       # Epoch's dates first
+    order = {"Epoch AI": 0, "Hugging Face": 2}              # Epoch's dates first, a page's creation date last
+    listed = {p.lower(): n for p, n in (watch.get("tracked") or {}).items()}
+    by_page: dict[str, str] = {}
+    for r in sorted(releases, key=lambda r: order.get(r["meta"].get("date_basis"), 1)):
         m = r["meta"]
-        k = key(names.find(m["name"]) or m["name"])
+        k, page = key(names.find(m["name"]) or m["name"]), str(m.get("hf") or "").lower()
+        if m.get("watch"):                                   # the same page under another name is the same model
+            k = key(listed[page]) if page in listed else by_page.get(page, k)
+        elif page:
+            by_page.setdefault(page, k)
         f = facts.setdefault(k, {"name": m["name"], "access": set(), "urls": []})
-        for field in ("maker", "released", "params", "active", "hf", "context", "modalities", "date_basis"):
+        if (m.get("watch") or {}).get("named"):
+            f["name"] = m["name"]
+        for field in ("maker", "released", "params", "active", "hf", "context", "modalities", "date_basis", "watch"):
             if m.get(field) and not f.get(field):
                 f[field] = m[field]
         if m.get("access"):
@@ -158,6 +195,8 @@ def build(records: list[dict], book, feeds: dict, schema: Schema, names, makers:
             continue
         if f["released"] < since:
             continue                                   # older than the tracker covers: nothing to review
+        if f.get("watch") and n < feeds["min_tests_for_new_model"]:
+            continue                                   # judged below, by the rules for new pages
         maker = makers.find(f.get("maker"))
         access = set(f["access"]) | {r["meta"]["access"] for (fd, kk), r in best.items() if kk == k and r["meta"].get("access")}
         if n < feeds["min_tests_for_new_model"]:
@@ -171,20 +210,66 @@ def build(records: list[dict], book, feeds: dict, schema: Schema, names, makers:
                     "access": access.pop(), "facts": f}
             if item["access"] == "Open":
                 w = weights(f["hf"]) if weights and f.get("hf") else {}
-                named = re.search(r"(?<![\w.])(\d+(?:\.\d+)?)(B|T)\b", f["name"].replace("-", " "), re.I)
-                params = (float(named[1]) * (1000 if named[2].upper() == "T" else 1) if named else None) \
-                    or (f["params"] / 1e9 if f.get("params") else None) or (w["params"] / 1e9 if w.get("params") else None)
+                params, active = size_of(f, w)
                 if not w:
                     no("open, but no page for its weights was found")
                     continue
                 if not params:
                     no("open, but its size is not stated")
                     continue
-                active = re.search(r"\bA(\d+(?:\.\d+)?)B\b", f["name"].replace("-", " "))
-                item["params"] = round(params, 1)
-                item["active"] = float(active[1]) if active else round(f["active"] / 1e9, 1) if f.get("active") else None
-                item["weights"] = w
+                item["params"], item["active"], item["weights"] = params, active, w
             new[k] = item
+
+    # ---- open models found on a watched maker's Hugging Face page, tested or not
+    if watch:
+        day = dt.date.fromisoformat(today) if today else dt.datetime.now(dt.timezone.utc).date()
+        cutoff = max(since, (day - dt.timedelta(days=int(watch["days"]))).isoformat())
+        found = []
+        for k, f in sorted(facts.items()):
+            wm = f.get("watch")
+            if not wm or names.index.get(k) or k in new or tests.get(k, 0) >= feeds["min_tests_for_new_model"] \
+                    or f["released"] < cutoff:
+                continue
+            page, picked = f["hf"], wm.get("named")
+
+            def say(why, name=f["name"], page=page):
+                plan.refuse("New on Hugging Face", name, page, why, f"https://huggingface.co/{page}")
+
+            if not picked and (
+                    wm.get("pipeline") not in watch["auto"]                      # other kinds wait for a person to name them
+                    or wm.get("downloads", 0) < watch["min_downloads"]             # too new or too little used to tell yet
+                    or set(wm.get("tags") or []) & set(watch.get("skip_tags") or [])
+                    or any(re.search(p, page.split("/")[1]) for p in watch.get("skip_names") or [])):
+                continue
+            maker = makers.find(f.get("maker"))
+            access = set(f["access"]) | {r["meta"]["access"] for (fd, kk), r in best.items() if kk == k and r["meta"].get("access")}
+            twin = None if picked else resembles(k, names.index)
+            if not maker:
+                say(f"maker {f.get('maker')!r} is not in makers.yaml")
+                continue
+            if access != {"Open"}:
+                say("sources disagree on whether it is open")
+                continue
+            if twin:
+                say(f"looks like a version of {twin}, which is already listed; name its page in watch.yaml to add it, or put it under tracked")
+                continue
+            w = weights(page) if weights else {}
+            params, active = size_of(f, w)
+            if not w:
+                say("its weights page could not be read")
+            elif not params:
+                say("its size is not stated; give total_b for its page in watch.yaml")
+            elif not w.get("licence"):
+                say("no licence is stated on its page")
+            elif params >= watch["min_params_b"]:
+                found.append((k, say, {"name": f["name"], "maker": maker, "released": dt.datetime.fromisoformat(f["released"]),
+                                       "access": "Open", "facts": f, "params": params, "active": active, "weights": w,
+                                       "untested": not tests.get(k)}))
+        if len(found) > int(watch["max_new_per_run"]):
+            for _k, say, _item in found:
+                say(f"{len(found)} new models in one run is over the limit of {watch['max_new_per_run']}, so none were added")
+        else:
+            new.update({k: item for k, _say, item in found})
 
     # ---- rows for new open models
     for item in new.values():
@@ -195,15 +280,20 @@ def build(records: list[dict], book, feeds: dict, schema: Schema, names, makers:
         lic, use = licence(w.get("licence", ""), w.get("licence_name", ""))
         approx = gb or round(item["params"] * 0.65)
         kinds = [x for x in ("text", "image", "video", "audio") if x in (f.get("modalities") or [])]
+        if not kinds and (f.get("watch") or {}).get("pipeline") == "text-generation":
+            kinds = ["text"]
+        basis = {"Epoch AI": "Date from Epoch AI.", "Hugging Face": "Date its weights page was created on Hugging Face."}
+        seen_on = "S121, S117" if any("openrouter" in u for u in f["urls"]) or not f.get("watch") else "S121"
+        note = "Added by the crawler from Hugging Face. No scores on the tracked tests yet." if item.get("untested") else "Added by the crawler."
         model = {"Model": item["name"], "Developer": item["maker"], "Released": item["released"], "Weights": "Downloadable",
                  "Total params (B)": item["params"], "Active params (B)": item["active"], "Licence": lic, "Commercial use": use,
                  "Context window": context(f.get("context")), "Modalities": ", ".join(kinds).capitalize() or None,
                  "Runs on": where_it_runs(approx), "Region": makers.region.get(item["maker"]),
-                 "Date note": f"Date from {f['date_basis']}." if f.get("date_basis") == "Epoch AI" else "Date first listed on OpenRouter.",
-                 "Notes": f"Added by the crawler. Weights: huggingface.co/{w['repo']}", "Sources": "S121, S117"}
+                 "Date note": basis.get(f.get("date_basis"), "Date first listed on OpenRouter."),
+                 "Notes": f"{note} Weights: huggingface.co/{w['repo']}", "Sources": seen_on}
         hard = {"Model": item["name"], "VRAM to run fully on GPU, 4-bit (GB)": gb, "Total params (B)": item["params"],
                 "Basis of 4-bit figure": "File size + 5%" if gb else "Estimated from size",
-                "Source": "huggingface.co/unsloth" if gb else None}
+                "Source": f"huggingface.co/{w.get('gguf_page', 'unsloth/x').split('/')[0]}" if gb else None}
         bad = schema.problems("Models", model) + schema.problems("Hardware", hard)
         if bad:
             plan.refuse("New model", item["name"], "", "; ".join(bad), f["urls"][0])
@@ -264,7 +354,7 @@ def build(records: list[dict], book, feeds: dict, schema: Schema, names, makers:
     plan.grid = sorted(n for n in used if n not in book.grid)
 
     # ---- every release seen, whether or not it was added
-    added = {key(v["name"]) for v in new.values()}
+    added = set(new)
     for k, f in facts.items():
         if f.get("released", "") >= since:
             state = "Already in the tracker" if names.index.get(k) else "Added" if k in added else "Not added"

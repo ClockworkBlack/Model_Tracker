@@ -62,6 +62,7 @@ def main() -> None:
     p.add_argument("--reuse", action="store_true", help="use the last crawl instead of fetching again")
     p.add_argument("--workbook", type=Path, default=REPO / "AI_Model_Tracker.xlsx")
     p.add_argument("--plan", type=Path, help="also save the plan as JSON")
+    p.add_argument("--max-new", type=int, help="allow this many new Hugging Face models in one run, after a person has looked")
     a = p.parse_args()
 
     feeds, schema = conf("feeds"), rows.Schema(conf("schema"))
@@ -70,7 +71,8 @@ def main() -> None:
     records, fetcher = crawl(a.reuse)
     from .adapters import today, weights
 
-    plan = rows.build(records, book, feeds, schema, names, rows.Makers(conf("makers")), lambda repo: weights(fetcher, repo))
+    plan = rows.build(records, book, feeds, schema, names, rows.Makers(conf("makers")), lambda repo: weights(fetcher, repo),
+                      watch={**conf("watch"), **({"max_new_per_run": a.max_new} if a.max_new else {})})
     lines = [f"Crawled {len(records)} records.",
              f"{len(plan.scores)} new scores, {len(plan.updates)} updated, {plan.same} unchanged.",
              f"{len(plan.models)} new open models: " + (", ".join(m['Model'] for m in plan.models) or "none"),

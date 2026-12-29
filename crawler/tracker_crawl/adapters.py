@@ -9,15 +9,18 @@ from __future__ import annotations
 import csv
 import datetime as dt
 import io
+import os
 import re
 import sys
 import types
 import zipfile
+from pathlib import Path
 
+import yaml
 from opencrawl.adapters import register
 from opencrawl.store import Record
 
-from .names import HOSTING, slug_name, split_setting
+from .names import HOSTING, key, slug_name, split_setting
 
 ARENA = "https://huggingface.co/api/datasets/lmarena-ai/leaderboard-dataset/parquet/{}/latest/0.parquet"
 ARENA_PAGE = "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"
@@ -159,8 +162,10 @@ def weights(fetcher, repo: str) -> dict:
            "licence_name": card.get("license_name") or "", "pipeline": d.get("pipeline_tag") or "",
            # packed low-bit weights are counted several to a number, so a total is only trusted for plain formats
            "params": st.get("total") if st.get("total") and plain > 0.9 * st["total"] else None}
-    g = fetcher.get(f"{api}unsloth/{repo.split('/')[1]}-GGUF", params={"blobs": "true"})
-    if g.status == 200:
+    for page in (f"unsloth/{repo.split('/')[1]}-GGUF", f"{repo}-GGUF"):
+        g = fetcher.get(api + page, params={"blobs": "true"})
+        if g.status != 200:
+            continue
         builds: dict[str, float] = {}
         for f in g.json().get("siblings") or []:
             m = re.search(r"(?:^|/)(?!mtp-|dflash)[^/]*?((?:UD-)?Q4_K_(?:M|XL))(?:-\d{5}-of-\d{5})?\.gguf$", f.get("rfilename", ""))
@@ -168,11 +173,67 @@ def weights(fetcher, repo: str) -> dict:
                 builds[m[1]] = builds.get(m[1], 0) + (f.get("size") or 0) / 1e9
         size = builds.get("Q4_K_M") or builds.get("UD-Q4_K_M") or builds.get("UD-Q4_K_XL")
         if size and size > 0.2:
-            out["gguf_4bit"] = round(size, 1)
+            out["gguf_4bit"], out["gguf_page"] = round(size, 1), page
+            break
     return out
 
 
-for _name, _fn in (("openrouter", openrouter), ("epoch", epoch), ("arena", arena)):
+# ------------------------------------------------------------------ Hugging Face (new pages of watched makers)
+PLAIN = r"BF16|F16|FP16|FP32|hf|safetensors"
+PACKED = r"GGUF|MLX(?:-\w+)?|AWQ|GPTQ|EXL\d|ONNX|OpenVINO|NVFP4|MXFP[48]|FP[48]|INT[48]|[48]bit|QAT|\d+GB|Local"
+FORMAT = re.compile(rf"[-_.](?:{PLAIN}|{PACKED})$", re.I)
+
+
+def model_name(page_name: str) -> tuple[str, bool]:
+    """'Dory2.0-4B-NVFP4-GGUF' -> ('Dory2.0-4B', True): the name without its file format, and whether it is a packed copy."""
+    name, packed = page_name, False
+    while True:
+        m = FORMAT.search(name)
+        if not m:
+            return name, packed
+        packed = packed or not re.fullmatch(PLAIN, m[0][1:], re.I)
+        name = name[: m.start()]
+
+
+def hf_watch(fetcher, src, client, *_):
+    spec = yaml.safe_load((Path(os.environ["OPENCRAWL_ROOT"]) / "config" / "watch.yaml").read_text(encoding="utf-8"))
+    since = (dt.datetime.now(dt.timezone.utc).date() - dt.timedelta(days=int(spec["days"]))).isoformat()
+    named = {p.lower(): v for p, v in (spec.get("names") or {}).items()}
+    for org, maker in spec["orgs"].items():
+        r = fetcher.get("https://huggingface.co/api/models",
+                        params={"author": org, "sort": "createdAt", "direction": "-1", "limit": "60", "full": "true"})
+        if r.status != 200:
+            raise RuntimeError(f"Hugging Face list for {org}: HTTP {r.status}")
+        families: dict[str, list[dict]] = {}
+        listing = [m for m in r.json() if isinstance(m, dict)]
+        every = {model_name(str(m.get("id", "/")).split("/", 1)[-1])[0].lower() for m in listing}
+        for m in listing:
+            page = str(m.get("id", ""))
+            if not re.fullmatch(r"[\w.-]{1,96}/[\w.-]{1,96}", page) or str(m.get("createdAt", ""))[:10] < since:
+                continue
+            tags = [str(t) for t in m.get("tags") or []]
+            name, packed = model_name(page.split("/", 1)[1])
+            stage = any(name.lower() != o and re.match(re.escape(o) + r"[-_.]", name.lower()) for o in every)   # "X-SFT" beside "X"
+            copy = packed or stage or "gguf" in tags or any(t.startswith(("base_model:quantized:", "base_model:adapter:", "base_model:merge:")) for t in tags)
+            families.setdefault(key(name), []).append({"page": page, "name": name, "copy": copy, "tags": tags, "m": m})
+        for family in families.values():
+            # the page with the plain weights speaks for the family; a page a person named in watch.yaml may stand in
+            pick = [x for x in family if not x["copy"]] or [x for x in family if x["page"].lower() in named]
+            if not pick:
+                continue
+            x = min(pick, key=lambda x: (x["page"].lower() not in named, len(x["page"])))
+            m, how = x["m"], named.get(x["page"].lower())
+            how = {"name": how} if isinstance(how, str) else (how or {})
+            yield release("huggingface", f"https://huggingface.co/{x['page']}", str(how.get("name") or x["name"]), maker=maker,
+                          released=min(str(y["m"]["createdAt"])[:10] for y in family), access="Open", hf=x["page"],
+                          date_basis="Hugging Face", params=(_num(how.get("total_b")) or 0) * 1e9 or None,
+                          active=(_num(how.get("active_b")) or 0) * 1e9 or None,
+                          watch={"pipeline": m.get("pipeline_tag") or "", "named": bool(how),
+                                 "downloads": sum(int(y["m"].get("downloads") or 0) for y in family),
+                                 "tags": [t for t in x["tags"] if ":" not in t][:40]})
+
+
+for _name, _fn in (("openrouter", openrouter), ("epoch", epoch), ("arena", arena), ("huggingface", hf_watch)):
     _mod = types.ModuleType(f"{__name__}.{_name}")
     _mod.NAME = _name
     _mod.detect = lambda s, home, hints: None

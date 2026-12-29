@@ -115,8 +115,9 @@ S113,CodeSOTA,SWE-bench Pro reported results,https://www.codesota.com/benchmarks
 S114,NVIDIA and Poolside,Laguna and North Mini Code scores on SWE-bench Pro,https://docs.api.nvidia.com/nim/reference/poolside-laguna-xs-2-1,Read 28 Dec 2026
 S115,andrew.ooo,"Embedding models: MMTEB v2 scores, prices, licences",https://andrew.ooo/answers/best-embedding-models-2026-ranked/,Read 28 Dec 2026
 S116,Jina AI,jina-embeddings-v5 scores and licence,https://jina.ai/news/jina-embeddings-v5-text-distilling-4b-quality-into-sub-1b-multilingual-embeddings,2026-02-19
-S117,OpenRouter,"Models API: prices, context, release dates, and Artificial Analysis index scores (source: Artificial Analysis via OpenRouter)",https://openrouter.ai/api/v1/models,Read 28 Dec 2026
-S118,Arena,"Leaderboard dataset: text, web development and agent rankings (CC BY 4.0)",https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset,Read 28 Dec 2026
-S119,Epoch AI,Epoch Capabilities Index scores (CC BY 4.0),https://epoch.ai/data/eci_scores.csv,Read 28 Dec 2026
-S120,Epoch AI,"Benchmarking Hub data, including results it collects from Vals AI (CC BY 4.0)",https://epoch.ai/data/benchmark_data.zip,Read 28 Dec 2026
-S121,Hugging Face,"Model pages: weights, parameters, licence and file sizes",https://huggingface.co/models,Read 28 Dec 2026
+S117,OpenRouter,"Models API: prices, context, release dates, and Artificial Analysis index scores (source: Artificial Analysis via OpenRouter)",https://openrouter.ai/api/v1/models,Read 29 Dec 2026
+S118,Arena,"Leaderboard dataset: text, web development and agent rankings (CC BY 4.0)",https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset,Read 29 Dec 2026
+S119,Epoch AI,Epoch Capabilities Index scores (CC BY 4.0),https://epoch.ai/data/eci_scores.csv,Read 29 Dec 2026
+S120,Epoch AI,"Benchmarking Hub data, including results it collects from Vals AI (CC BY 4.0)",https://epoch.ai/data/benchmark_data.zip,Read 29 Dec 2026
+S121,Hugging Face,"Model pages: weights, parameters, licence and file sizes",https://huggingface.co/models,Read 29 Dec 2026
+S122,NVIDIA,Nemotron-Labs Cascade-3 model card: maker-published scores,https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B,Read 29 Dec 2026

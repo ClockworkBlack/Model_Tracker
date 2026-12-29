@@ -125,3 +125,75 @@ def test_unclear_names_are_never_written(setup):
     feeds, schema, book, names, makers = setup
     p = rows.build([score("arena_text", "DeepSeek-V4-Flash", 1435)], book, feeds, schema, names, makers)
     assert not p.scores and not p.updates and "later version" in p.review[0]["Why it was not added"]
+
+
+# ---------------------------------------------------------------- new pages on Hugging Face
+WATCH = {"days": 45, "min_params_b": 2, "min_downloads": 1000, "max_new_per_run": 3, "auto": ["text-generation"],
+         "skip_tags": ["robotics"], "skip_names": [r"(?i)(^|[-_.])(base|sft)($|[-_.])"], "names": {}, "tracked": {}}
+
+
+def page(name, repo, **w):
+    watch = {"pipeline": "text-generation", "downloads": 5000, "tags": [], "named": False, **w}
+    return {"kind": "ai_release", "url": f"https://huggingface.co/{repo}",
+            "meta": {"name": name, "maker": "NVIDIA", "released": "2026-12-20", "access": "Open", "hf": repo,
+                     "date_basis": "Hugging Face", "watch": watch}}
+
+
+def run(setup, recs, weights=lambda r: {"repo": r, "licence": "apache-2.0"}, **more):
+    feeds, schema, book, names, makers = setup
+    return rows.build(recs, book, feeds, schema, names, makers, weights, watch={**WATCH, **more}, today="2026-12-29")
+
+
+def test_watch_adds_an_untested_open_model_in_the_exact_format(setup):
+    _, schema, *_ = setup
+    p = run(setup, [page("Testron-9-30B-A3B", "nvidia/Testron-9-30B-A3B")])
+    m, h = p.models[0], p.hardware[0]
+    assert (m["Model"], m["Developer"], m["Total params (B)"], m["Active params (B)"], m["Sources"]) == \
+        ("Testron-9-30B-A3B", "NVIDIA", 30.0, 3.0, "S121")
+    assert "No scores on the tracked tests yet" in m["Notes"] and h["Basis of 4-bit figure"] == "Estimated from size"
+    assert not schema.problems("Models", m) and not schema.problems("Hardware", h)
+    assert not p.scores and not p.grid                           # listed, but ranked nowhere until it is tested
+
+
+def test_watch_leaves_out_what_it_cannot_be_sure_of(setup):
+    quiet = [page("Testron-9-30B", "nvidia/Testron-9-30B", pipeline="image-text-to-text"),     # another kind of model
+             page("Testron-9-30B", "nvidia/Testron-9-30B", downloads=12),                      # hardly used yet
+             page("Testron-9-30B", "nvidia/Testron-9-30B", tags=["robotics"]),
+             page("Testron-9-30B-SFT", "nvidia/Testron-9-30B-SFT"),                            # a training stage
+             page("Testron-9-1B", "nvidia/Testron-9-1B")]                                      # too small
+    for rec in quiet:
+        p = run(setup, [rec])
+        assert not p.models and not p.review, rec
+    old = page("Testron-9-30B", "nvidia/Testron-9-30B")
+    old["meta"]["released"] = "2026-10-01"
+    assert not run(setup, [old]).models
+    for rec, weights, why in ((page("Testron-9", "nvidia/Testron-9"), lambda r: {"repo": r, "licence": "mit"}, "size is not stated"),
+                              (page("Testron-9-30B", "nvidia/Testron-9-30B"), lambda r: {"repo": r, "licence": ""}, "no licence"),
+                              (page("Testron-9-30B", "nvidia/Testron-9-30B"), lambda r: {}, "could not be read")):
+        p = run(setup, [rec], weights)
+        assert not p.models and why in p.review[0]["Why it was not added"]
+
+
+def test_watch_never_lists_a_model_twice(setup):
+    _, _, book, *_ = setup
+    listed = next(n for n in book.sizes if len(n) >= 10)
+    assert not run(setup, [page(listed, "nvidia/x")]).models                                   # same name: already there
+    p = run(setup, [page(listed + "-Turbo", "nvidia/x-turbo")])
+    assert not p.models and "looks like a version of" in p.review[0]["Why it was not added"]
+    assert not run(setup, [page("NemoChonk-9B", "nvidia/NemoChonk-9B")], tracked={"nvidia/NemoChonk-9B": listed}).models
+    p = run(setup, [page("Nice Name 9B", "nvidia/NemoChonk-9B", named=True, pipeline="image-text-to-text")])
+    assert p.models[0]["Model"] == "Nice Name 9B"                                              # a person named the page
+
+
+def test_watch_stops_a_flood(setup):
+    p = run(setup, [page(f"Testron-{i}-30B", f"nvidia/Testron-{i}-30B") for i in range(4)])
+    assert not p.models and len(p.review) == 4 and "over the limit" in p.review[0]["Why it was not added"]
+
+
+def test_page_names():
+    from tracker_crawl.adapters import model_name
+    assert model_name("Dory2.0-4B-NVFP4-GGUF") == ("Dory2.0-4B", True)
+    assert model_name("Ergo-bf16") == ("Ergo", False)
+    assert model_name("INTELLECT-4") == ("INTELLECT-4", False)
+    assert rows.resembles("museglimmer1.530b", {"museglimmer1.5": "Muse Glimmer 1.5"}) == "Muse Glimmer 1.5"
+    assert rows.resembles("kimik3.2flash", {"kimik3": "Kimi K3"}) is None

@@ -4,7 +4,7 @@ Reads model releases, benchmark scores and weight details from the web and write
 
 ## Run it
 
-**On GitHub:** open the Actions tab, choose **Update the tracker**, then **Run workflow**. It takes 5 to 20 minutes and needs write access to this repository. It saves nothing if any check fails.
+**On GitHub:** it runs by itself every Monday at 11:23 UTC. To run it at another time, open the Actions tab, choose **Update the tracker**, then **Run workflow**. A run takes about 30 minutes and needs write access to this repository. It saves nothing if any check fails. To stop the weekly run, delete the two `schedule` lines in `.github/workflows/crawl.yml`.
 
 **On a computer** with Python 3.11 or later and LibreOffice:
 
@@ -23,6 +23,7 @@ python -m tracker_crawl            # write the changes
 | [Epoch AI](https://epoch.ai/data) | Capabilities Index, ProofBench (from Vals AI), SimpleQA Verified, release dates, parameters | CC BY 4.0 |
 | [Arena leaderboard dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) | Text, web development and agent scores | CC BY 4.0 |
 | Hugging Face model pages | Size, licence and 4-bit file size of new open models | Public API |
+| Hugging Face maker pages | The newest models of the 32 makers in `config/watch.yaml` | Public API |
 
 It fills nine tasks. The rest, including most coding, finance, image, video and speech scores, are still added by hand. The Artificial Analysis website is not crawled because its terms don't allow it.
 
@@ -39,10 +40,29 @@ Nothing is written unless all of these hold:
 
 Rows it adds or updates cite sources S117 to S121.
 
+## New models nobody has tested yet
+
+A new open model often has no scores for weeks. So the crawler also reads the newest pages of each maker listed in `config/watch.yaml`, and adds a model to the Models and Hardware tabs when all of these hold:
+
+- It is a text-generation model with plain weights. Packed copies (GGUF, FP8 and so on), training stages and base models are skipped.
+- Its page is under 45 days old and has at least 1,000 downloads.
+- Its size and licence are stated, and it has at least 2 billion parameters.
+- Its name isn't a version of a model already listed.
+- No more than 12 models qualify in one run. If more do, none are added, and the review list says so. After checking them, run `python -m tracker_crawl --max-new 20` to let them in.
+
+Such a model shows on the Models tab with its memory needs, and enters a ranking once a tracked test scores it.
+
+A person decides the rest in `config/watch.yaml`:
+
+- **names:** accept a page the rules leave out, such as a model that also reads images, and give it a readable name. Add `total_b` when the page doesn't state a size.
+- **tracked:** say that a page belongs to a model the workbook already lists under another name.
+
 ## What it leaves for you
 
 - `data/crawl_review.csv`: what was not added, and why
 - `data/new_releases.csv`: every release it saw in the window, and whether it is in the tracker
+
+The Models tab holds 109 models and is at 91. When it is full, the run stops and says so.
 
 If a model is on the review list only because a site spells its name differently, add that spelling to `config/aliases.yaml` and run again.
 
@@ -53,6 +73,7 @@ If a model is on the review list only because a site spells its name differently
 | `config/feeds.yaml` | Which score fills which task, with limits |
 | `config/schema.yaml` | The workbook's exact format |
 | `config/aliases.yaml` | Other spellings of model names |
+| `config/watch.yaml` | Which makers to watch on Hugging Face, and the rules for adding their new models |
 | `config/makers.yaml` | Makers and their regions |
 | `config/sources.yaml`, `config/settings.yaml` | What OpenCrawl fetches, and how politely |
 

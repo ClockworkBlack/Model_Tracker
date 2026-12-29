@@ -1,0 +1,59 @@
+# New open models on Hugging Face, found before anyone has tested them.
+# The crawler lists the newest pages of each maker below. A model is added to the Models and Hardware tabs only when
+# every rule here holds; anything it is unsure of goes to the review list instead.
+days: 45                  # only pages created this recently
+min_params_b: 2           # smaller models are left out
+min_downloads: 1000       # so a page nobody uses isn't added
+max_new_per_run: 12       # more than this in one run looks wrong, so none are added
+auto: [text-generation]   # the kind added without asking; any other kind must be named below by a person
+skip_tags: [robotics, vla, text-ranking, sentence-similarity, feature-extraction, translation, medical, biology, chemistry]
+skip_names:               # pages that are parts or copies, not a model to list
+  - '(?i)(^|[-_.])(base|sft|midtrain|pretrain|stage\d*|draft|dflash\d*|dspark|dspine\d*|mtp|lora|adapter|sae|tokenizer|embed(ding)?|rerank(er)?|guard|safety|ocr|tts|asr|research)($|[-_.])'
+orgs:                     # Hugging Face account: maker, spelled as in makers.yaml
+  nvidia: NVIDIA
+  Amazon-FMR: Amazon
+  ibm-granite: IBM
+  google: Google
+  microsoft: Microsoft
+  meta-models: Meta
+  thinkingmachines: Thinking Machines Lab
+  reflection: Reflection AI
+  arcee-ai: Arcee AI
+  poolside: Poolside
+  PrimeIntellect: Prime Intellect
+  perplexity-ai: Perplexity
+  allenai: Allen Institute for AI
+  Zyphra: Zyphra
+  LiquidAI: Liquid AI
+  mistralai: Mistral AI
+  Aleph-Alpha: Aleph Alpha
+  CohereLabs: Cohere
+  Maincode: Maincode
+  upstage: Upstage
+  Qwen: Alibaba (Qwen)
+  deepseek-ai: DeepSeek
+  zai-org: Z.ai (Zhipu)
+  moonshotai: Moonshot AI
+  MiniMaxAI: MiniMax
+  tencent: Tencent
+  XiaomiMiMo: Xiaomi
+  stepfun-ai: StepFun
+  inclusionAI: InclusionAI (Ant Group)
+  baidu: Baidu
+  openbmb: OpenBMB
+  Nanbeige: Nanbeige
+# A page named here is accepted by a person: it skips the "ask" and look-alike checks, and takes this name.
+# Give total_b and active_b (billions of parameters, read from the model card) when the page doesn't state a size.
+names:
+  nvidia/Nemotron-Labs-Cascade-3-30B-A3B: Nemotron Cascade 3 30B-A3B
+  nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16: Nemotron Dory 2.0 4B
+  nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16: Nemotron 3.5 Bolt E2B
+  PrimeIntellect/INTELLECT-4: {name: INTELLECT-4, total_b: 284, active_b: 13}          # sizes from its model card
+  perplexity-ai/hydra-1-flash: {name: Hydra 1 Flash, total_b: 321}                     # size from its model card
+  Aleph-Alpha/Bienenelfe-Mini: {name: Bienenelfe-Mini, total_b: 11.9, active_b: 0.65}   # sizes from its weights files
+  Maincode/Matilda-Quokka-1-40B: Matilda Quokka 1 40B
+# Pages of models the workbook already lists under another name.
+tracked:
+  meta-models/Muse-Glimmer-1.5-30B: Muse Glimmer 1.5
+  mistralai/NemoChonk-Nano-95B-A7B-Preview: "Mistral 5 Nano (preview)"
+  mistralai/NemoChonk-Flash-422B-A24B-Preview: "Mistral 5 Flash (preview)"
