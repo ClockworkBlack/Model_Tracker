@@ -15,9 +15,9 @@ Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tr
 2026-12-21,GPT-6.2 Cyber,OpenAI,Closed,,,0,Not added
 2026-12-21,Claude Sonnet 5.6,Anthropic,Closed,,,4,Already in the tracker
 2026-12-21,Claude Opus 5.6,Anthropic,Closed,,,5,Already in the tracker
-2026-12-20,Nemotron Dory 2.0 4B,NVIDIA,Open,,https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16,0,Added
-2026-12-19,INTELLECT-4,Prime Intellect,Open,284.0,https://huggingface.co/PrimeIntellect/INTELLECT-4,0,Added
-2026-12-18,Nemotron Cascade 3 30B-A3B,NVIDIA,Open,,https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B,0,Added
+2026-12-20,Nemotron Dory 2.0 4B,NVIDIA,Open,,https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16,0,Already in the tracker
+2026-12-19,INTELLECT-4,Prime Intellect,Open,284.0,https://huggingface.co/PrimeIntellect/INTELLECT-4,0,Already in the tracker
+2026-12-18,Nemotron Cascade 3 30B-A3B,NVIDIA,Open,,https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B,0,Already in the tracker
 2026-12-18,Muse Glimmer 1.5 INT4,Meta,Open,30.0,,1,Not added
 2026-12-18,Muse Glimmer 1.5,Meta,Open,30.0,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,6,Already in the tracker
 2026-12-18,Gemini Helium Latest,Google,Closed,,,0,Not added
@@ -39,9 +39,9 @@ Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tr
 2026-12-15,Olmo-Research-Preview-72B-A4B-Base,Allen Institute for AI,Open,,https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base,0,Not added
 2026-12-15,Lyria 4,Google,Closed,,,0,Not added
 2026-12-15,Juice 1,MagicPath,Closed,,,0,Not added
-2026-12-15,Hydra 1 Flash,Perplexity,Open,321.0,https://huggingface.co/perplexity-ai/hydra-1-flash,0,Added
-2026-12-14,granite-switch-4.2-preview,IBM,Open,,https://huggingface.co/ibm-granite/granite-switch-4.2-preview,0,Added
-2026-12-14,Matilda Quokka 1 40B,Maincode,Open,,https://huggingface.co/Maincode/Matilda-Quokka-1-40B,0,Added
+2026-12-15,Hydra 1 Flash,Perplexity,Open,321.0,https://huggingface.co/perplexity-ai/hydra-1-flash,0,Already in the tracker
+2026-12-14,granite-switch-4.2-preview,IBM,Open,,https://huggingface.co/ibm-granite/granite-switch-4.2-preview,0,Already in the tracker
+2026-12-14,Matilda Quokka 1 40B,Maincode,Open,,https://huggingface.co/Maincode/Matilda-Quokka-1-40B,0,Already in the tracker
 2026-12-14,DeepSeek V4.1 Flash 1214,DeepSeek,Open,,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214,4,Already in the tracker
 2026-12-12,scenefields,NVIDIA,Open,,https://huggingface.co/nvidia/scenefields,0,Not added
 2026-12-12,molmoweb2_2B,Allen Institute for AI,Open,,https://huggingface.co/allenai/molmoweb2_2B,0,Not added
@@ -53,9 +53,9 @@ Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tr
 2026-12-11,NV-KERMT-70M-v2-1,NVIDIA,Open,,https://huggingface.co/nvidia/NV-KERMT-70M-v2-1,0,Not added
 2026-12-11,GPT-6.3 Astra,OpenAI,Closed,,,5,Already in the tracker
 2026-12-11,EgoHand-v2-EA,NVIDIA,Open,,https://huggingface.co/nvidia/EgoHand-v2-EA,0,Not added
-2026-12-09,ZAYA1.5-8B-Diffusion,Zyphra,Open,,https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion,0,Added
+2026-12-09,ZAYA1.5-8B-Diffusion,Zyphra,Open,,https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion,0,Already in the tracker
 2026-12-08,Nano Banana 3,Google,Closed,,,0,Not added
-2026-12-08,Nanbeige4.3-3B,Nanbeige,Open,,https://huggingface.co/Nanbeige/Nanbeige4.3-3B,0,Added
+2026-12-08,Nanbeige4.3-3B,Nanbeige,Open,,https://huggingface.co/Nanbeige/Nanbeige4.3-3B,0,Already in the tracker
 2026-12-08,Muse Ember 1.1,Meta,Closed,,,4,Already in the tracker
 2026-12-08,DenseReward,NVIDIA,Open,,https://huggingface.co/nvidia/DenseReward,0,Not added
 2026-12-07,magenta-realtime-3,Google,Open,,https://huggingface.co/google/magenta-realtime-3,0,Not added
@@ -94,7 +94,7 @@ Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tr
 2026-11-30,Kimi Pro Latest,Moonshot AI,Closed,,,0,Not added
 2026-11-30,Gemini Neon Latest,Google,Closed,,,0,Not added
 2026-11-30,Gemini Carbon Latest,Google,Closed,,,0,Not added
-2026-11-30,DR-Tulu2-4B,Allen Institute for AI,Open,,https://huggingface.co/allenai/DR-Tulu2-4B,0,Added
+2026-11-30,DR-Tulu2-4B,Allen Institute for AI,Open,,https://huggingface.co/allenai/DR-Tulu2-4B,0,Already in the tracker
 2026-11-30,Alpamayo2-Edge-Robotics,NVIDIA,Open,,https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics,0,Not added
 2026-11-27,Hy-Embodied-Apexio-1.0,Tencent,Open,,https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0,0,Not added
 2026-11-26,molmoweb2_27B,Allen Institute for AI,Open,,https://huggingface.co/allenai/molmoweb2_27B,0,Not added
@@ -114,7 +114,7 @@ Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tr
 2026-11-24,OmniEVIE-4B,Tencent,Open,,https://huggingface.co/tencent/OmniEVIE-4B,0,Not added
 2026-11-24,Molmo3-4B,Allen Institute for AI,Open,,https://huggingface.co/allenai/Molmo3-4B,0,Not added
 2026-11-24,CodonFM-Encodon-5B-v1,NVIDIA,Open,,https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1,0,Not added
-2026-11-24,Bienenelfe-Mini,Aleph Alpha,Open,11.9,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini,0,Added
+2026-11-24,Bienenelfe-Mini,Aleph Alpha,Open,11.9,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini,0,Already in the tracker
 2026-11-23,granite-docling-v2-2b,IBM,Open,,https://huggingface.co/ibm-granite/granite-docling-v2-2b,0,Not added
 2026-11-23,MiMo-V2.6-Flash-MOPD,Xiaomi,Open,,https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD,0,Not added
 2026-11-23,Halos-Safety-Reasoner,NVIDIA,Open,,https://huggingface.co/nvidia/Halos-Safety-Reasoner,0,Not added
@@ -141,12 +141,12 @@ Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tr
 2026-11-18,WeMM-Ecom-35B-A3B,Tencent,Open,,https://huggingface.co/tencent/WeMM-Ecom-35B-A3B,0,Not added
 2026-11-18,WeMM-Ecom-2B,Tencent,Open,,https://huggingface.co/tencent/WeMM-Ecom-2B,0,Not added
 2026-11-18,TML-d24-varloop-research,Thinking Machines Lab,Open,,https://huggingface.co/thinkingmachines/TML-d24-varloop-research,0,Not added
-2026-11-18,Nemotron 3.5 Bolt E2B,NVIDIA,Open,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16,0,Added
+2026-11-18,Nemotron 3.5 Bolt E2B,NVIDIA,Open,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16,0,Already in the tracker
 2026-11-18,Mistral-Multimodal-Embed-1B,Mistral AI,Open,,https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B,0,Not added
-2026-11-18,MiniCPM5-15B-A2.5B,OpenBMB,Open,,https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B,0,Added
+2026-11-18,MiniCPM5-15B-A2.5B,OpenBMB,Open,,https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B,0,Already in the tracker
 2026-11-18,Gemini 4 Neon,Google,Closed,,,5,Already in the tracker
 2026-11-18,C-RADIOv5-B,NVIDIA,Open,,https://huggingface.co/nvidia/C-RADIOv5-B,0,Not added
-2026-11-18,Aion-1.0-Instruct-2.3B,Microsoft,Open,,https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B,0,Added
+2026-11-18,Aion-1.0-Instruct-2.3B,Microsoft,Open,,https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B,0,Already in the tracker
 2026-11-17,RoboTracker,Allen Institute for AI,Open,,https://huggingface.co/allenai/RoboTracker,0,Not added
 2026-11-17,Iris-Content-Guard,Reflection AI,Open,,https://huggingface.co/reflection/Iris-Content-Guard,0,Not added
 2026-11-17,GPT-6.2 Sol Pro,OpenAI,Closed,,,0,Not added
