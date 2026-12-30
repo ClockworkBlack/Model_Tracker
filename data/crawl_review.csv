@@ -43,4 +43,4 @@ New model,Trinity Large Thinking,2 tests,"open, but no page for its weights was 
 New model,laguna-m.1,2 tests,no release date found under this exact name,https://epoch.ai/data/benchmark_data.zip
 New model,laguna-xs.2,2 tests,no release date found under this exact name,https://epoch.ai/data/benchmark_data.zip
 New on Hugging Face,LingSante-3.1-flash,inclusionAI/LingSante-3.1-flash,its size is not stated; give total_b for its page in watch.yaml,https://huggingface.co/inclusionAI/LingSante-3.1-flash
-"Web development, human preference",DeepSeek-V4-Flash,1581.9333437742066,"Arena lists this apart from 'DeepSeek-V4-Flash Preview', so it may be a later version",https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
+"Web development, human preference",DeepSeek-V4-Flash,1581.8621434009497,"Arena lists this apart from 'DeepSeek-V4-Flash Preview', so it may be a later version",https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset

@@ -325,22 +325,22 @@ Fix real GitHub bugs (maker-published),Inkling,Open,77.6,8,8,,,,Thinking Machine
 Fix real GitHub bugs (maker-published),Kimi K2.5,Open,76.8,9,9,,,,Moonshot AI,2026-01-27,Maker-published,25 Dec 2026,S18,,"SWE-bench Verified, maker-published. Open models only here; see the independent run for closed ones",Higher,% resolved
 Fix real GitHub bugs (maker-published),Qwen3.6-35B-A3B,Open,73.4,11,11,,,,Alibaba (Qwen),2026-04-16,Maker-published,25 Dec 2026,S57,From Alibaba's release materials.,"SWE-bench Verified, maker-published. Open models only here; see the independent run for closed ones",Higher,% resolved
 Fix real GitHub bugs (maker-published),Ornith-1.5-9B,Open,70.6,12,12,,,,Ornith AI (DeepReinforce),2026-08-19,Maker-published,25 Dec 2026,S36,,"SWE-bench Verified, maker-published. Open models only here; see the independent run for closed ones",Higher,% resolved
-"Web development, human preference",GPT-6.3 Astra,Closed,1936.1,1,,,,Max,OpenAI,2026-12-11,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Claude Opus 5.5,Closed,1820.5,3,,,,Max,Anthropic,2026-09-22,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Claude Fable 5.2,Closed,1815.9,4,,,,Xhigh,Anthropic,2026-11-09,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",GPT-6.3 Astra,Closed,1932.9,1,,,,Max,OpenAI,2026-12-11,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Claude Opus 5.5,Closed,1820.8,3,,,,Max,Anthropic,2026-09-22,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Claude Fable 5.2,Closed,1815.7,4,,,,Xhigh,Anthropic,2026-11-09,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",GPT-6.2 Astra,Closed,1778.4,5,,,,Max,OpenAI,2026-11-17,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Kimi K3.2 Flash,Open,1773.4,6,1,,,Max,Moonshot AI,2026-12-22,Human votes: Arena,28 Dec 2026,S118,Added from a 22 Dec reading. Weights pending.,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Claude Sonnet 5.5,Closed,1769.6,7,,,,Xhigh,Anthropic,2026-09-28,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Kimi K3.2 Flash,Open,1771.5,6,1,,,Max,Moonshot AI,2026-12-22,Human votes: Arena,29 Dec 2026,S118,Added from a 22 Dec reading. Weights pending.,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Claude Sonnet 5.5,Closed,1769.4,7,,,,Xhigh,Anthropic,2026-09-28,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",GPT-6 Astra,Closed,1765.8,8,,,,Max,OpenAI,2026-09-03,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Gemini 4 Carbon,Closed,1758.7,10,,,,High,Google,2026-11-10,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Gemini 4 Neon,Closed,1760.8,9,,,,Xhigh,Google,2026-11-18,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",GPT-6.2 Sol,Closed,1756.2,11,,,,Max,OpenAI,2026-11-17,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",GPT-6.1 Sol,Closed,1750,13,,,,Max,OpenAI,2026-09-29,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Claude Fable 5.1,Closed,1740.9,14,,,,Max,Anthropic,2026-09-01,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Qwen4-Max,Closed,1734.9,15,,,,Xhigh,Alibaba (Qwen),2026-11-16,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",MiniMax M4,Open,1734.8,16,2,,,,MiniMax,2026-12-03,Human votes: Arena,28 Dec 2026,S118,Weights pending.,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Muse Wonder Full,Closed,1722,17,,,,Max,Meta,2026-10-12,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Mistral 5 Nano (preview),Open,1604.9,48,21,,,Max,"Mistral AI, with NVIDIA",2026-12-17,Human votes: Arena,28 Dec 2026,S118,Added from a 21 Dec reading.,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Gemini 4 Carbon,Closed,1757.9,10,,,,High,Google,2026-11-10,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Gemini 4 Neon,Closed,1759.9,9,,,,Xhigh,Google,2026-11-18,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",GPT-6.2 Sol,Closed,1756,11,,,,Max,OpenAI,2026-11-17,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",GPT-6.1 Sol,Closed,1750.2,13,,,,Max,OpenAI,2026-09-29,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Claude Fable 5.1,Closed,1740.2,14,,,,Max,Anthropic,2026-09-01,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Qwen4-Max,Closed,1733.7,16,,,,Xhigh,Alibaba (Qwen),2026-11-16,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",MiniMax M4,Open,1734.6,15,2,,,,MiniMax,2026-12-03,Human votes: Arena,29 Dec 2026,S118,Weights pending.,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Muse Wonder Full,Closed,1721.6,17,,,,Max,Meta,2026-10-12,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Mistral 5 Nano (preview),Open,1606.6,48,21,,,Max,"Mistral AI, with NVIDIA",2026-12-17,Human votes: Arena,29 Dec 2026,S118,Added from a 21 Dec reading.,Code Arena: WebDev,Higher,Arena score
 "Agentic tasks, human preference",Claude Fable 5.2,Closed,1440.9,1,,,,Max,Anthropic,2026-11-09,Human votes: Arena,28 Dec 2026,S118,,Agent Arena Index,Higher,Arena score
 "Agentic tasks, human preference",Claude Opus 5.5,Closed,1383.4,3,,,,Max,Anthropic,2026-09-22,Human votes: Arena,28 Dec 2026,S118,,Agent Arena Index,Higher,Arena score
 "Agentic tasks, human preference",Gemini 4 Neon,Closed,1336.4,6,,,,Xhigh,Google,2026-11-18,Human votes: Arena,28 Dec 2026,S118,Preliminary score.,Agent Arena Index,Higher,Arena score
@@ -965,96 +965,96 @@ Overall intelligence (composite),Muse Glimmer 1.0,Open,6,44,24,,,,Meta,2026-08-1
 "General chat, human preference",Qwen3.8-Max,Open,1484.7,26,2,,,,Alibaba (Qwen),2026-08-12,Human votes: Arena,28 Dec 2026,S118,,LMArena Text,Higher,Arena score
 "General chat, human preference",Solar Pro 4,Closed,1386.9,98,,,,,Upstage,2026-08-10,Human votes: Arena,24 Dec 2026,S118,,LMArena Text,Higher,Arena score
 "General chat, human preference",Step 5 Preview,Closed,1448.4,66,,,,,StepFun,2026-09-20,Human votes: Arena,28 Dec 2026,S118,,LMArena Text,Higher,Arena score
-"Web development, human preference",Amazon Ergo 1.0,Open,1612.3,45,18,,,,Amazon,2026-12-01,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Amazon Ergo 1.0,Open,1613,45,18,,,,Amazon,2026-12-01,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",Beam 1.0,Open,1438.5,83,38,,,,Reflection AI,2026-10-16,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Claude Fable 5,Closed,1625.3,42,,,,High,Anthropic,2026-06-09,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Claude Fable 5,Closed,1625.5,42,,,,High,Anthropic,2026-06-09,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",Claude Haiku 5.5,Closed,1593.3,49,,,,High,Anthropic,2026-10-07,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Claude Opus 4.6,Closed,1546.7,65,,,,High,Anthropic,2026-02-05,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Claude Opus 4.7,Closed,1557.7,62,,,,High,Anthropic,2026-04-16,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Claude Opus 4.8,Closed,1555.9,63,,,,High,Anthropic,2026-05-28,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Claude Opus 5,Closed,1691.9,22,,,,Max,Anthropic,2026-07-24,Human votes: Arena,23 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Claude Opus 5.6,Closed,1861.2,2,,,,High,Anthropic,2026-12-21,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Claude Opus 4.6,Closed,1546.9,65,,,,High,Anthropic,2026-02-05,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Claude Opus 4.7,Closed,1557.5,62,,,,High,Anthropic,2026-04-16,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Claude Opus 4.8,Closed,1555.7,63,,,,High,Anthropic,2026-05-28,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Claude Opus 5,Closed,1691.8,22,,,,Max,Anthropic,2026-07-24,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Claude Opus 5.6,Closed,1913.8,2,,,,Max,Anthropic,2026-12-21,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",Claude Sonnet 4.6,Closed,1522.3,70,,,,,Anthropic,2026-02-17,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Claude Sonnet 5,Closed,1540.2,67,,,,High,Anthropic,2026-06-30,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",DeepSeek V4.1 Flash 1017,Open,1657.3,30,9,,,Max,DeepSeek,2026-10-17,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",DeepSeek V4.1 Flash 1214,Open,1694.5,19,3,,,Max,DeepSeek,2026-12-14,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",DeepSeek V4 Flash,Open,1430.8,89,42,,,High,DeepSeek,2026-04-24,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",DeepSeek V4 Pro,Open,1448.8,81,37,,,,DeepSeek,2026-04-24,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",DeepSeek V4 Pro 0813,Open,1581.8,56,25,,,,DeepSeek,2026-08-13,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Claude Sonnet 5,Closed,1540.3,67,,,,High,Anthropic,2026-06-30,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",DeepSeek V4.1 Flash 1017,Open,1657,29,8,,,Max,DeepSeek,2026-10-17,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",DeepSeek V4.1 Flash 1214,Open,1695.5,19,3,,,Max,DeepSeek,2026-12-14,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",DeepSeek V4 Flash,Open,1430.9,89,42,,,High,DeepSeek,2026-04-24,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",DeepSeek V4 Pro,Open,1449,81,37,,,,DeepSeek,2026-04-24,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",DeepSeek V4 Pro 0813,Open,1581.9,56,25,,,,DeepSeek,2026-08-13,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",Gemini 3.1 Pro Preview,Closed,1446.7,82,,,,,Google,2026-02-19,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",Gemini 3.5 Flash,Closed,1499.6,75,,,,High,Google,2026-05-19,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",Gemini 3.5 Flash-Lite,Closed,1435.3,86,,,,,Google,2026-07-21,Human votes: Arena,23 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Gemini 3.6 Flash,Closed,1537.8,68,,,,High,Google,2026-07-21,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Gemini 3.7 Flash,Closed,1589.4,52,,,,High,Google,2026-08-13,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Gemini 3.8 Flash,Closed,1585.1,53,,,,High,Google,2026-09-02,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Gemini 3.6 Flash,Closed,1537.9,68,,,,High,Google,2026-07-21,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Gemini 3.7 Flash,Closed,1589.3,51,,,,High,Google,2026-08-13,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Gemini 3.8 Flash,Closed,1585.2,53,,,,High,Google,2026-09-02,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",Gemini 4 Argon,Closed,1684.1,23,,,,High,Google,2026-09-30,Human votes: Arena,23 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Gemini 4 Hydrogen,Closed,1697.2,18,,,,Xhigh,Google,2026-11-12,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Gemini Helium,Closed,1754.5,12,,,,Xhigh,Google,2026-12-18,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Gemini 4 Hydrogen,Closed,1698,18,,,,Xhigh,Google,2026-11-12,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Gemini Helium,Closed,1754.4,12,,,,Xhigh,Google,2026-12-18,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",Gemma 4 26B-A4B,Open,1356.9,103,52,,,,Google,2026-04-02,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",Gemma 4 31B,Open,1370.8,98,49,,,,Google,2026-04-02,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",GLM-5,Open,1435,87,41,,,,Z.ai (Zhipu),2026-02-11,Human votes: Arena,23 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",GLM-5.1,Open,1509,72,31,,,,Z.ai (Zhipu),2026-04-01,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",GLM-5.2,Open,1608.2,47,20,,,Max,Z.ai (Zhipu),2026-06-16,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",GLM-5.3,Open,1620.2,43,17,,,Max,Z.ai (Zhipu),2026-08-27,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",GLM-5.3-Flash,Open,1612.2,46,19,,,,Z.ai (Zhipu),2026-08-27,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",GLM-5.4,Open,1694.1,20,4,,,Max,Z.ai (Zhipu),2026-12-23,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",GPT-5.4,Closed,1398.6,94,,,,,OpenAI,2026-03-05,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",GPT-5.4 Mini,Closed,1398.1,96,,,,High,OpenAI,2026-03-17,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",GPT-6.1 Terra,Closed,1693.8,21,,,,Max,OpenAI,2026-10-26,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",GPT-6 Luna,Closed,1580.9,58,,,,Max,OpenAI,2026-09-22,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",GLM-5.1,Open,1508.9,72,31,,,,Z.ai (Zhipu),2026-04-01,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",GLM-5.2,Open,1608.1,47,20,,,Max,Z.ai (Zhipu),2026-06-16,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",GLM-5.3,Open,1619.9,43,17,,,Max,Z.ai (Zhipu),2026-08-27,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",GLM-5.3-Flash,Open,1612.1,46,19,,,,Z.ai (Zhipu),2026-08-27,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",GLM-5.4,Open,1693.3,21,4,,,Max,Z.ai (Zhipu),2026-12-23,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",GPT-5.4,Closed,1398.6,95,,,,,OpenAI,2026-03-05,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",GPT-5.4 Mini,Closed,1398,96,,,,High,OpenAI,2026-03-17,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",GPT-6.1 Terra,Closed,1694,20,,,,Max,OpenAI,2026-10-26,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",GPT-6 Luna,Closed,1580.7,58,,,,Max,OpenAI,2026-09-22,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",GPT-6 Sol,Closed,1673.9,25,,,,Max,OpenAI,2026-09-22,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Grok 4.3,Closed,1357.4,102,,,,,SpaceXAI,2026-04-30,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Grok 4.5,Closed,1552.8,64,,,,,SpaceXAI,2026-07-08,Human votes: Arena,23 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Grok 4.6,Closed,1618.7,44,,,,High,SpaceXAI,2026-08-12,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Grok 4.7,Closed,1641.4,35,,,,Xhigh,SpaceXAI,2026-09-21,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Hunyuan Hy3,Open,1508.4,74,33,,,,Tencent,2026-07-01,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Inkling,Open,1414.7,90,43,,,,Thinking Machines Lab,2026-07-15,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Inkling 2 Mini,Open,1560.8,61,29,,,,Thinking Machines Lab,2026-11-20,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Grok 4.3,Closed,1357.5,102,,,,,SpaceXAI,2026-04-30,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Grok 4.5,Closed,1552.7,64,,,,,SpaceXAI,2026-07-08,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Grok 4.6,Closed,1618.5,44,,,,High,SpaceXAI,2026-08-12,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Grok 4.7,Closed,1641.2,35,,,,Xhigh,SpaceXAI,2026-09-21,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Hunyuan Hy3,Open,1508.3,74,33,,,,Tencent,2026-07-01,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Inkling,Open,1414.6,90,43,,,,Thinking Machines Lab,2026-07-15,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Inkling 2 Mini,Open,1561.3,61,29,,,,Thinking Machines Lab,2026-11-20,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",Inkling 2 Small,Open,1639.5,36,11,,,,Thinking Machines Lab,2026-11-12,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Inkling Small,Open,1407.7,92,45,,,,Thinking Machines Lab,2026-07-30,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Kimi K2.5,Open,1436.4,85,40,,,Thinking,Moonshot AI,2026-01-27,Human votes: Arena,23 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Inkling Small,Open,1407.6,92,45,,,,Thinking Machines Lab,2026-07-30,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Kimi K2.5,Open,1436.5,85,40,,,Thinking,Moonshot AI,2026-01-27,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",Kimi K2.6,Open,1508.7,73,32,,,,Moonshot AI,2026-04-20,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Kimi K2.7 Code,Open,1474.8,79,36,,,,Moonshot AI,2026-06-12,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Kimi K3,Open,1658.5,28,7,,,Max,Moonshot AI,2026-07-27,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Kimi K3.1 Pro,Open,1682.7,24,5,,,Max,Moonshot AI,2026-11-02,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Mercury 2,Closed,1169.2,108,,,,,Inception,2026-02-20,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",MiMo-V2.5,Open,1438.4,84,39,,,,Xiaomi,2026-04-20,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Kimi K2.7 Code,Open,1474.6,79,36,,,,Moonshot AI,2026-06-12,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Kimi K3,Open,1658.7,28,7,,,Max,Moonshot AI,2026-07-27,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Kimi K3.1 Pro,Open,1681.8,24,5,,,Max,Moonshot AI,2026-11-02,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Mercury 2,Closed,1169.1,108,,,,,Inception,2026-02-20,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",MiMo-V2.5,Open,1438.3,84,39,,,,Xiaomi,2026-04-20,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",MiMo-V2.5-Pro,Open,1479.2,78,35,,,,Xiaomi,2026-04-20,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",MiMo-V2.6-Flash-RL,Open,1635.7,37,12,,,,Xiaomi,2026-09-22,Human votes: Arena,23 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",MiMo-V2.6-Pro-RL,Open,1626.6,41,16,,,,Xiaomi,2026-09-22,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",MiMo-V2-Pro,Closed,1434.7,88,,,,,Xiaomi,2026-03-18,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",MiniMax M2.5,Open,1386.2,97,48,,,,MiniMax,2026-02-01,Human votes: Arena,23 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",MiniMax M2.7,Open,1398.6,94,47,,,,MiniMax,2026-03-01,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",MiMo-V2.6-Flash-RL,Open,1635.5,37,12,,,,Xiaomi,2026-09-22,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",MiMo-V2.6-Pro-RL,Open,1626.9,41,16,,,,Xiaomi,2026-09-22,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",MiMo-V2-Pro,Closed,1434.6,88,,,,,Xiaomi,2026-03-18,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",MiniMax M2.5,Open,1386.3,97,48,,,,MiniMax,2026-02-01,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",MiniMax M2.7,Open,1398.7,94,47,,,,MiniMax,2026-03-01,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",MiniMax M3,Open,1484.4,76,34,,,,MiniMax,2026-06-12,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",MiniMax M3.1-Flash,Open,1581.8,56,25,,,,MiniMax,2026-10-23,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Mistral 5 Flash (preview),Open,1657.9,29,8,,,Max,"Mistral AI, with NVIDIA",2026-12-17,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Mistral Large 4,Open,1574.7,59,27,,,,Mistral AI,2026-10-29,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Mistral Medium 3.5,Open,1263,105,54,,,,Mistral AI,2026-04-28,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Muse Ember 1.1,Closed,1655.2,31,,,,Max,Meta,2026-12-08,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Muse Glimmer 1.0,Open,1352,104,53,,,,Meta,2026-08-10,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Muse Spark 1.1,Closed,1541.4,66,,,,,Meta,2026-07-09,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Muse Spark 1.2,Closed,1533.7,69,,,,Xhigh,Meta,2026-08-05,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Muse Spark 1.3,Closed,1652.2,32,,,,Max,Meta,2026-09-02,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Muse Spark Open,Open,1521.9,71,30,,,Max,Meta,2026-10-15,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Muse Wonder,Closed,1642.3,34,,,,Max,Meta,2026-10-12,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Nemotron 3.5 Super VL,Open,1408.9,91,44,,,,NVIDIA,2026-10-15,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Qwen3.5-122B-A10B,Open,1360.5,100,50,,,,Alibaba (Qwen),2026-02-24,Human votes: Arena,23 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Qwen3.5-27B,Open,1358,101,51,,,,Alibaba (Qwen),2026-02-24,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",MiniMax M3.1-Flash,Open,1581.8,57,26,,,,MiniMax,2026-10-23,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Mistral 5 Flash (preview),Open,1655.9,30,9,,,Max,"Mistral AI, with NVIDIA",2026-12-17,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Mistral Large 4,Open,1574.5,59,27,,,,Mistral AI,2026-10-29,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Mistral Medium 3.5,Open,1262.9,105,54,,,,Mistral AI,2026-04-28,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Muse Ember 1.1,Closed,1655.7,31,,,,Max,Meta,2026-12-08,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Muse Glimmer 1.0,Open,1351.8,104,53,,,,Meta,2026-08-10,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Muse Spark 1.1,Closed,1541.3,66,,,,,Meta,2026-07-09,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Muse Spark 1.2,Closed,1533.5,69,,,,Xhigh,Meta,2026-08-05,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Muse Spark 1.3,Closed,1651.7,32,,,,Max,Meta,2026-09-02,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Muse Spark Open,Open,1520.1,71,30,,,Max,Meta,2026-10-15,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Muse Wonder,Closed,1642.4,34,,,,Max,Meta,2026-10-12,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Nemotron 3.5 Super VL,Open,1408.6,91,44,,,,NVIDIA,2026-10-15,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Qwen3.5-122B-A10B,Open,1360.6,100,50,,,,Alibaba (Qwen),2026-02-24,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Qwen3.5-27B,Open,1357.9,101,51,,,,Alibaba (Qwen),2026-02-24,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",Qwen3.5-35B-A3B,Open,1252.7,106,55,,,,Alibaba (Qwen),2026-02-24,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",Qwen3.5-397B-A17B,Open,1400.3,93,46,,,,Alibaba (Qwen),2026-02-16,Human votes: Arena,23 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Qwen3.5-Flash,Closed,1242.5,107,,,,,Alibaba (Qwen),2026-02-25,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Qwen 3.6 Max (Preview),Closed,1481.5,77,,,,,Alibaba (Qwen),2026-04-20,Human votes: Arena,23 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Qwen3.6-Plus,Closed,1462.5,80,,,,,Alibaba (Qwen),2026-04-02,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Qwen3.8 27B,Open,1590.8,50,22,,,,Alibaba (Qwen),2026-08-14,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Qwen3.8-Flash-Next,Open,1627.9,40,15,,,,Alibaba (Qwen),2026-08-26,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Qwen3.8-Max,Open,1670.7,26,6,,,,Alibaba (Qwen),2026-08-12,Human votes: Arena,23 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Qwen3.8 Max (0902),Closed,1668,27,,,,,Alibaba (Qwen),2026-09-01,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Qwen4-35B-A3B,Open,1564.3,60,28,,,,Alibaba (Qwen),2026-12-04,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Qwen3.5-Flash,Closed,1242.7,107,,,,,Alibaba (Qwen),2026-02-25,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Qwen 3.6 Max (Preview),Closed,1481.7,77,,,,,Alibaba (Qwen),2026-04-20,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Qwen3.6-Plus,Closed,1462.3,80,,,,,Alibaba (Qwen),2026-04-02,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Qwen3.8 27B,Open,1590.7,50,22,,,,Alibaba (Qwen),2026-08-14,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Qwen3.8-Flash-Next,Open,1628,40,15,,,,Alibaba (Qwen),2026-08-26,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Qwen3.8-Max,Open,1670.5,26,6,,,,Alibaba (Qwen),2026-08-12,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Qwen3.8 Max (0902),Closed,1668.1,27,,,,,Alibaba (Qwen),2026-09-01,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Qwen4-35B-A3B,Open,1563.6,60,28,,,,Alibaba (Qwen),2026-12-04,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",Solar Pro 4,Closed,1370.1,99,,,,,Upstage,2026-08-10,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Step 5 Preview,Closed,1582.3,55,,,,High,StepFun,2026-09-20,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Step 5 Preview,Closed,1582.7,55,,,,High,StepFun,2026-09-20,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 "Web development, human preference",Tencent Hy4,Open,1651.3,33,10,,,,Tencent,2026-11-20,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Tencent Hy4 Flash,Open,1583.8,54,24,,,,Tencent,2026-11-19,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Tencent Hy4 preview,Open,1630.7,39,14,,,,Tencent,2026-08-28,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Tencent Hy4 Flash,Open,1584.8,54,24,,,,Tencent,2026-11-19,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Tencent Hy4 preview,Open,1630.6,39,14,,,,Tencent,2026-08-28,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 Broad capability (Epoch),Amazon Ergo 1.0,Open,157.2,46,11,,,,Amazon,2026-12-01,Independent: Epoch AI,28 Dec 2026,S119,,Epoch Capabilities Index,Higher,ECI points
 Broad capability (Epoch),Beam 1.0,Open,151.1,74,23,,,,Reflection AI,2026-10-16,Independent: Epoch AI,29 Dec 2026,S119,,Epoch Capabilities Index,Higher,ECI points
 Broad capability (Epoch),Claude Fable 5,Closed,163.8,21,,,,,Anthropic,2026-06-09,Independent: Epoch AI,29 Dec 2026,S119,,Epoch Capabilities Index,Higher,ECI points
@@ -1184,8 +1184,8 @@ Cybersecurity,DeepSeek V4.1 Flash,Open,41,14,10,,,,DeepSeek,2026-09-10,Independe
 Overall intelligence (composite),DeepSeek V4.1 Flash,Open,25,36,17,,,,DeepSeek,2026-09-10,Independent: Artificial Analysis,29 Dec 2026,S117,,Artificial Analysis Intelligence Index v5.1.1,Higher,"Index, 0 to 100"
 "Agentic tasks, human preference",Muse Glimmer 1.5,Open,1024.7,59,25,,,Xhigh,Meta,2026-12-18,Human votes: Arena,28 Dec 2026,S118,,Agent Arena Index,Higher,Arena score
 "General chat, human preference",Muse Glimmer 1.5,Open,1449.7,64,19,,,Xhigh,Meta,2026-12-18,Human votes: Arena,28 Dec 2026,S118,,LMArena Text,Higher,Arena score
-"Web development, human preference",Muse Glimmer 1.5,Open,1589.6,51,23,,,Xhigh,Meta,2026-12-18,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
-"Web development, human preference",Tencent Hy4.1 Flash,Open,1632.2,38,13,,,High,Tencent,2026-12-24,Human votes: Arena,28 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Muse Glimmer 1.5,Open,1589.1,52,23,,,Xhigh,Meta,2026-12-18,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
+"Web development, human preference",Tencent Hy4.1 Flash,Open,1632.3,38,13,,,High,Tencent,2026-12-24,Human votes: Arena,29 Dec 2026,S118,,Code Arena: WebDev,Higher,Arena score
 Broad capability (Epoch),DeepSeek V4.1 Flash 1214,Open,160.3,27,3,,,,DeepSeek,2026-12-14,Independent: Epoch AI,29 Dec 2026,S119,,Epoch Capabilities Index,Higher,ECI points
 Broad capability (Epoch),MiMo-V2.6-Pro-RL,Open,158.2,39,8,,,,Xiaomi,2026-09-22,Independent: Epoch AI,29 Dec 2026,S119,,Epoch Capabilities Index,Higher,ECI points
 Fix real GitHub bugs (maker-published),Nemotron Cascade 3 30B-A3B,Open,75.7,10,10,,,,NVIDIA,2026-12-18,Maker-published,29 Dec 2026,S122,"From NVIDIA's model card, run with mini-swe-agent.","SWE-bench Verified, maker-published. Open models only here; see the independent run for closed ones",Higher,% resolved

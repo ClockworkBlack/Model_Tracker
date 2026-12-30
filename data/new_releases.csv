@@ -1,4 +1,5 @@
 Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tracker?
+2026-12-30,LLaDA3.0-Air-Preview,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview,0,Not added
 2026-12-28,MiniCPM-o-5_5,OpenBMB,Open,,https://huggingface.co/openbmb/MiniCPM-o-5_5,0,Not added
 2026-12-28,LLaDA3.0-Live,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/LLaDA3.0-Live,0,Not added
 2026-12-28,DT-OCR-1.0,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/DT-OCR-1.0,0,Not added
@@ -8,6 +9,7 @@ Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tr
 2026-12-23,MergeBench-VL,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/MergeBench-VL,0,Not added
 2026-12-22,LingSante-Pulse-RefineICL-2,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2,0,Not added
 2026-12-22,Kimi K3.2 Flash,Moonshot AI,Closed,,,4,Already in the tracker
+2026-12-22,Joi-C1-Avatar,Tencent,Open,,https://huggingface.co/tencent/Joi-C1-Avatar,0,Not added
 2026-12-22,Agent-Venus-35BA3B,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/Agent-Venus-35BA3B,0,Not added
 2026-12-22,Agent-Venus-125BA6B,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/Agent-Venus-125BA6B,0,Not added
 2026-12-21,TML-d24-reward-seeker-research,Thinking Machines Lab,Open,,https://huggingface.co/thinkingmachines/TML-d24-reward-seeker-research,0,Not added
@@ -31,6 +33,7 @@ Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tr
 2026-12-17,Mistral 5 Nano (preview),Mistral AI,Open,95.2,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview,6,Already in the tracker
 2026-12-17,Mistral 5 Flash (preview),Mistral AI,Open,422.1,https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview,6,Already in the tracker
 2026-12-17,GroovaScore,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/GroovaScore,0,Not added
+2026-12-17,GroovaMusic,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/GroovaMusic,0,Not added
 2026-12-16,gnm-expression-mapper-v4,Google,Open,,https://huggingface.co/google/gnm-expression-mapper-v4,0,Not added
 2026-12-16,gmr-v4,Google,Open,,https://huggingface.co/google/gmr-v4,0,Not added
 2026-12-16,glr-v4,Google,Open,,https://huggingface.co/google/glr-v4,0,Not added
@@ -140,7 +143,6 @@ Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tr
 2026-11-18,WeMM-Ecom-9B,Tencent,Open,,https://huggingface.co/tencent/WeMM-Ecom-9B,0,Not added
 2026-11-18,WeMM-Ecom-4B,Tencent,Open,,https://huggingface.co/tencent/WeMM-Ecom-4B,0,Not added
 2026-11-18,WeMM-Ecom-35B-A3B,Tencent,Open,,https://huggingface.co/tencent/WeMM-Ecom-35B-A3B,0,Not added
-2026-11-18,WeMM-Ecom-2B,Tencent,Open,,https://huggingface.co/tencent/WeMM-Ecom-2B,0,Not added
 2026-11-18,TML-d24-varloop-research,Thinking Machines Lab,Open,,https://huggingface.co/thinkingmachines/TML-d24-varloop-research,0,Not added
 2026-11-18,Nemotron 3.5 Bolt E2B,NVIDIA,Open,,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16,0,Already in the tracker
 2026-11-18,Mistral-Multimodal-Embed-1B,Mistral AI,Open,,https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B,0,Not added

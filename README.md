@@ -54,7 +54,7 @@ The score is in brackets, followed by the model's rank among all models on that 
 | Long software-engineering tasks | Claude Opus 5.5 (72.3, no. 1) | DeepSeek V4.1 Flash (71.7, no. 4) |
 | Terminal and command-line agent | Claude Opus 5.6 (73.2, no. 1) | Kimi K3.1 Pro (68.2, no. 2) |
 | Fix real GitHub bugs (maker-published) | No score found | Ornith-1.5-397B (86, no. 1) |
-| Web development, human preference | GPT-6.3 Astra (1936.1, no. 1) | Kimi K3.2 Flash (1773.4, no. 6) |
+| Web development, human preference | GPT-6.3 Astra (1932.9, no. 1) | Kimi K3.2 Flash (1771.5, no. 6) |
 | Agentic tasks, human preference | Claude Fable 5.2 (1440.9, no. 1) | Kimi K3.2 Flash (1224.5, no. 17) |
 | General chat, human preference | GPT-6.3 Astra (1550.8, no. 1) | Kimi K3 (1487.6, no. 23) |
 | Computer use (desktop control) | Claude Fable 5.2 (89.3, no. 1) | MiniMax M4 (80, no. 3) |
