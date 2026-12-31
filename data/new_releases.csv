@@ -1,8 +1,10 @@
 Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tracker?
 2026-12-30,LLaDA3.0-Air-Preview,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview,0,Not added
+2026-12-29,SingGuard-RSI-4B,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/SingGuard-RSI-4B,0,Not added
 2026-12-28,MiniCPM-o-5_5,OpenBMB,Open,,https://huggingface.co/openbmb/MiniCPM-o-5_5,0,Not added
 2026-12-28,LLaDA3.0-Live,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/LLaDA3.0-Live,0,Not added
 2026-12-28,DT-OCR-1.0,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/DT-OCR-1.0,0,Not added
+2026-12-27,MoGe-4D,Microsoft,Open,,https://huggingface.co/microsoft/MoGe-4D,0,Not added
 2026-12-27,Duo-1.2-distill,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/Duo-1.2-distill,0,Not added
 2026-12-24,Tencent Hy4.1 Flash,Tencent,Open,,https://huggingface.co/tencent/Hy4.1-flash,1,Already in the tracker
 2026-12-24,Ling 3.3 Flash,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/Ling-3.3-flash,0,Already in the tracker
@@ -138,6 +140,7 @@ Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tr
 2026-11-20,Inkling 2 Mini,Thinking Machines Lab,Open,26.4,https://huggingface.co/thinkingmachines/Inkling-2-Mini,6,Already in the tracker
 2026-11-20,Alpamayo2-Edge-DFlash2,NVIDIA,Open,,https://huggingface.co/nvidia/Alpamayo2-Edge-DFlash2,0,Not added
 2026-11-19,LingSante-3.1-flash,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/LingSante-3.1-flash,0,Not added
+2026-11-19,Ling-3.1-flash-1019-singprobe,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/Ling-3.1-flash-1019-singprobe,0,Not added
 2026-11-19,DeepSeek-V4.1-Flash-1017-singprobe,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/DeepSeek-V4.1-Flash-1017-singprobe,0,Not added
 2026-11-19,ACE2.5-ERA5,Allen Institute for AI,Open,,https://huggingface.co/allenai/ACE2.5-ERA5,0,Not added
 2026-11-18,WeMM-Ecom-9B,Tencent,Open,,https://huggingface.co/tencent/WeMM-Ecom-9B,0,Not added
@@ -160,12 +163,6 @@ Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tr
 2026-11-16,ZAC-1,Zyphra,Open,,https://huggingface.co/Zyphra/ZAC-1-hf,0,Not added
 2026-11-16,Tencent Hy4 Flash,Tencent,Open,,https://huggingface.co/tencent/Hy4-flash,3,Already in the tracker
 2026-11-16,Qwen4-Max,Alibaba (Qwen),Closed,,,4,Already in the tracker
-2026-11-15,olmicro-810m-base,Allen Institute for AI,Open,,https://huggingface.co/allenai/olmicro-810m-base,0,Not added
-2026-11-15,olmicro-450m-base,Allen Institute for AI,Open,,https://huggingface.co/allenai/olmicro-450m-base,0,Not added
-2026-11-15,olmicro-275m-base,Allen Institute for AI,Open,,https://huggingface.co/allenai/olmicro-275m-base,0,Not added
-2026-11-15,olmicro-2.7b-base,Allen Institute for AI,Open,,https://huggingface.co/allenai/olmicro-2.7b-base,0,Not added
-2026-11-15,olmicro-1.4b-base,Allen Institute for AI,Open,,https://huggingface.co/allenai/olmicro-1.4b-base,0,Not added
-2026-11-15,RobotDLSS,Allen Institute for AI,Open,,https://huggingface.co/allenai/RobotDLSS,0,Not added
 2026-11-13,Ling 3.2 Flash,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/Ling-3.2-flash,1,Already in the tracker
 2026-11-12,Gemini 4 Hydrogen,Google,Closed,,,5,Already in the tracker
 2026-11-10,Gemini 4 Carbon,Google,Closed,,,5,Already in the tracker
