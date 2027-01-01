@@ -1,4 +1,8 @@
 Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tracker?
+2027-01-01,River-1 Base,River,Open,,https://huggingface.co/riverai-org/River-1-Base,0,Not added
+2027-01-01,Neo-Lite-Base,Arcee AI,Open,,https://huggingface.co/arcee-ai/Neo-Lite-Base,0,Not added
+2027-01-01,Neo-Flash-Base,Arcee AI,Open,,https://huggingface.co/arcee-ai/Neo-Flash-Base,0,Not added
+2026-12-31,Grok 5,SpaceXAI,Closed,1800.0,,0,Not added
 2026-12-30,LLaDA3.0-Air-Preview,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview,0,Not added
 2026-12-29,SingGuard-RSI-4B,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/SingGuard-RSI-4B,0,Not added
 2026-12-28,MiniCPM-o-5_5,OpenBMB,Open,,https://huggingface.co/openbmb/MiniCPM-o-5_5,0,Not added
@@ -8,6 +12,7 @@ Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tr
 2026-12-27,Duo-1.2-distill,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/Duo-1.2-distill,0,Not added
 2026-12-24,Tencent Hy4.1 Flash,Tencent,Open,,https://huggingface.co/tencent/Hy4.1-flash,1,Already in the tracker
 2026-12-24,Ling 3.3 Flash,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/Ling-3.3-flash,0,Already in the tracker
+2026-12-23,Realtime-Venus-Omni-1.5,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/Realtime-Venus-Omni-1.5,0,Not added
 2026-12-23,MergeBench-VL,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/MergeBench-VL,0,Not added
 2026-12-22,LingSante-Pulse-RefineICL-2,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2,0,Not added
 2026-12-22,Kimi K3.2 Flash,Moonshot AI,Closed,,,4,Already in the tracker
@@ -88,12 +93,14 @@ Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tr
 2026-12-02,vernier,Allen Institute for AI,Open,,https://huggingface.co/allenai/vernier,0,Not added
 2026-12-02,asenavln-4b,NVIDIA,Open,,https://huggingface.co/nvidia/asenavln-4b,0,Not added
 2026-12-02,Molmo3-8B,Allen Institute for AI,Open,,https://huggingface.co/allenai/Molmo3-8B,0,Not added
+2026-12-02,ASTER,NVIDIA,Open,,https://huggingface.co/nvidia/ASTER,0,Not added
 2026-12-01,medgemma-2-E4B-it,Google,Open,,https://huggingface.co/google/medgemma-2-E4B-it,0,Not added
 2026-12-01,medgemma-2-26B-A4B-it,Google,Open,,https://huggingface.co/google/medgemma-2-26B-A4B-it,0,Not added
 2026-12-01,SingVL_S1_27B,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/SingVL_S1_27B,0,Not added
 2026-12-01,Amazon Ergo 1.0,Amazon,Open,1100.0,https://huggingface.co/Amazon-FMR/Ergo,4,Already in the tracker
 2026-11-30,molmoweb2_9B,Allen Institute for AI,Open,,https://huggingface.co/allenai/molmoweb2_9B,0,Not added
 2026-11-30,molmoweb2_4B,Allen Institute for AI,Open,,https://huggingface.co/allenai/molmoweb2_4B,0,Not added
+2026-11-30,ZwZ2-27B-Qwen3.8,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8,0,Not added
 2026-11-30,Tencent-Yuanbao-Reranker-v1.5-2B,Tencent,Open,,https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B,0,Not added
 2026-11-30,Tencent-Yuanbao-Reranker-v1.5-0.4B,Tencent,Open,,https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B,0,Not added
 2026-11-30,Step 5,StepFun,Open,,https://huggingface.co/stepfun-ai/Step-5,2,Already in the tracker
@@ -124,7 +131,7 @@ Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tr
 2026-11-23,granite-docling-v2-2b,IBM,Open,,https://huggingface.co/ibm-granite/granite-docling-v2-2b,0,Not added
 2026-11-23,MiMo-V2.6-Flash-MOPD,Xiaomi,Open,,https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD,0,Not added
 2026-11-23,Halos-Safety-Reasoner,NVIDIA,Open,,https://huggingface.co/nvidia/Halos-Safety-Reasoner,0,Not added
-2026-11-23,GLM-5.4,Z.ai (Zhipu),Closed/Open,,https://huggingface.co/zai-org/GLM-5.4,4,Already in the tracker
+2026-11-23,GLM-5.4,Z.ai (Zhipu),Closed/Open,744.0,https://huggingface.co/zai-org/GLM-5.4,4,Already in the tracker
 2026-11-21,Ising-Decoder-SurfaceCode-Experimental-Ultra,NVIDIA,Open,,https://huggingface.co/nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra,0,Not added
 2026-11-21,Ising-Decoder-ColorCode-Experimental-Ultra,NVIDIA,Open,,https://huggingface.co/nvidia/Ising-Decoder-ColorCode-Experimental-Ultra,0,Not added
 2026-11-21,DaisyRose 27B,RadixArk,Open,,https://huggingface.co/RadixArk/DaisyRose-27B,0,Not added
@@ -159,8 +166,6 @@ Released,Model,Maker,Open or closed,Parameters (B),Weights,Tests found,In the tr
 2026-11-17,GPT-6.2 Sol,OpenAI,Closed,,,6,Already in the tracker
 2026-11-17,GPT-6.2 Astra Pro,OpenAI,Closed,,,0,Not added
 2026-11-17,GPT-6.2 Astra,OpenAI,Closed,,,4,Already in the tracker
-2026-11-16,invoker-render-1.0,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/invoker-render-1.0,0,Not added
-2026-11-16,ZAC-1,Zyphra,Open,,https://huggingface.co/Zyphra/ZAC-1-hf,0,Not added
 2026-11-16,Tencent Hy4 Flash,Tencent,Open,,https://huggingface.co/tencent/Hy4-flash,3,Already in the tracker
 2026-11-16,Qwen4-Max,Alibaba (Qwen),Closed,,,4,Already in the tracker
 2026-11-13,Ling 3.2 Flash,InclusionAI (Ant Group),Open,,https://huggingface.co/inclusionAI/Ling-3.2-flash,1,Already in the tracker
